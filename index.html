@@ -12,8 +12,8 @@
 
   <!-- PWA / Mobile App Meta & Icons -->
   <link rel="manifest" href="manifest.webmanifest">
-  <link rel="icon" href="images/sp-brand-icon.png" type="image/png">
-  <link rel="apple-touch-icon" href="images/sp-brand-icon.png">
+  <link rel="icon" href="images/sp-brand-icon.png?v=3" type="image/png">
+  <link rel="apple-touch-icon" href="images/sp-brand-icon.png?v=3">
   <meta name="theme-color" content="#e11d48">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
@@ -47,7 +47,7 @@
   <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
 
   <!-- Stylesheet -->
-  <link rel="stylesheet" href="styles.css?v=22">
+  <link rel="stylesheet" href="styles.css?v=23">
 </head>
 
 <body>
@@ -56,7 +56,7 @@
   <div id="splash-screen" class="splash-screen" aria-hidden="true">
     <div class="splash-content">
       <div class="splash-icon-wrapper">
-        <span class="splash-icon">🍦</span>
+        <img src="images/sp-brand-logo.png?v=3" alt="SP Ice Creams Logo" class="splash-logo-img">
         <div class="splash-glow"></div>
       </div>
       <h1 class="splash-title">SP ICE CREAMS</h1>
@@ -119,7 +119,7 @@
         <!-- Logo & Brand Info -->
         <a href="#home" class="brand-logo" id="brand-logo-link">
           <div class="logo-badge">
-            <span class="logo-emoji">🍦</span>
+            <img src="images/sp-brand-icon.png?v=3" alt="SP Ice Creams Logo" class="logo-img">
           </div>
           <div class="brand-text">
             <span class="brand-name">SP ICE CREAMS</span>
@@ -274,7 +274,7 @@
               </div>
               <canvas id="hero-3d-canvas" aria-label="Interactive 3D Ice Cream Cone"></canvas>
               <div class="hero-3d-fallback" id="hero-3d-fallback" style="display: none;">
-                <img src="images/sp-brand-logo.png?v=2" alt="SP Ice Creams" class="hero-img"
+                <img src="images/sp-brand-logo.png?v=3" alt="SP Ice Creams" class="hero-img"
                   loading="eager">
               </div>
               <div class="hero-3d-bottom-bar">
@@ -659,7 +659,10 @@
     <footer class="app-footer">
       <div class="footer-top">
         <div class="footer-brand">
-          <div class="footer-logo">🍦 SP ICE CREAMS</div>
+          <div class="footer-logo">
+            <img src="images/sp-brand-icon.png?v=3" alt="SP Ice Cream" class="footer-logo-img">
+            <span>SP ICE CREAMS</span>
+          </div>
           <p class="footer-tagline">Quality Wholesale & Bulk Ice Cream Supplier. Trusted by 250+ banquet halls,
             caterers, restaurants, and retail partners.</p>
           <div class="footer-contact">
@@ -887,7 +890,7 @@
   <div class="toast-container" id="toast-container"></div>
 
   <!-- Application Script -->
-  <script src="app.js?v=63"></script>
+  <script src="app.js?v=64"></script>
 </body>
 
 </html>
