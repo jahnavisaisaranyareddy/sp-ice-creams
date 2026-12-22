@@ -1000,6 +1000,9 @@ document.addEventListener("DOMContentLoaded", () => {
   initThreeHeroScene();
   initParallaxDepth();
 
+  // Initialize PWA / Full-Screen Mobile App Experience
+  initPwaApp();
+
   // Render initial catalog
   renderCatalog();
 
@@ -2879,4 +2882,60 @@ function initParallaxDepth() {
       scrollRaf = requestAnimationFrame(updateParallax);
     }
   }, { passive: true });
+}
+
+/**
+ * Initialize Service Worker & Home-Screen Mobile App Install Flow
+ */
+function initPwaApp() {
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+      navigator.serviceWorker.register("./sw.js").catch(() => {});
+    });
+  }
+
+  const installBtn = document.getElementById("install-app-btn");
+  if (!installBtn) return;
+
+  const isStandalone =
+    (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) ||
+    window.navigator.standalone === true;
+
+  if (isStandalone) {
+    installBtn.style.display = "none";
+    return;
+  }
+
+  let deferredPrompt = null;
+
+  window.addEventListener("beforeinstallprompt", (e) => {
+    e.preventDefault();
+    deferredPrompt = e;
+    installBtn.style.display = "flex";
+  });
+
+  window.addEventListener("appinstalled", () => {
+    deferredPrompt = null;
+    installBtn.style.display = "none";
+    showToast("SP Ice Creams app installed! Open it from your Home Screen.", "toast-success");
+  });
+
+  installBtn.addEventListener("click", async () => {
+    if (deferredPrompt) {
+      deferredPrompt.prompt();
+      const result = await deferredPrompt.userChoice;
+      if (result && result.outcome === "accepted") {
+        installBtn.style.display = "none";
+      }
+      deferredPrompt = null;
+      return;
+    }
+
+    const isIOS = /iPhone|iPad|iPod/i.test(navigator.userAgent);
+    if (isIOS) {
+      showToast("Tap Share ⬆️ then 'Add to Home Screen' to open SP Ice Creams as a full-screen app.", "toast-success");
+    } else {
+      showToast("Tap browser menu (⋮) -> 'Install app' / 'Add to Home screen' for full-screen app mode.", "toast-success");
+    }
+  });
 }

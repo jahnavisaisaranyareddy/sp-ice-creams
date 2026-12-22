@@ -1,0 +1,27 @@
+{
+  "name": "SP Ice Creams — Wholesale & Bulk Supply",
+  "short_name": "SP Ice Creams",
+  "description": "Wholesale & bulk ice cream delivery from Bhimadole cold storage depot.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "fullscreen", "minimal-ui"],
+  "orientation": "portrait",
+  "theme_color": "#e11d48",
+  "background_color": "#fafaf9",
+  "categories": ["food", "shopping", "business"],
+  "icons": [
+    {
+      "src": "images/sp-brand-icon.png",
+      "sizes": "256x256",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "images/sp-brand-logo.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

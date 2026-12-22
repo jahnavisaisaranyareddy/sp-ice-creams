@@ -3,17 +3,22 @@
 
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
   <title>SP Ice Creams | Quality Wholesale & Bulk Ice Cream Supplier</title>
   <meta name="description"
     content="SP Ice Creams - Wholesale & bulk ice cream supplier for weddings, restaurants, retail shops, and events in Bhimadole. 24h cold-chain delivery.">
   <meta name="keywords"
     content="wholesale ice cream, bulk ice cream tubs 4L 5L, ice cream catering Bhimadole, SP Ice Creams, event bulk ice cream">
 
-  <!-- Favicon & App Icons -->
-  <link rel="icon"
-    href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220%22%22100%22%22><text y=%22.9em%22 font-size=%2290%22>🍦</text></svg>">
+  <!-- PWA / Mobile App Meta & Icons -->
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="images/sp-brand-icon.png" type="image/png">
+  <link rel="apple-touch-icon" href="images/sp-brand-icon.png">
   <meta name="theme-color" content="#e11d48">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="SP Ice Creams">
 
   <!-- Google Fonts: Plus Jakarta Sans & Outfit -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -42,7 +47,7 @@
   <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
 
   <!-- Stylesheet -->
-  <link rel="stylesheet" href="styles.css?v=18">
+  <link rel="stylesheet" href="styles.css?v=19">
 </head>
 
 <body>
@@ -155,8 +160,18 @@
           </div>
         </div>
 
-        <!-- Header Right Actions: Account & Live Cart Badge -->
+        <!-- Header Right Actions: Install App, Account & Live Cart Badge -->
         <div class="header-actions">
+          <button class="install-app-btn" id="install-app-btn" title="Install SP Ice Creams Mobile App"
+            aria-label="Install Mobile App">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            <span class="install-btn-text">App</span>
+          </button>
+
           <button class="account-btn" id="open-account-btn" title="Wholesale Partner Portal"
             aria-label="Wholesale Buyer Account">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -830,7 +845,7 @@
   <div class="toast-container" id="toast-container"></div>
 
   <!-- Application Script -->
-  <script src="app.js?v=59"></script>
+  <script src="app.js?v=60"></script>
 </body>
 
 </html>
