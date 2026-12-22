@@ -1256,30 +1256,6 @@ function setupEventListeners() {
     });
   });
 
-  // Pincode input verification simulation
-  const pincodeInput = document.getElementById("booking-pincode");
-  const pincodeBadge = document.getElementById("pincode-status");
-  if (pincodeInput && pincodeBadge) {
-    pincodeInput.addEventListener("input", (e) => {
-      const val = e.target.value.trim();
-      if (val.length === 6) {
-        if (val.startsWith("520") || val.startsWith("521") || val.startsWith("534") || val.startsWith("533")) {
-          pincodeBadge.textContent = "✓ Express Serviceable";
-          pincodeBadge.style.backgroundColor = "#dcfce7";
-          pincodeBadge.style.color = "#15803d";
-        } else {
-          pincodeBadge.textContent = "✓ Route Available";
-          pincodeBadge.style.backgroundColor = "#fef3c7";
-          pincodeBadge.style.color = "#b45309";
-        }
-      } else {
-        pincodeBadge.textContent = "Check";
-        pincodeBadge.style.backgroundColor = "#e0f2fe";
-        pincodeBadge.style.color = "#0369a1";
-      }
-    });
-  }
-
   // WhatsApp & Email Order Submission Triggers
   const submitBookingBtn = document.getElementById("btn-submit-whatsapp-booking");
   if (submitBookingBtn) {
@@ -2237,7 +2213,7 @@ function renderCartDrawerItems() {
  */
 function handleBookingFormSubmit(channel = "whatsapp") {
   const addressInput = document.getElementById("booking-address");
-  const pincodeInput = document.getElementById("booking-pincode");
+  const cityInput = document.getElementById("booking-city");
   const phoneInput = document.getElementById("booking-phone");
   const dateInput = document.getElementById("booking-date");
   const nameInput = document.getElementById("booking-name");
@@ -2245,7 +2221,7 @@ function handleBookingFormSubmit(channel = "whatsapp") {
   const instructionsInput = document.getElementById("booking-instructions");
 
   const address = addressInput ? addressInput.value.trim() : "";
-  const pincode = pincodeInput ? pincodeInput.value.trim() : "";
+  const city = cityInput ? cityInput.value.trim() : "";
   const phone = phoneInput ? phoneInput.value.trim() : "";
   const date = dateInput ? dateInput.value : "";
   const name = nameInput && nameInput.value.trim() ? nameInput.value.trim() : "Valued Customer";
@@ -2259,9 +2235,9 @@ function handleBookingFormSubmit(channel = "whatsapp") {
     return;
   }
 
-  if (!pincode || pincode.length !== 6) {
-    showToast("Please enter a valid 6-digit delivery pincode.", "toast-error");
-    pincodeInput.focus();
+  if (!city) {
+    showToast("Please enter your delivery city or village.", "toast-error");
+    cityInput.focus();
     return;
   }
 
@@ -2295,7 +2271,7 @@ function handleBookingFormSubmit(channel = "whatsapp") {
     `🎉 Occasion/Supply: ${eventType}`,
     ``,
     `🏢 Venue / Address: ${address}`,
-    `📮 Pincode: ${pincode}`,
+    `🏘️ City / Village: ${city}`,
     `👤 Client Name: ${name}`,
     `📱 Client Phone: ${phone}`,
     ``,

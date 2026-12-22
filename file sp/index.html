@@ -418,7 +418,7 @@
           <form id="bulk-booking-form" class="booking-form" onsubmit="return false;">
             <div class="form-grid">
 
-              <!-- Delivery Address & Pincode -->
+              <!-- Delivery Address & City/Village -->
               <div class="form-group full-width">
                 <label for="booking-address">
                   <span>Delivery Venue / Store Address</span>
@@ -431,16 +431,15 @@
                 </div>
               </div>
 
-              <!-- Pincode with Service Check -->
+              <!-- City or Village -->
               <div class="form-group">
-                <label for="booking-pincode">
-                  <span>Delivery Pincode</span>
+                <label for="booking-city">
+                  <span>City or Village</span>
                   <span class="required">*</span>
                 </label>
                 <div class="input-with-icon">
-                  <span class="field-icon">📮</span>
-                  <input type="text" id="booking-pincode" placeholder="e.g. 520001, 534101" maxlength="6" required>
-                  <span class="pincode-badge" id="pincode-status">Check</span>
+                  <span class="field-icon">🏘️</span>
+                  <input type="text" id="booking-city" placeholder="e.g. Bhimadole, Eluru, Tadepalligudem" required>
                 </div>
               </div>
 
@@ -845,7 +844,7 @@
   <div class="toast-container" id="toast-container"></div>
 
   <!-- Application Script -->
-  <script src="app.js?v=58"></script>
+  <script src="app.js?v=59"></script>
 </body>
 
 </html>
