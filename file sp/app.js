@@ -967,7 +967,8 @@ const state = {
   phoneTarget: "+91 81431 58474",
   cleanPhone: "918143158474",
   emailTarget: "psairam8474@gmail.com",
-  layoutMode: "rows" // "rows" | "grid"
+  layoutMode: "rows", // "rows" | "grid"
+  customerLiveLocation: null
 };
 
 // Local storage key
@@ -1258,6 +1259,9 @@ function setupEventListeners() {
       showToast(`Selected time slot: ${state.selectedTimeSlot}`);
     });
   });
+
+  // Capture Customer Live GPS Location
+  initLiveLocationCapture();
 
   // WhatsApp & Email Order Submission Triggers
   const submitBookingBtn = document.getElementById("btn-submit-whatsapp-booking");
@@ -2216,6 +2220,7 @@ function renderCartDrawerItems() {
  */
 function handleBookingFormSubmit(channel = "whatsapp") {
   const addressInput = document.getElementById("booking-address");
+  const liveLocationInput = document.getElementById("booking-live-location");
   const cityInput = document.getElementById("booking-city");
   const phoneInput = document.getElementById("booking-phone");
   const dateInput = document.getElementById("booking-date");
@@ -2224,6 +2229,8 @@ function handleBookingFormSubmit(channel = "whatsapp") {
   const instructionsInput = document.getElementById("booking-instructions");
 
   const address = addressInput ? addressInput.value.trim() : "";
+  const liveLocation = (liveLocationInput && liveLocationInput.value.trim()) ||
+    (state.customerLiveLocation && state.customerLiveLocation.url) || "";
   const city = cityInput ? cityInput.value.trim() : "";
   const phone = phoneInput ? phoneInput.value.trim() : "";
   const date = dateInput ? dateInput.value : "";
@@ -2275,6 +2282,7 @@ function handleBookingFormSubmit(channel = "whatsapp") {
     ``,
     `🏢 Venue / Address: ${address}`,
     `🏘️ City / Village: ${city}`,
+    liveLocation ? `📌 Customer Live Location: ${liveLocation}` : `📌 Customer Live Location: Not shared`,
     `👤 Client Name: ${name}`,
     `📱 Client Phone: ${phone}`,
     ``,
@@ -2322,10 +2330,15 @@ function handleCartDirectWhatsAppCheckout() {
     .filter(Boolean)
     .join("\n");
 
+  const liveLocationInput = document.getElementById("booking-live-location");
+  const liveLocation = (liveLocationInput && liveLocationInput.value.trim()) ||
+    (state.customerLiveLocation && state.customerLiveLocation.url) || "";
+
   const messageLines = [
     `🍧 *SP ICE CREAMS - QUICK WHOLESALE ORDER* 🍧`,
     `----------------------------------------`,
     `📍 *Pickup/Dispatch Hub:* ${state.currentStore}`,
+    ...(liveLocation ? [`📌 *Customer Live Location:* ${liveLocation}`] : []),
     ``,
     `🛒 *ITEMS LIST:*`,
     itemsListText,
@@ -2937,5 +2950,68 @@ function initPwaApp() {
     } else {
       showToast("Tap browser menu (⋮) -> 'Install app' / 'Add to Home screen' for full-screen app mode.", "toast-success");
     }
+  });
+}
+
+/**
+ * Capture customer live GPS coordinates and format Google Maps pin link for booking orders
+ */
+function initLiveLocationCapture() {
+  const captureBtn = document.getElementById("btn-capture-live-location");
+  const locationInput = document.getElementById("booking-live-location");
+  const statusEl = document.getElementById("live-location-status");
+  if (!captureBtn || !locationInput) return;
+
+  locationInput.addEventListener("input", () => {
+    const val = locationInput.value.trim();
+    if (!val) {
+      state.customerLiveLocation = null;
+      captureBtn.classList.remove("is-captured");
+      captureBtn.innerHTML = "<span>📍 Use Live Location</span>";
+      if (statusEl) statusEl.style.display = "none";
+    }
+  });
+
+  captureBtn.addEventListener("click", () => {
+    if (!("geolocation" in navigator)) {
+      showToast("GPS not supported on this browser. Please paste a Google Maps link.", "toast-error");
+      locationInput.focus();
+      return;
+    }
+
+    captureBtn.disabled = true;
+    captureBtn.innerHTML = "<span>⏳ Detecting GPS...</span>";
+
+    navigator.geolocation.getCurrentPosition(
+      (position) => {
+        const lat = Number(position.coords.latitude.toFixed(6));
+        const lng = Number(position.coords.longitude.toFixed(6));
+        const accuracy = Math.round(position.coords.accuracy || 0);
+        const mapsUrl = `https://www.google.com/maps?q=${lat},${lng}`;
+
+        state.customerLiveLocation = { lat, lng, url: mapsUrl, accuracy };
+        locationInput.value = mapsUrl;
+        captureBtn.disabled = false;
+        captureBtn.classList.add("is-captured");
+        captureBtn.innerHTML = "<span>✓ Live Pin Captured</span>";
+
+        if (statusEl) {
+          statusEl.style.display = "flex";
+          statusEl.innerHTML = `<span>✓ GPS locked (${lat}, ${lng}${accuracy ? ` • ~${accuracy}m` : ""})</span><a href="${mapsUrl}" target="_blank" rel="noopener noreferrer">View Pin ↗</a>`;
+        }
+
+        showToast("Customer live location added to order! 📍", "toast-success");
+      },
+      (err) => {
+        captureBtn.disabled = false;
+        captureBtn.classList.remove("is-captured");
+        captureBtn.innerHTML = "<span>📍 Use Live Location</span>";
+        const msg = err && err.code === 1
+          ? "Location permission denied. Please allow GPS or paste Google Maps link."
+          : "Unable to detect GPS signal. You can paste your Google Maps location link.";
+        showToast(msg, "toast-error");
+      },
+      { enableHighAccuracy: true, timeout: 12000, maximumAge: 60000 }
+    );
   });
 }

@@ -47,7 +47,7 @@
   <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
 
   <!-- Stylesheet -->
-  <link rel="stylesheet" href="styles.css?v=20">
+  <link rel="stylesheet" href="styles.css?v=21">
 </head>
 
 <body>
@@ -404,7 +404,7 @@
           <form id="bulk-booking-form" class="booking-form" onsubmit="return false;">
             <div class="form-grid">
 
-              <!-- Delivery Address & City/Village -->
+              <!-- Delivery Address & Live Location -->
               <div class="form-group full-width">
                 <label for="booking-address">
                   <span>Delivery Venue / Store Address</span>
@@ -415,6 +415,24 @@
                   <input type="text" id="booking-address" placeholder="Function Hall name, Street, Landmark, Bhimadole"
                     required>
                 </div>
+              </div>
+
+              <!-- Customer Live GPS Location -->
+              <div class="form-group full-width">
+                <label for="booking-live-location">
+                  <span>Customer Live Location (GPS Pin)</span>
+                </label>
+                <div class="live-location-row">
+                  <div class="input-with-icon live-location-input-wrap">
+                    <span class="field-icon">📡</span>
+                    <input type="text" id="booking-live-location"
+                      placeholder="Tap 'Use Live Location' or paste Google Maps link">
+                  </div>
+                  <button type="button" class="btn-live-location" id="btn-capture-live-location">
+                    <span>📍 Use Live Location</span>
+                  </button>
+                </div>
+                <div class="live-location-status" id="live-location-status" style="display: none;"></div>
               </div>
 
               <!-- City or Village -->
@@ -869,7 +887,7 @@
   <div class="toast-container" id="toast-container"></div>
 
   <!-- Application Script -->
-  <script src="app.js?v=61"></script>
+  <script src="app.js?v=62"></script>
 </body>
 
 </html>
