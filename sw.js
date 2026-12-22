@@ -1,4 +1,4 @@
-const CACHE_NAME = "sp-ice-creams-app-v1";
+const CACHE_NAME = "sp-ice-creams-app-v2";
 const APP_SHELL_URLS = [
   "./",
   "./index.html",
