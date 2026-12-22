@@ -12,16 +12,22 @@
   "categories": ["food", "shopping", "business"],
   "icons": [
     {
-      "src": "images/sp-brand-icon.png",
+      "src": "images/sp-brand-icon.png?v=4",
       "sizes": "256x256",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "images/sp-brand-logo.png",
+      "src": "images/sp-brand-logo.png?v=4",
       "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
+    },
+    {
+      "src": "images/sp-maskable-icon.png?v=4",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ]
 }
