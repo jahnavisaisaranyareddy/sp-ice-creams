@@ -190,15 +190,53 @@
             aria-label="Clear Search">✕</button>
         </div>
 
-        <!-- Quick Search Suggestion Chips -->
-        <div class="quick-chips-wrapper">
-          <button class="chip-btn" data-query="Magnum">✨ Magnum</button>
-          <button class="chip-btn" data-query="Cornetto">🍦 Cornetto</button>
-          <button class="chip-btn" data-query="Family">🍨 1L & Family Tubs</button>
-          <button class="chip-btn" data-query="Kulfi">🍢 Sticks & Kulfi</button>
-          <button class="chip-btn" data-query="Cup">🥤 Cups</button>
-          <button class="chip-btn" data-query="Mocktail">🍹 Mocktails</button>
-          <button class="chip-btn" data-query="Chocolate">🍫 Chocolate</button>
+        <!-- Category Filter Pills -->
+        <div class="category-scroll-container">
+          <button class="cat-pill-btn active" data-category="all" id="cat-pill-all">
+            <span class="cat-icon">🍨</span>
+            <span class="cat-name">All Flavors</span>
+            <span class="cat-count" id="cat-count-all">54</span>
+          </button>
+          <button class="cat-pill-btn backdrop-blur-xl" data-category="tubs" id="cat-pill-tubs">
+            <span class="cat-icon">📦</span>
+            <span class="cat-name">4L Bulk Tubs</span>
+            <span class="cat-count" id="cat-count-tubs">13</span>
+          </button>
+          <button class="cat-pill-btn backdrop-blur-xl" data-category="family-tubs" id="cat-pill-family-tubs">
+            <span class="cat-icon">🍨</span>
+            <span class="cat-name">1L & Family Tubs</span>
+            <span class="cat-count" id="cat-count-family-tubs">7</span>
+          </button>
+          <button class="cat-pill-btn backdrop-blur-xl" data-category="cones" id="cat-pill-cones">
+            <span class="cat-icon">🍦</span>
+            <span class="cat-name">Cones</span>
+            <span class="cat-count" id="cat-count-cones">7</span>
+          </button>
+          <button class="cat-pill-btn backdrop-blur-xl" data-category="bars" id="cat-pill-bars">
+            <span class="cat-icon">🍫</span>
+            <span class="cat-name">Ice Cream Bars</span>
+            <span class="cat-count" id="cat-count-bars">9</span>
+          </button>
+          <button class="cat-pill-btn backdrop-blur-xl" data-category="kulfi" id="cat-pill-kulfi">
+            <span class="cat-icon">🍢</span>
+            <span class="cat-name">Sticks & Kulfi</span>
+            <span class="cat-count" id="cat-count-kulfi">4</span>
+          </button>
+          <button class="cat-pill-btn backdrop-blur-xl" data-category="cups" id="cat-pill-cups">
+            <span class="cat-icon">🥤</span>
+            <span class="cat-name">Cups</span>
+            <span class="cat-count" id="cat-count-cups">9</span>
+          </button>
+          <button class="cat-pill-btn backdrop-blur-xl" data-category="mocktails" id="cat-pill-mocktails">
+            <span class="cat-icon">🍹</span>
+            <span class="cat-name">Mocktails</span>
+            <span class="cat-count" id="cat-count-mocktails">4</span>
+          </button>
+          <button class="cat-pill-btn backdrop-blur-xl" data-category="party" id="cat-pill-party">
+            <span class="cat-icon">🎉</span>
+            <span class="cat-name">Party Packs</span>
+            <span class="cat-count" id="cat-count-party">1</span>
+          </button>
         </div>
       </div>
     </header>
@@ -326,59 +364,8 @@
         </div>
       </section>
 
-      <!-- ==================== CATEGORY NAVIGATION BAR ==================== -->
-      <section class="category-nav-section" id="products-catalog">
-        <div class="category-scroll-container">
-          <button class="cat-pill-btn active" data-category="all" id="cat-pill-all">
-            <span class="cat-icon">🍨</span>
-            <span class="cat-name">All Flavors</span>
-            <span class="cat-count" id="cat-count-all">54</span>
-          </button>
-          <button class="cat-pill-btn backdrop-blur-xl" data-category="tubs" id="cat-pill-tubs">
-            <span class="cat-icon">📦</span>
-            <span class="cat-name">4L Bulk Tubs</span>
-            <span class="cat-count" id="cat-count-tubs">13</span>
-          </button>
-          <button class="cat-pill-btn backdrop-blur-xl" data-category="family-tubs" id="cat-pill-family-tubs">
-            <span class="cat-icon">🍨</span>
-            <span class="cat-name">1L & Family Tubs</span>
-            <span class="cat-count" id="cat-count-family-tubs">7</span>
-          </button>
-          <button class="cat-pill-btn backdrop-blur-xl" data-category="cones" id="cat-pill-cones">
-            <span class="cat-icon">🍦</span>
-            <span class="cat-name">Cones</span>
-            <span class="cat-count" id="cat-count-cones">7</span>
-          </button>
-          <button class="cat-pill-btn backdrop-blur-xl" data-category="bars" id="cat-pill-bars">
-            <span class="cat-icon">🍫</span>
-            <span class="cat-name">Ice Cream Bars</span>
-            <span class="cat-count" id="cat-count-bars">9</span>
-          </button>
-          <button class="cat-pill-btn backdrop-blur-xl" data-category="kulfi" id="cat-pill-kulfi">
-            <span class="cat-icon">🍢</span>
-            <span class="cat-name">Sticks & Kulfi</span>
-            <span class="cat-count" id="cat-count-kulfi">4</span>
-          </button>
-          <button class="cat-pill-btn backdrop-blur-xl" data-category="cups" id="cat-pill-cups">
-            <span class="cat-icon">🥤</span>
-            <span class="cat-name">Cups</span>
-            <span class="cat-count" id="cat-count-cups">9</span>
-          </button>
-          <button class="cat-pill-btn backdrop-blur-xl" data-category="mocktails" id="cat-pill-mocktails">
-            <span class="cat-icon">🍹</span>
-            <span class="cat-name">Mocktails</span>
-            <span class="cat-count" id="cat-count-mocktails">4</span>
-          </button>
-          <button class="cat-pill-btn backdrop-blur-xl" data-category="party" id="cat-pill-party">
-            <span class="cat-icon">🎉</span>
-            <span class="cat-name">Party Packs</span>
-            <span class="cat-count" id="cat-count-party">1</span>
-          </button>
-        </div>
-      </section>
-
       <!-- ==================== PRODUCT CATALOG GRID ==================== -->
-      <section class="products-grid-section">
+      <section class="products-grid-section" id="products-catalog">
         <div class="catalog-info-bar">
           <div class="catalog-results-text">
             Showing <strong id="catalog-count-display">54</strong> wholesale products
@@ -858,7 +845,7 @@
   <div class="toast-container" id="toast-container"></div>
 
   <!-- Application Script -->
-  <script src="app.js?v=57"></script>
+  <script src="app.js?v=58"></script>
 </body>
 
 </html>

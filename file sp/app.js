@@ -1134,6 +1134,13 @@ function setupEventListeners() {
       pill.classList.add("active");
       state.activeCategory = pill.getAttribute("data-category");
       renderCatalog();
+      const catalogEl = document.getElementById("products-catalog");
+      if (catalogEl) {
+        const rect = catalogEl.getBoundingClientRect();
+        if (rect.top > window.innerHeight * 0.55) {
+          catalogEl.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+      }
     });
   });
 
