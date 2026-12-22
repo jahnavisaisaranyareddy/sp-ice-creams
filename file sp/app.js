@@ -1490,8 +1490,11 @@ function renderCatalog() {
                 <span class="category-row-badge">${items.length} item${items.length > 1 ? "s" : ""}</span>
               </div>
               <div class="row-scroll-controls">
-                <button type="button" class="row-scroll-btn row-scroll-prev" aria-label="Scroll ${meta.title} left" data-target-row="${meta.key}">‹</button>
-                <button type="button" class="row-scroll-btn row-scroll-next" aria-label="Scroll ${meta.title} right" data-target-row="${meta.key}">›</button>
+                <div class="row-scroll-arrows">
+                  <button type="button" class="row-scroll-btn row-scroll-prev" aria-label="Scroll ${meta.title} left" data-target-row="${meta.key}">‹</button>
+                  <button type="button" class="row-scroll-btn row-scroll-next" aria-label="Scroll ${meta.title} right" data-target-row="${meta.key}">›</button>
+                </div>
+                <button type="button" class="row-view-all-btn" data-category-row="${meta.key}">View All</button>
               </div>
             </div>
             <div class="category-row-track" id="row-track-${meta.key}">
@@ -1513,6 +1516,33 @@ function renderCatalog() {
         if (!track) return;
         const dir = btn.classList.contains("row-scroll-next") ? 1 : -1;
         track.scrollBy({ left: dir * 560, behavior: "smooth" });
+      });
+    });
+
+    // Attach "View All" handler for each row -> switches to full Grid view filtered to that category
+    container.querySelectorAll(".row-view-all-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const catKey = btn.getAttribute("data-category-row");
+        if (!catKey) return;
+        state.activeCategory = catKey;
+        state.layoutMode = "grid";
+
+        document.querySelectorAll(".cat-pill-btn").forEach((pill) => {
+          pill.classList.toggle("active", pill.getAttribute("data-category") === catKey);
+        });
+
+        const viewGridBtn = document.getElementById("view-mode-grid");
+        const viewScrollBtn = document.getElementById("view-mode-scroll");
+        if (viewGridBtn && viewScrollBtn) {
+          viewGridBtn.classList.add("active");
+          viewScrollBtn.classList.remove("active");
+        }
+
+        renderCatalog();
+        const catalogEl = document.getElementById("products-catalog");
+        if (catalogEl) {
+          catalogEl.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
       });
     });
   } else {
