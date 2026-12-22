@@ -2099,7 +2099,7 @@ function updateCartUI() {
 
   if (bookingItemsSummary) {
     if (totals.totalItemsCount === 0) {
-      bookingItemsSummary.textContent = "No items yet (Explore catalog above)";
+      bookingItemsSummary.textContent = "No items yet";
     } else {
       const summaryList = Object.entries(state.cart)
         .map(([id, qty]) => {
