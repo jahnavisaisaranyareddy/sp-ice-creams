@@ -2108,6 +2108,58 @@ body {
   text-decoration: underline;
 }
 
+.hub-actions-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+  margin-top: 8px;
+}
+
+.hub-actions-row .hub-contact-link {
+  margin-top: 0;
+}
+
+.hub-map-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #e11d48;
+  font-weight: 800;
+  font-size: 0.85rem;
+  text-decoration: none;
+  background-color: #fff1f2;
+  border: 1px solid #fecdd3;
+  padding: 6px 12px;
+  border-radius: 999px;
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+.hub-map-link:hover {
+  background-color: #ffe4e6;
+  transform: translateY(-1px);
+}
+
+.store-map-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 6px;
+  padding: 8px 10px;
+  border-radius: var(--radius-sm);
+  background-color: #eff6ff;
+  border: 1px solid #bfdbfe;
+  color: #1d4ed8;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.store-map-link:hover {
+  background-color: #dbeafe;
+}
+
 /* ==========================================================================
    FOOTER
    ========================================================================== */
