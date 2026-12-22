@@ -2892,7 +2892,7 @@ body {
 
   .hero-decorative-visual {
     width: 100%;
-    justify-content: center;
+    justify-content: flex-start;
   }
 
   .visual-tub-card {
@@ -3214,15 +3214,14 @@ body {
 .hero-banner-card {
   position: relative;
   overflow: visible;
+  justify-content: center;
+  padding: 1.5rem;
   box-shadow: 0 28px 56px -16px rgba(225, 29, 72, 0.32), 0 8px 0 rgba(190, 18, 60, 0.22);
 }
 
-.hero-banner-card.hero-logo-only {
-  justify-content: center;
-}
-
 .hero-decorative-visual {
-  flex: 0 0 340px;
+  flex: 0 0 auto;
+  width: 100%;
   display: flex;
   justify-content: center;
   align-items: center;
