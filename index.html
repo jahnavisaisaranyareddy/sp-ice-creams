@@ -1,0 +1,864 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>SP Ice Creams | Quality Wholesale & Bulk Ice Cream Supplier</title>
+  <meta name="description"
+    content="SP Ice Creams - Wholesale & bulk ice cream supplier for weddings, restaurants, retail shops, and events in Bhimadole. 24h cold-chain delivery.">
+  <meta name="keywords"
+    content="wholesale ice cream, bulk ice cream tubs 4L 5L, ice cream catering Bhimadole, SP Ice Creams, event bulk ice cream">
+
+  <!-- Favicon & App Icons -->
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220%22%22100%22%22><text y=%22.9em%22 font-size=%2290%22>🍦</text></svg>">
+  <meta name="theme-color" content="#e11d48">
+
+  <!-- Google Fonts: Plus Jakarta Sans & Outfit -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Tailwind CSS (Preflight disabled to enhance existing design system) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      corePlugins: { preflight: false },
+      theme: {
+        extend: {
+          fontFamily: {
+            heading: ['Outfit', 'sans-serif'],
+            body: ['Plus Jakarta Sans', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Three.js WebGL Engine -->
+  <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css?v=15">
+</head>
+
+<body>
+
+  <!-- ==================== SPLASH SCREEN / APP LOADER ==================== -->
+  <div id="splash-screen" class="splash-screen" aria-hidden="true">
+    <div class="splash-content">
+      <div class="splash-icon-wrapper">
+        <span class="splash-icon">🍦</span>
+        <div class="splash-glow"></div>
+      </div>
+      <h1 class="splash-title">SP ICE CREAMS</h1>
+      <p class="splash-tagline">Quality Wholesale & Bulk Ice Cream Supplier</p>
+      <div class="splash-dots">
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+      </div>
+      <div class="splash-badge">⚡ Quick-Commerce Wholesale Delivery</div>
+    </div>
+  </div>
+
+  <!-- ==================== AMBIENT 3D PARALLAX BACKDROP ==================== -->
+  <div class="parallax-3d-backdrop" aria-hidden="true">
+    <div class="parallax-orb orb-1" data-depth="0.12"></div>
+    <div class="parallax-orb orb-2" data-depth="-0.16"></div>
+    <div class="parallax-orb orb-3" data-depth="0.22"></div>
+    <div class="parallax-orb orb-scoop-1" data-depth="-0.1">🍦</div>
+    <div class="parallax-orb orb-scoop-2" data-depth="0.15">🍨</div>
+    <div class="parallax-sprinkle sprinkle-1" data-depth="0.28"></div>
+    <div class="parallax-sprinkle sprinkle-2" data-depth="-0.24"></div>
+    <div class="parallax-sprinkle sprinkle-3" data-depth="0.18"></div>
+  </div>
+
+  <!-- ==================== APP SHELL CONTAINER ==================== -->
+  <div class="app-container" id="app-root">
+
+    <!-- Top Announcement Bar (Infinite Marquee) -->
+    <div class="announcement-bar" id="announcement-bar" role="region" aria-label="Announcements">
+      <div class="announcement-track">
+        <div class="announcement-group">
+          <span class="announcement-text">⚡ <strong>BULK DELIVERY IN 24 HRS</strong> | BEST WHOLESALE MARGINS | 🍧
+            BHIMADOLE BRANCH</span>
+          <span class="announcement-separator">•</span>
+          <span class="announcement-text">📞 Direct Wholesale Helpline: <strong>+91 81431 58474</strong></span>
+          <span class="announcement-separator">•</span>
+          <span class="announcement-text">❄️ 100% Guaranteed Cold-Chain Refrigerated Logistics</span>
+          <span class="announcement-separator">•</span>
+          <span class="announcement-text">📍 Serving Weddings, Events, Caterers & Retail Outlets</span>
+          <span class="announcement-separator">•</span>
+        </div>
+        <div class="announcement-group" aria-hidden="true">
+          <span class="announcement-text">⚡ <strong>BULK DELIVERY IN 24 HRS</strong> | BEST WHOLESALE MARGINS | 🍧
+            BHIMADOLE BRANCH</span>
+          <span class="announcement-separator">•</span>
+          <span class="announcement-text">📞 Direct Wholesale Helpline: <strong>+91 81431 58474</strong></span>
+          <span class="announcement-separator">•</span>
+          <span class="announcement-text">❄️ 100% Guaranteed Cold-Chain Refrigerated Logistics</span>
+          <span class="announcement-separator">•</span>
+          <span class="announcement-text">📍 Serving Weddings, Events, Caterers & Retail Outlets</span>
+          <span class="announcement-separator">•</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Header Bar -->
+    <header class="app-header backdrop-blur-xl" id="main-header">
+      <div class="header-main">
+        <!-- Logo & Brand Info -->
+        <a href="#home" class="brand-logo" id="brand-logo-link">
+          <div class="logo-badge">
+            <span class="logo-emoji">🍦</span>
+          </div>
+          <div class="brand-text">
+            <span class="brand-name">SP ICE CREAMS</span>
+            <span class="brand-badge-sub">WHOLESALE HUB</span>
+          </div>
+        </a>
+
+        <!-- Store Selector Dropdown -->
+        <div class="store-selector-wrapper">
+          <div class="store-pin-icon">📍</div>
+          <div class="store-info" id="store-selector-btn" role="button" tabindex="0" aria-label="Select delivery store">
+            <div class="store-label">SUPPLYING FROM</div>
+            <div class="store-current">
+              <span id="current-store-name">Bhimadole Branch</span>
+              <svg class="chevron-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2.5">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </div>
+          </div>
+
+          <!-- Store Dropdown Menu -->
+          <div class="store-dropdown" id="store-dropdown">
+            <div class="dropdown-header">Fulfillment Center</div>
+            <div class="store-option active" data-store="Bhimadole Branch" data-contact="+91 81431 58474"
+              data-address="Main Road, Near Cold Storage, Bhimadole">
+              <div class="store-opt-radio"></div>
+              <div class="store-opt-details">
+                <strong>Bhimadole Branch</strong>
+                <span>Main Junction Cold Storage & Dispatch Hub</span>
+                <span class="hub-tag">⚡ 24h Express Ready</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Header Right Actions: Account & Live Cart Badge -->
+        <div class="header-actions">
+          <button class="account-btn" id="open-account-btn" title="Wholesale Partner Portal"
+            aria-label="Wholesale Buyer Account">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+              <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+            <span class="account-btn-text">Wholesale</span>
+          </button>
+
+          <button class="cart-btn" id="open-cart-btn" aria-label="View Shopping Cart">
+            <div class="cart-icon-wrapper">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <circle cx="9" cy="21" r="1"></circle>
+                <circle cx="20" cy="21" r="1"></circle>
+                <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+              </svg>
+              <span class="cart-badge-count" id="header-cart-count">0</span>
+            </div>
+            <div class="cart-total-preview" id="header-cart-price">₹0</div>
+          </button>
+        </div>
+      </div>
+
+      <!-- Sticky Search Bar & Category Chips -->
+      <div class="search-section">
+        <div class="search-input-box backdrop-blur-xl">
+          <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2.5">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input type="text" id="catalog-search-input"
+            placeholder="Search bulk tubs, cones, flavors (e.g. Butterscotch, 4L)..." autocomplete="off">
+          <button class="clear-search-btn" id="clear-search-btn" style="display: none;"
+            aria-label="Clear Search">✕</button>
+        </div>
+
+        <!-- Quick Search Suggestion Chips -->
+        <div class="quick-chips-wrapper">
+          <button class="chip-btn" data-query="Magnum">✨ Magnum</button>
+          <button class="chip-btn" data-query="Cornetto">🍦 Cornetto</button>
+          <button class="chip-btn" data-query="Family">🍨 1L & Family Tubs</button>
+          <button class="chip-btn" data-query="Kulfi">🍢 Sticks & Kulfi</button>
+          <button class="chip-btn" data-query="Cup">🥤 Cups</button>
+          <button class="chip-btn" data-query="Mocktail">🍹 Mocktails</button>
+          <button class="chip-btn" data-query="Chocolate">🍫 Chocolate</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main App Content -->
+    <main class="main-content">
+
+      <!-- ==================== PROMO HERO BANNER ==================== -->
+      <section class="hero-promo-section" id="home">
+        <div class="hero-banner-card">
+          <div class="hero-content">
+            <div class="hero-pill">
+              <span class="pulse-dot"></span> DIRECT FACTORY WHOLESALE RATES
+            </div>
+            <h2 class="hero-heading">Supercharge Your Bulk Ice Cream Supply</h2>
+            <p class="hero-subtext">Premium commercial 4L/5L Tubs, Waffle Cones & Gourmet Party Kulfi with refrigerated
+              24-Hour delivery to your venue.</p>
+
+            <div class="hero-meta-row">
+              <div class="hero-meta-item">
+                <span class="meta-icon">❄️</span>
+                <span class="meta-title">-18°C Insulated</span>
+              </div>
+              <div class="hero-meta-item">
+                <span class="meta-icon">💰</span>
+                <span class="meta-title">Up to 25% Margins</span>
+              </div>
+              <div class="hero-meta-item">
+                <span class="meta-icon">⚡</span>
+                <span class="meta-title">24-Hour Dispatch</span>
+              </div>
+            </div>
+
+            <div class="hero-cta-group">
+              <a href="#bulk-booking-section" class="hero-primary-btn" id="hero-book-bulk-btn">
+                <span>Book Event Supply</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+              <button class="hero-whatsapp-btn" id="hero-whatsapp-share-btn">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+                </svg>
+                <span>Share Catalog</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="hero-decorative-visual">
+            <div class="hero-3d-stage backdrop-blur-xl" id="hero-3d-stage">
+              <div class="hero-3d-top-pills">
+                <span class="tub-badge">⭐ BESTSELLER</span>
+                <span class="hero-3d-hint" id="hero-3d-hint">🖱️ Drag to Spin 3D</span>
+              </div>
+              <canvas id="hero-3d-canvas" aria-label="Interactive 3D Ice Cream Cone"></canvas>
+              <div class="hero-3d-fallback" id="hero-3d-fallback" style="display: none;">
+                <img src="images/sp-brand-logo.png?v=2" alt="SP Ice Creams" class="hero-img"
+                  loading="eager">
+              </div>
+              <div class="hero-3d-bottom-bar">
+                <button type="button" class="hero-3d-mode-btn" id="hero-3d-mode-btn" title="Switch 3D Showcase">
+                  🔄 Cone / Tub
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== HERO QUICK ACTION BANNERS ==================== -->
+      <section class="quick-actions-section" aria-label="Quick Actions">
+        <div class="section-header-compact">
+          <h3 class="section-title-sm">Quick Wholesale Services</h3>
+          <span class="section-tag-pulse">⚡ Instant Dispatch</span>
+        </div>
+
+        <div class="action-tiles-grid">
+          <!-- Tile 1: Bulk Inquiry -->
+          <a href="#bulk-booking-section" class="action-tile tile-bulk" id="tile-bulk-inquiry">
+            <div class="tile-icon-box">📦</div>
+            <div class="tile-text">
+              <span class="tile-title">Bulk Inquiry</span>
+              <span class="tile-desc">Direct quote for 10L+ orders</span>
+            </div>
+            <span class="tile-arrow">➔</span>
+          </a>
+
+          <!-- Tile 2: Explore Products -->
+          <a href="#products-catalog" class="action-tile tile-explore" id="tile-explore-catalog">
+            <div class="tile-icon-box">🍨</div>
+            <div class="tile-text">
+              <span class="tile-title">Explore Catalog</span>
+              <span class="tile-desc">All 4L/5L wholesale tubs</span>
+            </div>
+            <span class="tile-arrow">➔</span>
+          </a>
+
+          <!-- Tile 3: Event Catering -->
+          <a href="#bulk-booking-section" class="action-tile tile-catering" id="tile-event-catering">
+            <div class="tile-icon-box">🎉</div>
+            <div class="tile-text">
+              <span class="tile-title">Event Catering</span>
+              <span class="tile-desc">Weddings, birthdays & feasts</span>
+            </div>
+            <span class="tile-arrow">➔</span>
+          </a>
+
+          <!-- Tile 4: Share Store on WhatsApp -->
+          <button class="action-tile tile-share" id="tile-share-whatsapp" aria-label="Share Store on WhatsApp">
+            <div class="tile-icon-box">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+              </svg>
+            </div>
+            <div class="tile-text">
+              <span class="tile-title">Share on WhatsApp</span>
+              <span class="tile-desc">Send catalog to partners</span>
+            </div>
+            <span class="tile-arrow">➔</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- ==================== CATEGORY NAVIGATION BAR ==================== -->
+      <section class="category-nav-section" id="products-catalog">
+        <div class="category-scroll-container">
+          <button class="cat-pill-btn active" data-category="all" id="cat-pill-all">
+            <span class="cat-icon">🍨</span>
+            <span class="cat-name">All Flavors</span>
+            <span class="cat-count" id="cat-count-all">54</span>
+          </button>
+          <button class="cat-pill-btn backdrop-blur-xl" data-category="tubs" id="cat-pill-tubs">
+            <span class="cat-icon">📦</span>
+            <span class="cat-name">4L Bulk Tubs</span>
+            <span class="cat-count" id="cat-count-tubs">13</span>
+          </button>
+          <button class="cat-pill-btn backdrop-blur-xl" data-category="family-tubs" id="cat-pill-family-tubs">
+            <span class="cat-icon">🍨</span>
+            <span class="cat-name">1L & Family Tubs</span>
+            <span class="cat-count" id="cat-count-family-tubs">7</span>
+          </button>
+          <button class="cat-pill-btn backdrop-blur-xl" data-category="cones" id="cat-pill-cones">
+            <span class="cat-icon">🍦</span>
+            <span class="cat-name">Cones</span>
+            <span class="cat-count" id="cat-count-cones">7</span>
+          </button>
+          <button class="cat-pill-btn backdrop-blur-xl" data-category="bars" id="cat-pill-bars">
+            <span class="cat-icon">🍫</span>
+            <span class="cat-name">Ice Cream Bars</span>
+            <span class="cat-count" id="cat-count-bars">9</span>
+          </button>
+          <button class="cat-pill-btn backdrop-blur-xl" data-category="kulfi" id="cat-pill-kulfi">
+            <span class="cat-icon">🍢</span>
+            <span class="cat-name">Sticks & Kulfi</span>
+            <span class="cat-count" id="cat-count-kulfi">4</span>
+          </button>
+          <button class="cat-pill-btn backdrop-blur-xl" data-category="cups" id="cat-pill-cups">
+            <span class="cat-icon">🥤</span>
+            <span class="cat-name">Cups</span>
+            <span class="cat-count" id="cat-count-cups">9</span>
+          </button>
+          <button class="cat-pill-btn backdrop-blur-xl" data-category="mocktails" id="cat-pill-mocktails">
+            <span class="cat-icon">🍹</span>
+            <span class="cat-name">Mocktails</span>
+            <span class="cat-count" id="cat-count-mocktails">4</span>
+          </button>
+          <button class="cat-pill-btn backdrop-blur-xl" data-category="party" id="cat-pill-party">
+            <span class="cat-icon">🎉</span>
+            <span class="cat-name">Party Packs</span>
+            <span class="cat-count" id="cat-count-party">1</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- ==================== PRODUCT CATALOG GRID ==================== -->
+      <section class="products-grid-section">
+        <div class="catalog-info-bar">
+          <div class="catalog-results-text">
+            Showing <strong id="catalog-count-display">54</strong> wholesale products
+          </div>
+          <div class="catalog-controls-right">
+            <div class="view-mode-switch" role="group" aria-label="Catalog layout mode">
+              <button type="button" class="view-mode-btn active" id="view-mode-scroll" data-mode="rows">↔
+                Side-Scroll Rows</button>
+              <button type="button" class="view-mode-btn" id="view-mode-grid" data-mode="grid">⊞ Grid</button>
+            </div>
+            <div class="sort-selector">
+              <label for="catalog-sort">Sort:</label>
+              <select id="catalog-sort">
+                <option value="featured">Featured / Popular</option>
+                <option value="price-low">Price: Low to High</option>
+                <option value="price-high">Price: High to Low</option>
+                <option value="discount">Biggest Margin %</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dynamic Product Cards Grid -->
+        <div class="products-grid" id="products-grid-container">
+          <!-- Rendered dynamically by JavaScript -->
+        </div>
+
+        <!-- No Results Empty State -->
+        <div class="no-results-state" id="no-results-state" style="display: none;">
+          <div class="empty-emoji">🔍</div>
+          <h3>No matching ice creams found</h3>
+          <p>Try searching for popular flavors like "Butterscotch", "Vanilla", or "4L".</p>
+          <button class="reset-filter-btn" id="reset-filter-btn">Reset Filters</button>
+        </div>
+      </section>
+
+      <!-- ==================== EVENT & BULK DELIVERY BOOKING SECTION ==================== -->
+      <section class="bulk-booking-section" id="bulk-booking-section">
+        <div class="booking-card backdrop-blur-xl">
+          <div class="booking-header">
+            <div class="booking-icon-shield">📅</div>
+            <div>
+              <span class="booking-badge">SWAPMART-STYLE SCHEDULER</span>
+              <h2 class="booking-title">Book Event & Bulk Wholesale Delivery</h2>
+              <p class="booking-subtitle">Schedule refrigerated cold-chain dispatch for weddings, hotel banquets,
+                birthday bashes, or retail restocking.</p>
+            </div>
+          </div>
+
+          <form id="bulk-booking-form" class="booking-form" onsubmit="return false;">
+            <div class="form-grid">
+
+              <!-- Delivery Address & Pincode -->
+              <div class="form-group full-width">
+                <label for="booking-address">
+                  <span>Delivery Venue / Store Address</span>
+                  <span class="required">*</span>
+                </label>
+                <div class="input-with-icon">
+                  <span class="field-icon">📍</span>
+                  <input type="text" id="booking-address" placeholder="Function Hall name, Street, Landmark, Bhimadole"
+                    required>
+                </div>
+              </div>
+
+              <!-- Pincode with Service Check -->
+              <div class="form-group">
+                <label for="booking-pincode">
+                  <span>Delivery Pincode</span>
+                  <span class="required">*</span>
+                </label>
+                <div class="input-with-icon">
+                  <span class="field-icon">📮</span>
+                  <input type="text" id="booking-pincode" placeholder="e.g. 520001, 534101" maxlength="6" required>
+                  <span class="pincode-badge" id="pincode-status">Check</span>
+                </div>
+              </div>
+
+              <!-- Contact Phone Number -->
+              <div class="form-group">
+                <label for="booking-phone">
+                  <span>Contact WhatsApp / Mobile</span>
+                  <span class="required">*</span>
+                </label>
+                <div class="input-with-icon">
+                  <span class="field-icon">📱</span>
+                  <input type="tel" id="booking-phone" placeholder="10-digit mobile number" maxlength="10" required>
+                </div>
+              </div>
+
+              <!-- Delivery Date Picker -->
+              <div class="form-group">
+                <label for="booking-date">
+                  <span>Delivery Date</span>
+                  <span class="required">*</span>
+                </label>
+                <div class="input-with-icon">
+                  <span class="field-icon">🗓️</span>
+                  <input type="date" id="booking-date" required>
+                </div>
+              </div>
+
+              <!-- Time Slot Selector Buttons -->
+              <div class="form-group full-width">
+                <label>
+                  <span>Select Preferred Delivery Slot</span>
+                  <span class="required">*</span>
+                </label>
+                <div class="time-slots-grid" id="time-slots-container">
+                  <button type="button" class="slot-btn active" data-slot="Morning (9 AM - 12 PM)">
+                    <span class="slot-time">9 AM - 12 PM</span>
+                    <span class="slot-tag">Morning Rush</span>
+                  </button>
+                  <button type="button" class="slot-btn" data-slot="Afternoon (12 PM - 5 PM)">
+                    <span class="slot-time">12 PM - 5 PM</span>
+                    <span class="slot-tag">Event Setup</span>
+                  </button>
+                  <button type="button" class="slot-btn" data-slot="Evening (5 PM - 9 PM)">
+                    <span class="slot-time">5 PM - 9 PM</span>
+                    <span class="slot-tag">Night Feasts</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Contact Name & Special Instructions -->
+              <div class="form-group">
+                <label for="booking-name">
+                  <span>Contact Person / Business Name</span>
+                </label>
+                <div class="input-with-icon">
+                  <span class="field-icon">👤</span>
+                  <input type="text" id="booking-name" placeholder="e.g. Ramesh (Sree Krishna Caterers)">
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="booking-event-type">
+                  <span>Occasion / Supply Type</span>
+                </label>
+                <div class="input-with-icon">
+                  <span class="field-icon">🎉</span>
+                  <select id="booking-event-type">
+                    <option value="Wedding / Reception">Wedding / Marriage Hall</option>
+                    <option value="Birthday Party / Celebration">Birthday Party / Social Celebration</option>
+                    <option value="Hotel / Restaurant Restock">Hotel / Restaurant Wholesale Restock</option>
+                    <option value="Retail Store Bulk Order">Retail Store Bulk Order</option>
+                    <option value="Corporate / College Event">Corporate / College Event</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group full-width">
+                <label for="booking-instructions">
+                  <span>Special Cold-Chain Instructions (Optional)</span>
+                </label>
+                <textarea id="booking-instructions" rows="2"
+                  placeholder="e.g. Dry ice required, deliver at banquet rear entrance, need extra serving scoops..."></textarea>
+              </div>
+
+            </div>
+
+            <!-- Dynamic Live Order & Cost Summary Box -->
+            <div class="booking-summary-box" id="booking-live-summary">
+              <div class="summary-box-header">
+                <div class="summary-title">
+                  <span>📋 Order Summary</span>
+                  <span class="cart-items-tag" id="booking-cart-items-tag">0 Items in Cart</span>
+                </div>
+                <button type="button" class="summary-cart-link" id="summary-view-cart-btn">Edit Cart ➔</button>
+              </div>
+
+              <div class="summary-breakdown" id="booking-summary-breakdown">
+                <div class="summary-line">
+                  <span>Selected Products</span>
+                  <span id="booking-summary-items">No items yet</span>
+                </div>
+                <div class="summary-line">
+                  <span>Estimated Wholesale Cost</span>
+                  <strong class="summary-price-highlight" id="booking-summary-price">₹0</strong>
+                </div>
+                <div class="summary-line">
+                  <span>Refrigerated Delivery</span>
+                  <span class="free-badge">FREE (Cold Chain)</span>
+                </div>
+              </div>
+
+              <!-- Action Buttons -->
+              <div class="booking-actions-row">
+                <button type="button" class="btn-whatsapp-order btn-3d-push" id="btn-submit-whatsapp-booking">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                      d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+                  </svg>
+                  <span>Confirm Order via WhatsApp (+91 81431 58474)</span>
+                </button>
+                <button type="button" class="btn-email-order btn-3d-push" id="btn-submit-email-booking">
+                  <span>📧 Send Order Quote to psairam8474@gmail.com</span>
+                </button>
+              </div>
+
+              <div class="security-trust-note">
+                🔒 Direct wholesale confirmation with manager. Zero booking commission.
+              </div>
+            </div>
+
+          </form>
+        </div>
+      </section>
+
+      <!-- ==================== WHOLESALE VALUE PROPOSITION ==================== -->
+      <section class="trust-features-section">
+        <div class="feature-card">
+          <div class="feat-icon">🚚</div>
+          <div class="feat-title">24h Express Dispatch</div>
+          <div class="feat-desc">From our Bhimadole cold storage hub within 24 hours.</div>
+        </div>
+        <div class="feature-card">
+          <div class="feat-icon">❄️</div>
+          <div class="feat-title">-18°C Insulated Vans</div>
+          <div class="feat-desc">Zero melt guarantee with professional food-grade cold chain delivery.</div>
+        </div>
+        <div class="feature-card">
+          <div class="feat-icon">🧾</div>
+          <div class="feat-title">Wholesale Margins & GST</div>
+          <div class="feat-desc">Competitive B2B wholesale prices with official GST tax invoice compliance.</div>
+        </div>
+        <div class="feature-card">
+          <div class="feat-icon">🍦</div>
+          <div class="feat-title">100% Rich Dairy Ice Cream</div>
+          <div class="feat-desc">Premium milk solids, zero synthetic fat, luscious creamy scoopability.</div>
+        </div>
+      </section>
+
+      <!-- ==================== STORE HUBS SECTION ==================== -->
+      <section class="store-hubs-section">
+        <div class="section-heading-centered">
+          <span class="sub-pill">📍 PHYSICAL HUB</span>
+          <h2 class="section-title">Visit Our Cold Depot</h2>
+          <p class="section-sub">Pickup orders directly or schedule wholesale cold van dispatch from our Bhimadole
+            depot.</p>
+        </div>
+
+        <div class="hubs-grid">
+          <div class="hub-card">
+            <div class="hub-badge-top">MAIN HUB • COLD DEPOT</div>
+            <h3 class="hub-name">Bhimadole Store & Cold Depot</h3>
+            <p class="hub-address">Main Road, Near Cold Storage Corridor, Bhimadole, Eluru / West Godavari Dist, Andhra
+              Pradesh - 534316</p>
+            <div class="hub-meta">
+              <span>🕒 Open 8:30 AM - 9:30 PM</span>
+              <span>📞 +91 81431 58474</span>
+              <span>✉️ psairam8474@gmail.com</span>
+            </div>
+            <a href="https://wa.me/918143158474?text=Hi%20SP%20Ice%20Creams%2C%20I%20want%20to%20inquire%20about%20Bhimadole%20store%20pickup"
+              target="_blank" class="hub-contact-link">
+              <span>WhatsApp Bhimadole Depot</span> ➔
+            </a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="app-footer">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo">🍦 SP ICE CREAMS</div>
+          <p class="footer-tagline">Quality Wholesale & Bulk Ice Cream Supplier. Trusted by 250+ banquet halls,
+            caterers, restaurants, and retail partners.</p>
+          <div class="footer-contact">
+            <div>📞 Direct Wholesale Line: <strong>+91 81431 58474</strong></div>
+            <div>✉️ Wholesale Email: <a href="mailto:psairam8474@gmail.com"
+                class="footer-email-link"><strong>psairam8474@gmail.com</strong></a></div>
+            <div>📍 Hub: Bhimadole, Andhra Pradesh</div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 SP Ice Creams. All rights reserved. Bulk & Wholesale Ice Cream Distribution.</p>
+      </div>
+    </footer>
+
+    <!-- ==================== FLOATING QUICK CART PILL (MOBILE) ==================== -->
+    <div class="floating-cart-pill" id="floating-cart-pill" style="display: none;">
+      <div class="pill-info">
+        <span class="pill-badge" id="pill-cart-count">0 items</span>
+        <span class="pill-divider">|</span>
+        <span class="pill-total" id="pill-cart-total">₹0</span>
+        <span class="pill-saved" id="pill-cart-savings">(Saved ₹0)</span>
+      </div>
+      <button class="pill-action-btn" id="pill-view-cart-btn">
+        <span>View Cart</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <polyline points="9 18 15 12 9 6"></polyline>
+        </svg>
+      </button>
+    </div>
+
+    <!-- ==================== FLOATING BOTTOM NAVIGATION BAR ==================== -->
+    <nav class="bottom-nav-bar" id="bottom-nav-bar" aria-label="Mobile Navigation">
+      <a href="#home" class="nav-item active" id="nav-btn-home">
+        <span class="nav-icon">🏠</span>
+        <span class="nav-label">Home</span>
+      </a>
+      <a href="#products-catalog" class="nav-item" id="nav-btn-products">
+        <span class="nav-icon">🍨</span>
+        <span class="nav-label">Products</span>
+      </a>
+      <a href="#bulk-booking-section" class="nav-item" id="nav-btn-booking">
+        <span class="nav-icon">📅</span>
+        <span class="nav-label">Book Bulk</span>
+      </a>
+      <a href="https://wa.me/918143158474?text=Hi%20SP%20Ice%20Creams%2C%20I%20am%20looking%20for%20wholesale%20ice%20cream%20supply"
+        target="_blank" class="nav-item nav-whatsapp" id="nav-btn-whatsapp">
+        <span class="nav-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+          </svg>
+        </span>
+        <span class="nav-label">WhatsApp</span>
+      </a>
+      <button class="nav-item nav-cart" id="nav-btn-cart-drawer">
+        <span class="nav-icon">
+          🛒
+          <span class="nav-cart-badge" id="bottom-nav-cart-count">0</span>
+        </span>
+        <span class="nav-label">Cart</span>
+      </button>
+    </nav>
+
+  </div>
+
+  <!-- ==================== CART SLIDE-OUT DRAWER ==================== -->
+  <div class="cart-drawer-overlay" id="cart-drawer-overlay">
+    <div class="cart-drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-drawer-title">
+      <div class="drawer-header">
+        <div class="drawer-title-group">
+          <h2 class="drawer-title" id="cart-drawer-title">Wholesale Cart</h2>
+          <span class="drawer-store-tag" id="drawer-store-tag">📍 Bhimadole Branch</span>
+        </div>
+        <button class="drawer-close-btn" id="close-cart-btn" aria-label="Close cart">✕</button>
+      </div>
+
+      <!-- Free Delivery Progress Bar -->
+      <div class="free-delivery-bar">
+        <div class="delivery-status-text" id="delivery-threshold-text">
+          🎉 Free Cold-Chain Delivery Active on All Wholesale Orders!
+        </div>
+        <div class="delivery-progress-track">
+          <div class="delivery-progress-fill" style="width: 100%;"></div>
+        </div>
+      </div>
+
+      <!-- Cart Items List Container -->
+      <div class="drawer-body" id="cart-drawer-items">
+        <!-- Rendered by JS -->
+      </div>
+
+      <!-- Cart Bill Breakdown & WhatsApp Checkout -->
+      <div class="drawer-footer" id="cart-drawer-footer">
+        <div class="bill-breakdown">
+          <div class="bill-row">
+            <span>MRP Total</span>
+            <span id="bill-mrp-total">₹0</span>
+          </div>
+          <div class="bill-row savings-row">
+            <span>Wholesale Partner Discount</span>
+            <span class="green-text" id="bill-discount-total">- ₹0</span>
+          </div>
+          <div class="bill-row">
+            <span>Refrigerated Delivery (-18°C)</span>
+            <span class="green-text">FREE</span>
+          </div>
+          <div class="bill-row total-row">
+            <span>Total Wholesale Amount</span>
+            <span class="total-amount" id="bill-final-total">₹0</span>
+          </div>
+        </div>
+
+        <div class="checkout-actions">
+          <button class="btn-checkout-whatsapp" id="btn-cart-whatsapp-checkout">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+            </svg>
+            <span>Proceed to WhatsApp Order ➔</span>
+          </button>
+          <button class="btn-schedule-bulk-link" id="btn-goto-schedule">
+            Or Schedule Date & Time Slot Delivery
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== WHOLESALE ACCOUNT / PARTNER MODAL ==================== -->
+  <div class="modal-overlay" id="account-modal-overlay">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3>Wholesale Partner Portal</h3>
+        <button class="modal-close-btn" id="close-account-modal">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="partner-perks-box">
+          <div class="perk-item">
+            <span class="perk-icon">🏷️</span>
+            <div>
+              <strong>Direct Manufacturer Wholesale Price</strong>
+              <p>Save 15% to 25% compared to retail MRP on every 4L/5L tub.</p>
+            </div>
+          </div>
+          <div class="perk-item">
+            <span class="perk-icon">📋</span>
+            <div>
+              <strong>GST Tax Invoicing</strong>
+              <p>100% tax compliant billing for caterers, restaurants and party organizers.</p>
+            </div>
+          </div>
+          <div class="perk-item">
+            <span class="perk-icon">🚚</span>
+            <div>
+              <strong>Priority 24h Cold-Van Route</strong>
+              <p>Dispatched from Bhimadole in sealed thermo-chambers.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="partner-contact-box">
+          <h4>Have Special Wholesale Requirements?</h4>
+          <p>For orders exceeding 50 Litres or weekly contract supply, speak directly with our supply head:</p>
+          <a href="https://wa.me/918143158474?text=Hi%20SP%20Ice%20Creams%2C%20I%20want%20to%20register%20as%20a%20B2B%20Wholesale%20Partner"
+            target="_blank" class="partner-wa-btn">
+            Chat on WhatsApp (+91 81431 58474)
+          </a>
+          <a href="mailto:psairam8474@gmail.com?subject=SP%20Ice%20Creams%20B2B%20Wholesale%20Inquiry"
+            class="partner-email-btn">
+            Email Supply Head (psairam8474@gmail.com)
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== PRODUCT IMAGE LIGHTBOX MODAL ==================== -->
+  <div class="modal-overlay" id="image-lightbox-overlay" aria-hidden="true">
+    <div class="lightbox-card" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+      <div class="lightbox-header">
+        <div>
+          <h3 id="lightbox-title">Product Preview</h3>
+          <span class="lightbox-counter" id="lightbox-counter">1 / 4</span>
+        </div>
+        <button class="modal-close-btn" id="close-lightbox-btn" aria-label="Close image preview">✕</button>
+      </div>
+      <div class="lightbox-stage p-4 bg-white">
+        <button class="carousel-nav-btn carousel-prev lightbox-nav-btn" id="lightbox-prev-btn"
+          aria-label="Previous image">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <polyline points="15 18 9 12 15 6"></polyline>
+          </svg>
+        </button>
+        <img src="" alt="" id="lightbox-img"
+          class="lightbox-img max-w-full max-h-[75vh] w-auto h-auto mx-auto object-contain"
+          style="object-fit: contain;">
+        <button class="carousel-nav-btn carousel-next lightbox-nav-btn" id="lightbox-next-btn" aria-label="Next image">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </button>
+        <div class="carousel-caption-pill lightbox-caption" id="lightbox-caption">1. Outer Tub</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== TOAST NOTIFICATION ==================== -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- Application Script -->
+  <script src="app.js?v=56"></script>
+</body>
+
+</html>
