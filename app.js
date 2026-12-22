@@ -1009,17 +1009,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // Update cart indicators
   updateCartUI();
-
-  // Splash Screen Fade Out after 1.5 seconds
-  const splashScreen = document.getElementById("splash-screen");
-  if (splashScreen) {
-    setTimeout(() => {
-      splashScreen.classList.add("fade-out");
-      setTimeout(() => {
-        splashScreen.style.display = "none";
-      }, 500);
-    }, 1500);
-  }
 });
 
 /**

@@ -4,10 +4,9 @@ const APP_SHELL_URLS = [
   "./index.html",
   "./styles.css",
   "./app.js",
-  "./manifest.webmanifest",
-  "./images/sp-brand-icon.png",
-  "./images/sp-brand-logo.png",
-  "./images/sp-maskable-icon.png"
+  "./manifest.webmanifest?v=3",
+  "./images/sp-brand-icon.png?v=3",
+  "./images/sp-brand-logo.png?v=3"
 ];
 
 self.addEventListener("install", (event) => {
