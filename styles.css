@@ -1229,6 +1229,7 @@ body {
   aspect-ratio: 1 / 0.88;
   background-color: #f8fafc;
   overflow: hidden;
+  cursor: pointer;
 }
 
 .carousel-track {
@@ -1241,7 +1242,7 @@ body {
   scrollbar-width: none;
   -ms-overflow-style: none;
   -webkit-overflow-scrolling: touch;
-  cursor: grab;
+  cursor: pointer;
 }
 
 .carousel-track::-webkit-scrollbar {
@@ -3781,7 +3782,7 @@ body {
 .carousel-flip-btn {
   position: absolute;
   top: 10px;
-  left: 46px;
+  left: 10px;
   z-index: 3;
   height: 30px;
   padding: 0 9px;
@@ -4183,7 +4184,7 @@ body {
 @media (max-width: 480px) {
   .carousel-flip-btn {
     top: 7px;
-    left: 36px;
+    left: 7px;
     height: 25px;
     padding: 0 7px;
     font-size: 0.58rem;

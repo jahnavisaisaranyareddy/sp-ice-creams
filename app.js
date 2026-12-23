@@ -1639,16 +1639,7 @@ function buildProductCardHtml(product) {
         <span class="card-top-discount">${product.discountBadge}</span>
       </div>
 
-      <div class="${imageBoxClasses}" data-product-id="${product.id}" data-slide-index="0">
-        <button type="button" class="carousel-zoom-btn" aria-label="Zoom product images" data-id="${product.id}">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-            <circle cx="11" cy="11" r="7"></circle>
-            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-            <line x1="11" y1="8" x2="11" y2="14"></line>
-            <line x1="8" y1="11" x2="14" y2="11"></line>
-          </svg>
-        </button>
-
+      <div class="${imageBoxClasses} cursor-pointer" data-product-id="${product.id}" data-slide-index="0">
         <button type="button" class="carousel-flip-btn" aria-label="Flip between 4L pack and scoop view" title="3D Flip Pack / Scoop">
           🔄 Pack / Scoop
         </button>
@@ -1742,7 +1733,6 @@ function initCardCarousel(box) {
   const track = box.querySelector(".carousel-track");
   const prevBtn = box.querySelector(".carousel-prev");
   const nextBtn = box.querySelector(".carousel-next");
-  const zoomBtn = box.querySelector(".carousel-zoom-btn");
   const counterEl = box.querySelector(".carousel-counter");
   const captionEl = box.querySelector(".carousel-caption-pill");
   const slides = box.querySelectorAll(".carousel-slide");
@@ -1793,12 +1783,14 @@ function initCardCarousel(box) {
 
   // Desktop mouse drag-to-scroll support alongside native touch swipe
   let isDown = false;
+  let hasDragged = false;
   let startX = 0;
   let startScrollLeft = 0;
 
   track.addEventListener("mousedown", (e) => {
     if (e.button !== 0) return;
     isDown = true;
+    hasDragged = false;
     startX = e.pageX;
     startScrollLeft = track.scrollLeft;
     track.classList.add("is-dragging");
@@ -1811,25 +1803,29 @@ function initCardCarousel(box) {
     const width = track.clientWidth || 1;
     const nearest = Math.max(0, Math.min(total - 1, Math.round(track.scrollLeft / width)));
     scrollToSlide(nearest);
+    if (hasDragged) {
+      setTimeout(() => { hasDragged = false; }, 60);
+    }
   };
 
   track.addEventListener("mousemove", (e) => {
     if (!isDown) return;
     e.preventDefault();
     const dx = e.pageX - startX;
+    if (Math.abs(dx) > 6) hasDragged = true;
     track.scrollLeft = startScrollLeft - dx;
   });
 
   track.addEventListener("mouseup", endDrag);
   track.addEventListener("mouseleave", endDrag);
 
-  if (zoomBtn) {
-    zoomBtn.addEventListener("click", (e) => {
-      e.stopPropagation();
-      const currentIdx = Number(box.getAttribute("data-slide-index") || 0);
-      openImageLightbox(productId, currentIdx);
-    });
-  }
+  // Clicking or tapping anywhere on the product image opens zoom modal at current slide
+  box.addEventListener("click", (e) => {
+    if (hasDragged) return;
+    if (e.target.closest(".carousel-nav-btn, .carousel-flip-btn")) return;
+    const currentIdx = Number(box.getAttribute("data-slide-index") || 0);
+    openImageLightbox(productId, currentIdx);
+  });
 
   // 3D Flip button: toggles between 4L Parlour Pack Box slide & Open Scoop Bowl slide
   const flipBtn = box.querySelector(".carousel-flip-btn");
