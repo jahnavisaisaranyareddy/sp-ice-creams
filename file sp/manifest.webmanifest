@@ -12,16 +12,16 @@
   "categories": ["food", "shopping", "business"],
   "icons": [
     {
-      "src": "images/sp-brand-icon.png?v=3",
+      "src": "images/sp-brand-icon.png",
       "sizes": "256x256",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "images/sp-brand-logo.png?v=3",
-      "sizes": "512x512",
+      "src": "images/sp-brand-logo.png",
+      "sizes": "1024x1024",
       "type": "image/png",
-      "purpose": "any"
+      "purpose": "any maskable"
     }
   ]
 }
