@@ -18,7 +18,6 @@ const PRODUCTS = [
     mrp: 520,
     discountBadge: "19% OFF",
     specialTag: "BESTSELLER",
-    deliveryTag: "⚡ 24h Delivery",
     image: "images/black-currant/1-black-currant-bowl.jpg",
     images: [
       { url: "images/black-currant/1-black-currant-bowl.jpg", label: "1. Glass Bowl Scoops" },
@@ -38,7 +37,6 @@ const PRODUCTS = [
     mrp: 580,
     discountBadge: "21% OFF",
     specialTag: "HIGH DEMAND",
-    deliveryTag: "⚡ 24h Delivery",
     image: "images/chocolate/3-scoop-bowl.jpg",
     images: [
       { url: "images/chocolate/3-scoop-bowl.jpg", label: "1. Glass Bowl Scoops" },
@@ -58,7 +56,6 @@ const PRODUCTS = [
     mrp: 550,
     discountBadge: "18% OFF",
     specialTag: "SUMMER SPECIAL",
-    deliveryTag: "⚡ 24h Delivery",
     image: "images/mango/1-mango-angled.jpg",
     images: [
       { url: "images/mango/1-mango-angled.jpg", label: "1. Mango Bowl & Pack" },
@@ -78,7 +75,6 @@ const PRODUCTS = [
     mrp: 480,
     discountBadge: "21% OFF",
     specialTag: "CATERING FAVORITE",
-    deliveryTag: "⚡ 24h Delivery",
     image: "images/tutti-fruity/1-tutti-fruity-bowl.jpg",
     images: [
       { url: "images/tutti-fruity/1-tutti-fruity-bowl.jpg", label: "1. Glass Bowl Scoops" },
@@ -98,7 +94,6 @@ const PRODUCTS = [
     mrp: 680,
     discountBadge: "20% OFF",
     specialTag: "ROYAL WEDDING",
-    deliveryTag: "⚡ 24h Delivery",
     image: "images/american-nuts/1-american-nuts-bowl.jpg",
     images: [
       { url: "images/american-nuts/1-american-nuts-bowl.jpg", label: "1. Glass Bowl Scoop" },
@@ -118,7 +113,6 @@ const PRODUCTS = [
     mrp: 620,
     discountBadge: "21% OFF",
     specialTag: "GOURMET",
-    deliveryTag: "⚡ 24h Delivery",
     image: "images/kesar-pista/1-kesar-pista-bowl.jpg",
     images: [
       { url: "images/kesar-pista/1-kesar-pista-bowl.jpg", label: "1. Glass Bowl Scoops" },
@@ -138,7 +132,6 @@ const PRODUCTS = [
     mrp: 480,
     discountBadge: "21% OFF",
     specialTag: "KIDS FAVORITE",
-    deliveryTag: "⚡ 24h Delivery",
     image: "images/strawberry/1-strawberry-label.jpg",
     images: [
       { url: "images/strawberry/1-strawberry-label.jpg", label: "1. Strawberry Supreme Label" },
@@ -158,7 +151,6 @@ const PRODUCTS = [
     mrp: 560,
     discountBadge: "21% OFF",
     specialTag: "PREMIUM",
-    deliveryTag: "⚡ 24h Delivery",
     image: "images/mawa-badam/1-mawa-badam-bowl.jpg",
     images: [
       { url: "images/mawa-badam/1-mawa-badam-bowl.jpg", label: "1. Glass Bowl Scoops" },
@@ -180,7 +172,6 @@ const PRODUCTS = [
     mrp: 750,
     discountBadge: "20% OFF",
     specialTag: "BESTSELLER",
-    deliveryTag: "⚡ 24h Delivery",
     image: "images/magic-bubble/1-magic-bubble-bowl.jpg",
     images: [
       { url: "images/magic-bubble/1-magic-bubble-bowl.jpg", label: "1. Glass Bowl Scoops" },
@@ -200,7 +191,6 @@ const PRODUCTS = [
     mrp: 690,
     discountBadge: "22% OFF",
     specialTag: "TRADITIONAL",
-    deliveryTag: "⚡ 24h Delivery",
     image: "images/sapota/1-sapota-bowl.jpg",
     images: [
       { url: "images/sapota/1-sapota-bowl.jpg", label: "1. Glass Bowl Scoops" },
@@ -220,7 +210,6 @@ const PRODUCTS = [
     mrp: 600,
     discountBadge: "20% OFF",
     specialTag: "HIGH VOLUME",
-    deliveryTag: "⚡ 24h Delivery",
     image: "images/almond-gibbs/1-almond-gibbs-bowl.jpg",
     images: [
       { url: "images/almond-gibbs/1-almond-gibbs-bowl.jpg", label: "1. Glass Bowl Scoops" },
@@ -240,7 +229,6 @@ const PRODUCTS = [
     mrp: 660,
     discountBadge: "23% OFF",
     specialTag: "POPULAR",
-    deliveryTag: "⚡ 24h Delivery",
     image: "images/caramel-nuts/1-caramel-nuts-bowl.jpg",
     images: [
       { url: "images/caramel-nuts/1-caramel-nuts-bowl.jpg", label: "1. Glass Bowl Scoops" },
@@ -262,7 +250,6 @@ const PRODUCTS = [
     mrp: 2300,
     discountBadge: "24% OFF",
     specialTag: "MEGA SAVER",
-    deliveryTag: "⚡ 24h Delivery",
     image: "images/berry-berry/1-berry-berry-bowl.jpg",
     images: [
       { url: "images/berry-berry/1-berry-berry-bowl.jpg", label: "1. Glass Bowl Scoops" },
@@ -282,7 +269,6 @@ const PRODUCTS = [
     mrp: 1250,
     discountBadge: "22% OFF",
     specialTag: "COMPLETE SET",
-    deliveryTag: "⚡ 24h Delivery",
     image: "https://images.unsplash.com/photo-1580915411954-282cb1b0d780?auto=format&fit=crop&w=600&q=80",
     description: "1x Chocolate 4L tub, 1x Butterscotch 4L tub, Hershey's chocolate drizzle bottle and rainbow sprinkles."
   },
@@ -298,7 +284,6 @@ const PRODUCTS = [
     mrp: 295,
     discountBadge: "20% OFF",
     specialTag: "BESTSELLER",
-    deliveryTag: "⚡ 24h Delivery",
     image: "images/black-forest-1l/1-black-forest.jpg",
     images: [
       { url: "images/black-forest-1l/1-black-forest.jpg", label: "1. Glass Bowl Scoops" },
@@ -318,7 +303,6 @@ const PRODUCTS = [
     mrp: 160,
     discountBadge: "20% OFF",
     specialTag: "CLASSIC",
-    deliveryTag: "⚡ 24h Delivery",
     image: "images/butterscotch-1l/1-butterscotch.jpg",
     images: [
       { url: "images/butterscotch-1l/1-butterscotch.jpg", label: "1. Glass Bowl Scoops" },
@@ -338,7 +322,6 @@ const PRODUCTS = [
     mrp: 180,
     discountBadge: "20% OFF",
     specialTag: "SUMMER HIT",
-    deliveryTag: "⚡ 24h Delivery",
     noCrop: true,
     image: "images/alphonso-mango-700ml/1-alphonso-mango.jpg",
     images: [
@@ -359,7 +342,6 @@ const PRODUCTS = [
     mrp: 305,
     discountBadge: "20% OFF",
     specialTag: "KIDS FAVORITE",
-    deliveryTag: "⚡ 24h Delivery",
     image: "https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?auto=format&fit=crop&w=600&q=80",
     description: "Velvety vanilla cream packed with crunchy crushed Oreo cookie pieces in a convenient 700ml pack."
   },
@@ -373,7 +355,6 @@ const PRODUCTS = [
     mrp: 450,
     discountBadge: "16% OFF",
     specialTag: "PREMIUM",
-    deliveryTag: "⚡ 24h Delivery",
     image: "https://images.unsplash.com/photo-1576506295286-5cda18df43e7?auto=format&fit=crop&w=600&q=80",
     description: "Intense velvety dark chocolate Arun 1L family tub crafted for true cocoa lovers and dessert counters."
   },
@@ -387,7 +368,6 @@ const PRODUCTS = [
     mrp: 270,
     discountBadge: "19% OFF",
     specialTag: "FAMILY FAVORITE",
-    deliveryTag: "⚡ 24h Delivery",
     image: "https://images.unsplash.com/photo-1567206563064-6f60f40a2b57?auto=format&fit=crop&w=600&q=80",
     description: "Creamy golden butterscotch ice cream speckled with crunchy caramelized praline cashew bits in a 1L family tub."
   },
@@ -401,7 +381,6 @@ const PRODUCTS = [
     mrp: 260,
     discountBadge: "19% OFF",
     specialTag: "FRUIT CLASSIC",
-    deliveryTag: "⚡ 24h Delivery",
     image: "https://images.unsplash.com/photo-1587314168485-3236d6710814?auto=format&fit=crop&w=600&q=80",
     description: "Fresh, fruity strawberry cream ice cream with berry sweetness in a smooth 1L family pack."
   },
@@ -417,7 +396,6 @@ const PRODUCTS = [
     mrp: 55,
     discountBadge: "18% OFF",
     specialTag: "FAST SELLER",
-    deliveryTag: "⚡ 24h Delivery",
     noCrop: true,
     image: "images/cornetto-magnum-almond/1-magnum-almond-cone.jpg",
     images: [
@@ -437,7 +415,6 @@ const PRODUCTS = [
     mrp: 50,
     discountBadge: "20% OFF",
     specialTag: "POPULAR",
-    deliveryTag: "⚡ 24h Delivery",
     noCrop: true,
     image: "images/cornetto-disc-oreo/1-disc-oreo.jpg",
     images: [
@@ -457,7 +434,6 @@ const PRODUCTS = [
     mrp: 50,
     discountBadge: "20% OFF",
     specialTag: "SPECIAL",
-    deliveryTag: "⚡ 24h Delivery",
     noCrop: true,
     image: "images/cornetto-almond-crunch/3-almond-crunch.jpg",
     images: [
@@ -477,7 +453,6 @@ const PRODUCTS = [
     mrp: 65,
     discountBadge: "22% OFF",
     specialTag: "DISC EDITION",
-    deliveryTag: "⚡ 24h Delivery",
     noCrop: true,
     image: "images/cornetto-disc-choco-brownie/1-disc-choco-brownie.jpg",
     images: [
@@ -497,7 +472,6 @@ const PRODUCTS = [
     mrp: 110,
     discountBadge: "18% OFF",
     specialTag: "LUXURY",
-    deliveryTag: "⚡ 24h Delivery",
     image: "https://images.unsplash.com/photo-1501443762994-82bd5dace89a?auto=format&fit=crop&w=600&q=80",
     description: "Indulgent Magnum Belgian chocolate crackle shell and roasted Californian almonds atop a crunchy cone."
   },
@@ -511,7 +485,6 @@ const PRODUCTS = [
     mrp: 70,
     discountBadge: "21% OFF",
     specialTag: "TRENDING",
-    deliveryTag: "⚡ 24h Delivery",
     image: "https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?auto=format&fit=crop&w=600&q=80",
     description: "Crunchy Oreo cookie disc layered over creamy cookies-and-cream in a dark chocolate wafer cone."
   },
@@ -525,7 +498,6 @@ const PRODUCTS = [
     mrp: 55,
     discountBadge: "18% OFF",
     specialTag: "CRUNCHY",
-    deliveryTag: "⚡ 24h Delivery",
     noCrop: true,
     image: "images/cornetto-almond-crunch/3-almond-crunch.jpg",
     images: [
@@ -547,7 +519,6 @@ const PRODUCTS = [
     mrp: 110,
     discountBadge: "18% OFF",
     specialTag: "INDULGENT",
-    deliveryTag: "⚡ 24h Delivery",
     noCrop: true,
     image: "images/magnum-brownie/1-magnum-brownie.jpg",
     images: [
@@ -567,7 +538,6 @@ const PRODUCTS = [
     mrp: 110,
     discountBadge: "18% OFF",
     specialTag: "NEW ARRIVAL",
-    deliveryTag: "⚡ 24h Delivery",
     noCrop: true,
     image: "images/magnum-caramel-pop/1-magnum-caramel-pop.jpg",
     images: [
@@ -587,7 +557,6 @@ const PRODUCTS = [
     mrp: 100,
     discountBadge: "20% OFF",
     specialTag: "SIGNATURE",
-    deliveryTag: "⚡ 24h Delivery",
     noCrop: true,
     image: "https://drive.google.com/thumbnail?id=1c1VMyu4FIaPPhq1C9yVopivxbK8eCvjh&sz=w1000",
     images: [
@@ -607,7 +576,6 @@ const PRODUCTS = [
     mrp: 110,
     discountBadge: "18% OFF",
     specialTag: "PREMIUM",
-    deliveryTag: "⚡ 24h Delivery",
     noCrop: true,
     image: "https://images.unsplash.com/photo-1534706936160-d5ee67737249?auto=format&fit=crop&w=600&q=80",
     description: "Roasted pistachio ice cream dipped in smooth Belgian milk chocolate with pistachio nibs."
@@ -622,7 +590,6 @@ const PRODUCTS = [
     mrp: 110,
     discountBadge: "18% OFF",
     specialTag: "BESTSELLER",
-    deliveryTag: "⚡ 24h Delivery",
     noCrop: true,
     image: "images/magnum-almond-bar/1-magnum-almond-bar.jpg",
     images: [
@@ -642,7 +609,6 @@ const PRODUCTS = [
     mrp: 50,
     discountBadge: "20% OFF",
     specialTag: "CRUNCHY CORE",
-    deliveryTag: "⚡ 24h Delivery",
     noCrop: true,
     image: "https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=600&q=80",
     description: "Iconic Feast chocolate bar with Cadbury Crackle crispies and a solid chocolate core."
@@ -657,7 +623,6 @@ const PRODUCTS = [
     mrp: 25,
     discountBadge: "20% OFF",
     specialTag: "MASS SELLER",
-    deliveryTag: "⚡ 24h Delivery",
     noCrop: true,
     image: "https://images.unsplash.com/photo-1576506295286-5cda18df43e7?auto=format&fit=crop&w=600&q=80",
     description: "Classic creamy vanilla ice cream dipped in crisp milk chocolate coating (available in ₹10 & ₹20 packs)."
@@ -672,7 +637,6 @@ const PRODUCTS = [
     mrp: 45,
     discountBadge: "22% OFF",
     specialTag: "DOUBLE CHOCO",
-    deliveryTag: "⚡ 24h Delivery",
     noCrop: true,
     image: "https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=600&q=80",
     description: "Thick crunchy dark chocolate shell around rich cocoa ice cream with a solid chocolate fudge core."
@@ -687,7 +651,6 @@ const PRODUCTS = [
     mrp: 25,
     discountBadge: "20% OFF",
     specialTag: "KIDS HIT",
-    deliveryTag: "⚡ 24h Delivery",
     noCrop: true,
     image: "https://images.unsplash.com/photo-1488900128323-21503983a07e?auto=format&fit=crop&w=600&q=80",
     description: "Creamy vanilla-chocolate ice cream bar coated in milk chocolate and roasted crunchy nut bits."
@@ -704,7 +667,6 @@ const PRODUCTS = [
     mrp: 40,
     discountBadge: "25% OFF",
     specialTag: "TRADITIONAL",
-    deliveryTag: "⚡ 24h Delivery",
     noCrop: true,
     image: "https://images.unsplash.com/photo-1587314168485-3236d6710814?auto=format&fit=crop&w=600&q=80",
     description: "Rich slow-simmered malai kulfi infused with saffron strands and green pistachios."
@@ -719,7 +681,6 @@ const PRODUCTS = [
     mrp: 70,
     discountBadge: "21% OFF",
     specialTag: "PARTY FAVORITE",
-    deliveryTag: "⚡ 24h Delivery",
     noCrop: true,
     image: "https://images.unsplash.com/photo-1560008581-09826d1de69e?auto=format&fit=crop&w=600&q=80",
     description: "Classic tri-layer Cassatta wheel with sponge cake base, tutti fruity, and roasted cashews."
@@ -734,7 +695,6 @@ const PRODUCTS = [
     mrp: 45,
     discountBadge: "22% OFF",
     specialTag: "VALUE PICK",
-    deliveryTag: "⚡ 24h Delivery",
     noCrop: true,
     image: "https://images.unsplash.com/photo-1580915411954-282cb1b0d780?auto=format&fit=crop&w=600&q=80",
     description: "Soft dark cocoa biscuits sandwiching a thick slab of creamy vanilla ice cream."
@@ -749,7 +709,6 @@ const PRODUCTS = [
     mrp: 25,
     discountBadge: "20% OFF",
     specialTag: "FRUITY SWIRL",
-    deliveryTag: "⚡ 24h Delivery",
     noCrop: true,
     image: "https://images.unsplash.com/photo-1505394033641-40c6ad1178d7?auto=format&fit=crop&w=600&q=80",
     description: "Refreshing spiraled mango sorbet and creamy vanilla ice lolly stick for summer retail counters."
@@ -766,7 +725,6 @@ const PRODUCTS = [
     mrp: 80,
     discountBadge: "25% OFF",
     specialTag: "EVENT COOLER",
-    deliveryTag: "⚡ 24h Delivery",
     image: "https://images.unsplash.com/photo-1551538827-9c037cb4f32a?auto=format&fit=crop&w=600&q=80",
     description: "Chilled muddled garden mint, fresh lime zest, and sparkling soda for weddings and parties."
   },
@@ -780,7 +738,6 @@ const PRODUCTS = [
     mrp: 85,
     discountBadge: "24% OFF",
     specialTag: "PARTY HIT",
-    deliveryTag: "⚡ 24h Delivery",
     noCrop: true,
     image: "images/blue-lagoon/1-blue-lagoon.jpg",
     images: [
@@ -800,7 +757,6 @@ const PRODUCTS = [
     mrp: 75,
     discountBadge: "27% OFF",
     specialTag: "REFRESHING",
-    deliveryTag: "⚡ 24h Delivery",
     noCrop: true,
     image: "images/red-mocktail/1-red-mocktail.jpg",
     images: [
@@ -820,7 +776,6 @@ const PRODUCTS = [
     mrp: 90,
     discountBadge: "22% OFF",
     specialTag: "PREMIUM",
-    deliveryTag: "⚡ 24h Delivery",
     image: "https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=600&q=80",
     description: "Sparkling mixed berry mocktail with tangy cranberry-strawberry notes for festive counters."
   },
@@ -836,7 +791,6 @@ const PRODUCTS = [
     mrp: 25,
     discountBadge: "20% OFF",
     specialTag: "CLASSIC",
-    deliveryTag: "⚡ 24h Delivery",
     image: "https://images.unsplash.com/photo-1549395156-e0c1fe6fc7a5?auto=format&fit=crop&w=600&q=80",
     description: "Smooth, creamy classic vanilla cup packed cleanly for events, retail freezers, and quick desserts."
   },
@@ -850,7 +804,6 @@ const PRODUCTS = [
     mrp: 25,
     discountBadge: "20% OFF",
     specialTag: "FRUIT CUP",
-    deliveryTag: "⚡ 24h Delivery",
     image: "https://images.unsplash.com/photo-1587314168485-3236d6710814?auto=format&fit=crop&w=600&q=80",
     description: "Sweet, refreshing pink strawberry ice cream cup ideal for kids, birthday parties, and retail counters."
   },
@@ -864,7 +817,6 @@ const PRODUCTS = [
     mrp: 30,
     discountBadge: "17% OFF",
     specialTag: "CRUNCHY",
-    deliveryTag: "⚡ 24h Delivery",
     image: "https://images.unsplash.com/photo-1567206563064-6f60f40a2b57?auto=format&fit=crop&w=600&q=80",
     description: "Golden caramel butterscotch ice cream speckled with crunchy praline bits in a single-serve cup."
   },
@@ -878,7 +830,6 @@ const PRODUCTS = [
     mrp: 30,
     discountBadge: "17% OFF",
     specialTag: "KIDS FAVORITE",
-    deliveryTag: "⚡ 24h Delivery",
     image: "https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=600&q=80",
     description: "Rich cocoa chocolate ice cream in a convenient 100ml cup for parlours and party distributions."
   },
@@ -892,7 +843,6 @@ const PRODUCTS = [
     mrp: 45,
     discountBadge: "22% OFF",
     specialTag: "NUTTY MIX",
-    deliveryTag: "⚡ 24h Delivery",
     image: "https://images.unsplash.com/photo-1576506295286-5cda18df43e7?auto=format&fit=crop&w=600&q=80",
     description: "Creamy ice cream loaded with roasted cashews, almonds, chocolate chips, and jelly bites in a 120ml cup."
   },
@@ -906,7 +856,6 @@ const PRODUCTS = [
     mrp: 50,
     discountBadge: "20% OFF",
     specialTag: "BESTSELLER",
-    deliveryTag: "⚡ 24h Delivery",
     image: "https://images.unsplash.com/photo-1515037893149-de7f840978e2?auto=format&fit=crop&w=600&q=80",
     description: "Velvety dark chocolate ice cream layered with soft brownie chunks and fudge swirls in a cup."
   },
@@ -920,7 +869,6 @@ const PRODUCTS = [
     mrp: 45,
     discountBadge: "22% OFF",
     specialTag: "SUNDAE",
-    deliveryTag: "⚡ 24h Delivery",
     image: "https://images.unsplash.com/photo-1570197788417-0e82375c9371?auto=format&fit=crop&w=600&q=80",
     description: "Layered vanilla sundae cup topped with rich chocolate fudge ripple and crisp nuts."
   },
@@ -934,7 +882,6 @@ const PRODUCTS = [
     mrp: 45,
     discountBadge: "22% OFF",
     specialTag: "BERRY SWIRL",
-    deliveryTag: "⚡ 24h Delivery",
     image: "https://images.unsplash.com/photo-1501443762994-82bd5dace89a?auto=format&fit=crop&w=600&q=80",
     description: "Creamy vanilla and strawberry sundae cup swirled with sweet ruby berry sauce."
   },
@@ -948,7 +895,6 @@ const PRODUCTS = [
     mrp: 55,
     discountBadge: "18% OFF",
     specialTag: "TRENDING",
-    deliveryTag: "⚡ 24h Delivery",
     image: "https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?auto=format&fit=crop&w=600&q=80",
     description: "Smooth vanilla cream packed with crushed crunchy Oreo chocolate cookies in a 120ml cup."
   }
@@ -1664,7 +1610,6 @@ function buildProductCardHtml(product) {
       <div class="product-details">
         <div class="product-meta-row">
           <span class="product-category-label">${product.categoryLabel}</span>
-          <span class="delivery-chip">${product.deliveryTag}</span>
         </div>
         <h3 class="product-name">${product.name}</h3>
         <div class="product-size-unit">
@@ -2388,7 +2333,7 @@ function handleCartDirectWhatsAppCheckout() {
 // ==========================================
 function handleShareStore() {
   const shareTitle = "SP Ice Creams - Quality Wholesale & Bulk Ice Cream Supplier";
-  const shareText = "Order premium 4L/5L wholesale ice cream tubs, cones and kulfi at direct factory rates in Bhimadole. 24h cold-chain delivery!";
+  const shareText = "Order premium 4L/5L wholesale ice cream tubs, cones and kulfi at direct factory rates in Bhimadole. Cold-chain delivery!";
   const shareUrl = window.location.href;
 
   if (navigator.share) {
