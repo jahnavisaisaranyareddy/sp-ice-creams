@@ -750,29 +750,21 @@ body {
 }
 
 .hero-banner-card {
-  background: linear-gradient(135deg, #881337 0%, #be123c 45%, #ea580c 100%);
-  border-radius: var(--radius-lg);
-  padding: 1.75rem 2rem;
-  color: #ffffff;
+  background: transparent;
+  border-radius: 0;
+  padding: 0.25rem 0;
+  color: var(--text-main);
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: center;
   gap: 1.5rem;
   position: relative;
-  overflow: hidden;
-  box-shadow: 0 12px 32px rgba(190, 18, 60, 0.22);
+  overflow: visible;
+  box-shadow: none;
 }
 
 .hero-banner-card::before {
-  content: '';
-  position: absolute;
-  top: -60px;
-  right: -60px;
-  width: 220px;
-  height: 220px;
-  border-radius: 50%;
-  background: rgba(255, 255, 255, 0.08);
-  pointer-events: none;
+  display: none;
 }
 
 .hero-content {
@@ -3098,8 +3090,8 @@ body {
 
   .hero-banner-card {
     flex-direction: column;
-    padding: 1.1rem 1rem;
-    text-align: left;
+    padding: 0.25rem 0;
+    text-align: center;
   }
 
   .hero-heading {
@@ -3572,8 +3564,8 @@ body {
   position: relative;
   overflow: visible;
   justify-content: center;
-  padding: 1.5rem;
-  box-shadow: 0 28px 56px -16px rgba(225, 29, 72, 0.32), 0 8px 0 rgba(190, 18, 60, 0.22);
+  padding: 0.25rem 0;
+  box-shadow: none;
 }
 
 .hero-decorative-visual {
@@ -3589,11 +3581,11 @@ body {
   width: 330px;
   height: 320px;
   border-radius: 24px;
-  background: linear-gradient(145deg, rgba(255, 255, 255, 0.24) 0%, rgba(255, 255, 255, 0.08) 100%);
-  border: 1.5px solid rgba(255, 255, 255, 0.42);
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.92) 0%, rgba(248, 250, 252, 0.78) 100%);
+  border: 1.5px solid rgba(226, 232, 240, 0.95);
   box-shadow:
-    0 24px 48px rgba(15, 23, 42, 0.24),
-    inset 0 1px 1px rgba(255, 255, 255, 0.6);
+    0 20px 44px rgba(15, 23, 42, 0.12),
+    inset 0 1px 1px rgba(255, 255, 255, 0.85);
   overflow: hidden;
   display: flex;
   flex-direction: column;
