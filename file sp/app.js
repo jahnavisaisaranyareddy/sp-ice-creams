@@ -1375,7 +1375,7 @@ const FIRST_SLIDE_LABEL_BY_CATEGORY = {
 };
 
 const CATEGORY_ROW_META = [
-  { key: "tubs", emoji: "📦", title: "4L Parlour Packs / Bulk Tubs" },
+  { key: "tubs", emoji: "📦", title: "4L Bulk Packs" },
   { key: "family-tubs", emoji: "🍨", title: "1L & Family Tub Packs" },
   { key: "cones", emoji: "🍦", title: "Crispy Cones" },
   { key: "bars", emoji: "🍫", title: "Ice Cream Bars" },
