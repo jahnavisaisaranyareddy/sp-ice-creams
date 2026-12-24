@@ -1,12 +1,12 @@
-const CACHE_NAME = "sp-ice-creams-app-v7";
+const CACHE_NAME = "sp-ice-creams-app-v8";
 const APP_SHELL_URLS = [
   "./",
   "./index.html",
   "./styles.css",
   "./app.js",
-  "./manifest.webmanifest",
-  "./images/sp-brand-icon.png",
-  "./images/sp-brand-logo.png"
+  "./manifest.webmanifest?v=4",
+  "./images/sp-app-cart-icon.png",
+  "./images/sp-app-cart-logo.png"
 ];
 
 self.addEventListener("install", (event) => {
