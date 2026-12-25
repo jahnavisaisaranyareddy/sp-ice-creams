@@ -47,7 +47,7 @@
   <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
 
   <!-- Stylesheet -->
-  <link rel="stylesheet" href="styles.css?v=25">
+  <link rel="stylesheet" href="styles.css?v=26">
 </head>
 
 <body>
@@ -268,6 +268,11 @@
         <div class="hero-banner-card">
           <div class="hero-decorative-visual">
             <div class="hero-3d-stage backdrop-blur-xl" id="hero-3d-stage">
+              <div class="hero-bokeh-backdrop" aria-hidden="true">
+                <span class="hero-bokeh-orb bokeh-1"></span>
+                <span class="hero-bokeh-orb bokeh-2"></span>
+                <span class="hero-bokeh-orb bokeh-3"></span>
+              </div>
               <div class="hero-3d-top-pills">
                 <span class="tub-badge">⭐ BESTSELLER</span>
                 <span class="hero-3d-hint" id="hero-3d-hint">🖱️ Drag to Spin 3D</span>
@@ -278,9 +283,17 @@
                   loading="eager">
               </div>
               <div class="hero-3d-bottom-bar">
-                <button type="button" class="hero-3d-mode-btn" id="hero-3d-mode-btn" title="Switch 3D Showcase">
-                  🔄 Cone / Tub
-                </button>
+                <div class="hero-3d-mode-row">
+                  <button type="button" class="hero-3d-mode-btn" id="hero-3d-mode-btn" title="Switch 3D Showcase">
+                    🔄 Cone / Tub
+                  </button>
+                </div>
+                <div class="hero-flavor-pills" id="hero-flavor-pills" role="group" aria-label="Select 3D scoop flavor">
+                  <button type="button" class="hero-flavor-pill active" data-hero-flavor="butterscotch">🍯 Butterscotch</button>
+                  <button type="button" class="hero-flavor-pill" data-hero-flavor="mango">🥭 Mango</button>
+                  <button type="button" class="hero-flavor-pill" data-hero-flavor="chocolate">🍫 Chocolate</button>
+                  <button type="button" class="hero-flavor-pill" data-hero-flavor="strawberry">🍓 Strawberry</button>
+                </div>
               </div>
             </div>
           </div>
@@ -887,7 +900,7 @@
   <div class="toast-container" id="toast-container"></div>
 
   <!-- Application Script -->
-  <script src="app.js?v=69"></script>
+  <script src="app.js?v=70"></script>
 </body>
 
 </html>

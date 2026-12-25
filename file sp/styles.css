@@ -1972,7 +1972,7 @@ body {
   border-bottom: none;
 }
 
-.summary-line > span:first-child {
+.summary-line>span:first-child {
   flex-shrink: 0;
 }
 
@@ -3578,19 +3578,60 @@ body {
 
 .hero-3d-stage {
   position: relative;
-  width: 330px;
-  height: 320px;
-  border-radius: 24px;
-  background: linear-gradient(145deg, rgba(255, 255, 255, 0.92) 0%, rgba(248, 250, 252, 0.78) 100%);
-  border: 1.5px solid rgba(226, 232, 240, 0.95);
+  width: 356px;
+  height: 360px;
+  border-radius: 26px;
+  background: radial-gradient(circle at 50% 42%, #FFF5EB 0%, #FFE4D2 54%, #FFD6C2 100%);
+  border: 1.5px solid rgba(251, 146, 60, 0.36);
   box-shadow:
-    0 20px 44px rgba(15, 23, 42, 0.12),
-    inset 0 1px 1px rgba(255, 255, 255, 0.85);
+    0 24px 52px -12px rgba(234, 88, 12, 0.24),
+    0 12px 28px rgba(15, 23, 42, 0.1),
+    inset 0 2px 4px rgba(255, 255, 255, 0.85);
   overflow: hidden;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   touch-action: pan-y;
+}
+
+.hero-bokeh-backdrop {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 0;
+}
+
+.hero-bokeh-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(22px);
+  opacity: 0.72;
+}
+
+.hero-bokeh-orb.bokeh-1 {
+  width: 140px;
+  height: 140px;
+  top: -24px;
+  left: -20px;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.92) 0%, rgba(253, 224, 71, 0.35) 100%);
+}
+
+.hero-bokeh-orb.bokeh-2 {
+  width: 165px;
+  height: 165px;
+  bottom: 24px;
+  right: -35px;
+  background: radial-gradient(circle, rgba(251, 113, 133, 0.42) 0%, rgba(255, 214, 194, 0) 75%);
+}
+
+.hero-bokeh-orb.bokeh-3 {
+  width: 120px;
+  height: 120px;
+  top: 42%;
+  left: 55%;
+  transform: translate(-50%, -50%);
+  background: radial-gradient(circle, rgba(255, 251, 235, 0.9) 0%, rgba(253, 186, 116, 0.25) 70%);
 }
 
 #hero-3d-canvas {
@@ -3636,14 +3677,60 @@ body {
 .hero-3d-bottom-bar {
   position: relative;
   z-index: 2;
-  padding: 0 12px 12px;
+  padding: 0 10px 10px;
   display: flex;
-  justify-content: flex-end;
+  flex-direction: column;
+  gap: 7px;
   pointer-events: none;
 }
 
-.hero-3d-bottom-bar .hero-3d-mode-btn {
+.hero-3d-mode-row {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.hero-3d-bottom-bar .hero-3d-mode-btn,
+.hero-3d-bottom-bar .hero-flavor-pill {
   pointer-events: auto;
+}
+
+.hero-flavor-pills {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  flex-wrap: nowrap;
+  background: rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.92);
+  padding: 4px;
+  border-radius: 9999px;
+  box-shadow: 0 6px 16px rgba(15, 23, 42, 0.1);
+}
+
+.hero-flavor-pill {
+  border: none;
+  background: transparent;
+  color: #334155;
+  font-family: var(--font-heading);
+  font-size: 0.65rem;
+  font-weight: 800;
+  padding: 4px 7px;
+  border-radius: 9999px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: transform 0.14s ease, background-color 0.18s ease, color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.hero-flavor-pill:hover {
+  background: rgba(255, 255, 255, 0.85);
+  color: #0f172a;
+}
+
+.hero-flavor-pill.active {
+  background: var(--brand-gradient);
+  color: #ffffff;
+  box-shadow: 0 2px 8px rgba(225, 29, 72, 0.3);
 }
 
 .hero-3d-mode-btn {
@@ -3829,9 +3916,11 @@ body {
   0% {
     transform: perspective(700px) rotateY(0deg) scale(1);
   }
+
   50% {
     transform: perspective(700px) rotateY(90deg) scale(0.92);
   }
+
   100% {
     transform: perspective(700px) rotateY(0deg) scale(1);
   }
@@ -4182,8 +4271,8 @@ body {
 
   .hero-3d-stage {
     width: 100%;
-    max-width: 340px;
-    height: 280px;
+    max-width: 356px;
+    height: 336px;
     margin: 0 auto;
   }
 
@@ -4194,6 +4283,23 @@ body {
 }
 
 @media (max-width: 480px) {
+  .hero-flavor-pills {
+    gap: 2px;
+    padding: 3px;
+    max-width: 100%;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .hero-flavor-pills::-webkit-scrollbar {
+    display: none;
+  }
+
+  .hero-flavor-pill {
+    font-size: 0.58rem;
+    padding: 4px 6px;
+  }
+
   .carousel-flip-btn {
     top: 7px;
     left: 7px;
@@ -4210,6 +4316,7 @@ body {
 }
 
 @media (prefers-reduced-motion: reduce) {
+
   .product-card,
   .product-image-box,
   .parallax-orb,

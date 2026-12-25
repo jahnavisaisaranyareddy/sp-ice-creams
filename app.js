@@ -2426,6 +2426,62 @@ function createWaffleTexture() {
 }
 
 /**
+ * Create procedural creamy ice cream micro-swirl texture for bump & richness
+ */
+function createCreamyScoopTexture() {
+  const size = 256;
+  const cvs = document.createElement("canvas");
+  cvs.width = size;
+  cvs.height = size;
+  const ctx = cvs.getContext("2d");
+
+  ctx.fillStyle = "#e6e6e6";
+  ctx.fillRect(0, 0, size, size);
+
+  for (let i = 0; i < 650; i++) {
+    const x = (Math.sin(i * 12.9898) * 0.5 + 0.5) * size;
+    const y = (Math.cos(i * 78.233) * 0.5 + 0.5) * size;
+    const r = 2 + (i % 7);
+    ctx.fillStyle = i % 2 === 0 ? "rgba(255,255,255,0.22)" : "rgba(180,180,180,0.18)";
+    ctx.beginPath();
+    ctx.arc(x, y, r, 0, Math.PI * 2);
+    ctx.fill();
+  }
+
+  ctx.strokeStyle = "rgba(255,255,255,0.25)";
+  ctx.lineWidth = 3;
+  for (let y = 16; y < size; y += 26) {
+    ctx.beginPath();
+    ctx.moveTo(0, y);
+    ctx.bezierCurveTo(size * 0.33, y - 10, size * 0.66, y + 10, size, y);
+    ctx.stroke();
+  }
+
+  const tex = new THREE.CanvasTexture(cvs);
+  tex.wrapS = THREE.RepeatWrapping;
+  tex.wrapT = THREE.RepeatWrapping;
+  return tex;
+}
+
+/**
+ * Create soft circular contact shadow texture beneath 3D tub/cone
+ */
+function createContactShadowTexture() {
+  const size = 256;
+  const cvs = document.createElement("canvas");
+  cvs.width = size;
+  cvs.height = size;
+  const ctx = cvs.getContext("2d");
+  const grad = ctx.createRadialGradient(size / 2, size / 2, 10, size / 2, size / 2, size / 2);
+  grad.addColorStop(0, "rgba(124, 45, 18, 0.36)");
+  grad.addColorStop(0.5, "rgba(124, 45, 18, 0.16)");
+  grad.addColorStop(1, "rgba(124, 45, 18, 0)");
+  ctx.fillStyle = grad;
+  ctx.fillRect(0, 0, size, size);
+  return new THREE.CanvasTexture(cvs);
+}
+
+/**
  * Build interactive 3D Gourmet Ice Cream Cone group
  */
 function build3DIceCreamCone() {
@@ -2452,15 +2508,21 @@ function build3DIceCreamCone() {
   collar.position.y = 0.28;
   group.add(collar);
 
+  const creamyTex = createCreamyScoopTexture();
+  const coneScoopMats = [];
+
   const makeScoop = (radius, colorHex, yPos, xPos = 0, zPos = 0) => {
     const scoopGroup = new THREE.Group();
     const scoopMat = new THREE.MeshPhysicalMaterial({
       color: colorHex,
+      bumpMap: creamyTex,
+      bumpScale: 0.035,
       roughness: 0.28,
       metalness: 0.02,
-      clearcoat: 0.35,
-      clearcoatRoughness: 0.28
+      clearcoat: 0.38,
+      clearcoatRoughness: 0.24
     });
+    coneScoopMats.push(scoopMat);
     const main = new THREE.Mesh(new THREE.SphereGeometry(radius, 32, 24), scoopMat);
     scoopGroup.add(main);
 
@@ -2486,6 +2548,8 @@ function build3DIceCreamCone() {
   group.add(makeScoop(0.84, 0xfde68a, 0.58, 0, 0));
   group.add(makeScoop(0.68, 0xfb7185, 1.24, -0.18, 0.14));
   group.add(makeScoop(0.62, 0x78350f, 1.32, 0.26, -0.12));
+
+  group.userData.scoopMats = coneScoopMats;
 
   // Glossy Cherry on Top
   const cherryMat = new THREE.MeshPhysicalMaterial({
@@ -2586,6 +2650,8 @@ function build3DParlourTub() {
     logoFaceMat
   ]);
   boxMesh.position.y = -0.6;
+  boxMesh.castShadow = true;
+  boxMesh.receiveShadow = true;
   group.add(boxMesh);
 
   // Subtle Rose-Red Rim Trim around bottom edge
@@ -2616,40 +2682,118 @@ function build3DParlourTub() {
   bowlBase.position.y = 0.22;
   group.add(bowlBase);
 
-  // Twin Scoops inside the Bowl
-  const scoop1 = new THREE.Mesh(
-    new THREE.SphereGeometry(0.38, 28, 22),
-    new THREE.MeshPhysicalMaterial({ color: 0xfbbf24, roughness: 0.3, clearcoat: 0.35 })
-  );
-  scoop1.position.set(-0.22, 0.76, 0.06);
-  group.add(scoop1);
+  // Creamy Textured Triple Scoops inside the Bowl (Butterscotch default)
+  const creamyTex = createCreamyScoopTexture();
+  const makeBowlScoop = (radius, colorHex, x, y, z) => {
+    const sg = new THREE.Group();
+    const mat = new THREE.MeshPhysicalMaterial({
+      color: colorHex,
+      bumpMap: creamyTex,
+      bumpScale: 0.032,
+      roughness: 0.28,
+      metalness: 0.02,
+      clearcoat: 0.4,
+      clearcoatRoughness: 0.22
+    });
+    const sphere = new THREE.Mesh(new THREE.SphereGeometry(radius, 30, 24), mat);
+    sphere.castShadow = true;
+    sg.add(sphere);
 
-  const scoop2 = new THREE.Mesh(
-    new THREE.SphereGeometry(0.35, 28, 22),
-    new THREE.MeshPhysicalMaterial({ color: 0x78350f, roughness: 0.3, clearcoat: 0.35 })
+    const puffGeo = new THREE.SphereGeometry(radius * 0.27, 12, 10);
+    for (let i = 0; i < 8; i++) {
+      const a = (i / 8) * Math.PI * 2;
+      const puff = new THREE.Mesh(puffGeo, mat);
+      puff.position.set(Math.cos(a) * radius * 0.76, -radius * 0.42, Math.sin(a) * radius * 0.76);
+      sg.add(puff);
+    }
+    sg.position.set(x, y, z);
+    return { sg, mat };
+  };
+
+  const s1 = makeBowlScoop(0.39, 0xfbbf24, -0.22, 0.75, 0.08);
+  const s2 = makeBowlScoop(0.36, 0xfde68a, 0.24, 0.72, -0.05);
+  const s3 = makeBowlScoop(0.34, 0xf59e0b, 0.0, 0.92, 0.02);
+  group.add(s1.sg, s2.sg, s3.sg);
+
+  // Glossy Caramel / Chocolate Drizzle Topping Cap + Drops
+  const drizzleMat = new THREE.MeshPhysicalMaterial({
+    color: 0x78350f,
+    roughness: 0.14,
+    metalness: 0.04,
+    clearcoat: 1.0,
+    clearcoatRoughness: 0.06
+  });
+  const drizzleCap = new THREE.Mesh(
+    new THREE.SphereGeometry(0.24, 24, 16, 0, Math.PI * 2, 0, Math.PI * 0.45),
+    drizzleMat
   );
-  scoop2.position.set(0.24, 0.72, -0.06);
-  group.add(scoop2);
+  drizzleCap.position.set(0, 1.02, 0.02);
+  group.add(drizzleCap);
+
+  for (let i = 0; i < 5; i++) {
+    const a = (i / 5) * Math.PI * 2 + 0.3;
+    const drop = new THREE.Mesh(new THREE.CapsuleGeometry(0.032, 0.12, 4, 8), drizzleMat);
+    drop.position.set(Math.cos(a) * 0.24, 1.03, 0.02 + Math.sin(a) * 0.24);
+    drop.rotation.z = -Math.cos(a) * 0.42;
+    drop.rotation.x = Math.sin(a) * 0.42;
+    group.add(drop);
+  }
+
+  // Glossy Cherry on Top with Stem
+  const cherryMat = new THREE.MeshPhysicalMaterial({
+    color: 0xe11d48,
+    roughness: 0.1,
+    clearcoat: 1.0,
+    clearcoatRoughness: 0.05
+  });
+  const cherry = new THREE.Mesh(new THREE.SphereGeometry(0.14, 24, 18), cherryMat);
+  cherry.position.set(0.02, 1.32, 0.04);
+  group.add(cherry);
+
+  const stem = new THREE.Mesh(
+    new THREE.CylinderGeometry(0.014, 0.018, 0.18, 8),
+    new THREE.MeshStandardMaterial({ color: 0x15803d, roughness: 0.45 })
+  );
+  stem.position.set(0.05, 1.47, 0.04);
+  stem.rotation.z = -0.35;
+  group.add(stem);
+
+  // Golden Waffle Wafer Fan tucked into Scoops
+  const waferTex = createWaffleTexture();
+  const waferMat = new THREE.MeshStandardMaterial({
+    map: waferTex,
+    color: 0xfde68a,
+    roughness: 0.65,
+    metalness: 0.04
+  });
+  const wafer = new THREE.Mesh(new THREE.BoxGeometry(0.36, 0.56, 0.05), waferMat);
+  wafer.position.set(0.32, 1.05, -0.1);
+  wafer.rotation.set(0.15, -0.25, -0.38);
+  group.add(wafer);
 
   // White Tasting Spoon
   const spoonMat = new THREE.MeshStandardMaterial({ color: 0xffffff, roughness: 0.2 });
-  const spoon = new THREE.Mesh(new THREE.CapsuleGeometry(0.055, 0.9, 6, 10), spoonMat);
-  spoon.position.set(-0.46, 1.02, 0);
-  spoon.rotation.z = 0.38;
+  const spoon = new THREE.Mesh(new THREE.CapsuleGeometry(0.048, 0.85, 6, 10), spoonMat);
+  spoon.position.set(-0.46, 0.98, 0.06);
+  spoon.rotation.z = 0.42;
   group.add(spoon);
+
+  group.userData.scoopMats = [s1.mat, s2.mat, s3.mat];
+  group.userData.drizzleMat = drizzleMat;
 
   group.position.y = 0.1;
   return group;
 }
 
 /**
- * Initialize Three.js WebGL 3D Hero Scene with mouse/touch drag & floating pastel orbs
+ * Initialize Three.js WebGL 3D Hero Scene with studio lighting, contact shadow & flavor switcher
  */
 function initThreeHeroScene() {
   const stage = document.getElementById("hero-3d-stage");
   const canvas = document.getElementById("hero-3d-canvas");
   const fallback = document.getElementById("hero-3d-fallback");
   const modeBtn = document.getElementById("hero-3d-mode-btn");
+  const flavorPills = document.querySelectorAll(".hero-flavor-pill");
   if (!stage || !canvas) return;
 
   if (typeof THREE === "undefined") {
@@ -2673,25 +2817,31 @@ function initThreeHeroScene() {
   }
 
   renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+  renderer.shadowMap.enabled = true;
+  renderer.shadowMap.type = THREE.PCFSoftShadowMap;
 
   const scene = new THREE.Scene();
   const camera = new THREE.PerspectiveCamera(40, 1, 0.1, 50);
-  camera.position.set(0, 0.3, 6.2);
+  camera.position.set(0, 0.25, 6.2);
 
-  // Studio Three-Point Pastel Lighting
-  const ambient = new THREE.AmbientLight(0xffffff, 0.95);
+  // Warm 3-Point Studio Lighting with Soft Shadows
+  const ambient = new THREE.AmbientLight(0xfff8f1, 1.05);
   scene.add(ambient);
 
-  const keyLight = new THREE.DirectionalLight(0xfff7ed, 1.35);
-  keyLight.position.set(4, 6, 5);
+  const keyLight = new THREE.DirectionalLight(0xfff3e0, 1.45);
+  keyLight.position.set(4, 6.5, 5);
+  keyLight.castShadow = true;
+  keyLight.shadow.mapSize.width = 512;
+  keyLight.shadow.mapSize.height = 512;
+  keyLight.shadow.radius = 4;
   scene.add(keyLight);
 
-  const rimLight = new THREE.DirectionalLight(0xfda4af, 0.85);
-  rimLight.position.set(-5, 2, -4);
+  const rimLight = new THREE.DirectionalLight(0xfda4af, 0.95);
+  rimLight.position.set(-5, 2.5, -4);
   scene.add(rimLight);
 
-  const fillLight = new THREE.PointLight(0xfef08a, 0.7, 15);
-  fillLight.position.set(2, -2, 4);
+  const fillLight = new THREE.PointLight(0xfde68a, 0.85, 14);
+  fillLight.position.set(2.2, -2, 4);
   scene.add(fillLight);
 
   // Build Hero 3D Models (4L SP Logo Tub default + Cone toggle)
@@ -2705,20 +2855,39 @@ function initThreeHeroScene() {
   pivotGroup.add(tubModel);
   scene.add(pivotGroup);
 
-  // Floating Background Frosted Spheres & Pastel Sprinkles
+  // Soft Circular Contact Shadow directly underneath the Tub / Box
+  const contactShadowMesh = new THREE.Mesh(
+    new THREE.CircleGeometry(1.58, 36),
+    new THREE.MeshBasicMaterial({
+      map: createContactShadowTexture(),
+      transparent: true,
+      opacity: 0.78,
+      depthWrite: false
+    })
+  );
+  contactShadowMesh.rotation.x = -Math.PI / 2;
+  contactShadowMesh.position.set(0, -1.56, 0);
+  scene.add(contactShadowMesh);
+
+  // Floating Background Frosted Spheres & Accent Orbs
   const floaters = [];
+  const accentMaterials = [];
   const glassSphereMat = new THREE.MeshPhysicalMaterial({
     color: 0xffffff,
     transparent: true,
-    opacity: 0.42,
+    opacity: 0.45,
     roughness: 0.12,
     clearcoat: 1.0
   });
+  const orbAccentMat1 = new THREE.MeshStandardMaterial({ color: 0xf59e0b, roughness: 0.28 });
+  const orbAccentMat2 = new THREE.MeshStandardMaterial({ color: 0xfde68a, roughness: 0.32 });
+  accentMaterials.push(orbAccentMat1, orbAccentMat2);
+
   const orbConfigs = [
-    { r: 0.34, pos: [-2.1, 1.3, -1.4], mat: glassSphereMat, speed: 1.1 },
-    { r: 0.26, pos: [2.0, -1.0, -1.2], mat: glassSphereMat, speed: 1.4 },
-    { r: 0.22, pos: [1.9, 1.4, -1.8], mat: new THREE.MeshStandardMaterial({ color: 0xfda4af, roughness: 0.3 }), speed: 0.9 },
-    { r: 0.2, pos: [-1.85, -1.15, -1.3], mat: new THREE.MeshStandardMaterial({ color: 0xfde68a, roughness: 0.35 }), speed: 1.25 }
+    { r: 0.32, pos: [-2.1, 1.35, -1.4], mat: glassSphereMat, speed: 1.1 },
+    { r: 0.24, pos: [2.05, -0.95, -1.2], mat: glassSphereMat, speed: 1.4 },
+    { r: 0.22, pos: [1.92, 1.42, -1.75], mat: orbAccentMat1, speed: 0.9 },
+    { r: 0.2, pos: [-1.88, -1.08, -1.28], mat: orbAccentMat2, speed: 1.25 }
   ];
 
   orbConfigs.forEach((cfg, idx) => {
@@ -2727,6 +2896,48 @@ function initThreeHeroScene() {
     mesh.userData = { baseY: cfg.pos[1], speed: cfg.speed, phase: idx * 1.6 };
     scene.add(mesh);
     floaters.push(mesh);
+  });
+
+  // Flavor Palette Configurations for Interactive Switcher Pills
+  const HERO_FLAVORS = {
+    butterscotch: {
+      scoops: [0xfbbf24, 0xfde68a, 0xf59e0b],
+      drizzle: 0x78350f,
+      accents: [0xf59e0b, 0xfde68a]
+    },
+    mango: {
+      scoops: [0xf59e0b, 0xfacc15, 0xea580c],
+      drizzle: 0xd97706,
+      accents: [0xf97316, 0xfef08a]
+    },
+    chocolate: {
+      scoops: [0x5c2d16, 0x78350f, 0x3b1a0c],
+      drizzle: 0x291107,
+      accents: [0x78350f, 0xd6a57a]
+    },
+    strawberry: {
+      scoops: [0xfb7185, 0xfbcfe8, 0xf43f5e],
+      drizzle: 0xbe123c,
+      accents: [0xfb7185, 0xfce7f3]
+    }
+  };
+
+  let targetScoopColors = HERO_FLAVORS.butterscotch.scoops.map((c) => new THREE.Color(c));
+  let targetDrizzleColor = new THREE.Color(HERO_FLAVORS.butterscotch.drizzle);
+  let targetAccentColors = HERO_FLAVORS.butterscotch.accents.map((c) => new THREE.Color(c));
+
+  flavorPills.forEach((pill) => {
+    pill.addEventListener("click", () => {
+      const key = pill.getAttribute("data-hero-flavor");
+      const cfg = HERO_FLAVORS[key];
+      if (!cfg) return;
+      flavorPills.forEach((p) => p.classList.remove("active"));
+      pill.classList.add("active");
+      targetScoopColors = cfg.scoops.map((c) => new THREE.Color(c));
+      targetDrizzleColor = new THREE.Color(cfg.drizzle);
+      targetAccentColors = cfg.accents.map((c) => new THREE.Color(c));
+      targetRotY += 0.55;
+    });
   });
 
   // Resize Handler
@@ -2809,7 +3020,25 @@ function initThreeHeroScene() {
 
     pivotGroup.rotation.y += (targetRotY - pivotGroup.rotation.y) * 0.08;
     pivotGroup.rotation.x += (targetRotX - pivotGroup.rotation.x) * 0.08;
-    pivotGroup.position.y = prefersReduced ? 0 : Math.sin(elapsed * 1.5) * 0.12;
+    const hoverY = prefersReduced ? 0 : Math.sin(elapsed * 1.5) * 0.1;
+    pivotGroup.position.y = hoverY;
+    const shadowScale = 1 - hoverY * 0.35;
+    contactShadowMesh.scale.set(shadowScale, shadowScale, 1);
+
+    // Smoothly interpolate 3D scoop, drizzle & floating accent colors when flavor pills are clicked
+    [tubModel, coneModel].forEach((model) => {
+      if (model.userData && model.userData.scoopMats) {
+        model.userData.scoopMats.forEach((mat, i) => {
+          mat.color.lerp(targetScoopColors[i % targetScoopColors.length], 0.1);
+        });
+      }
+      if (model.userData && model.userData.drizzleMat) {
+        model.userData.drizzleMat.color.lerp(targetDrizzleColor, 0.1);
+      }
+    });
+    accentMaterials.forEach((mat, i) => {
+      mat.color.lerp(targetAccentColors[i % targetAccentColors.length], 0.1);
+    });
 
     floaters.forEach((f) => {
       if (!prefersReduced) {

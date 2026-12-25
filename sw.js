@@ -1,4 +1,4 @@
-const CACHE_NAME = "sp-ice-creams-app-v13";
+const CACHE_NAME = "sp-ice-creams-app-v14";
 const APP_SHELL_URLS = [
   "./",
   "./index.html",
@@ -11,7 +11,7 @@ const APP_SHELL_URLS = [
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
-    caches.open(CACHE_NAME).then((cache) => cache.addAll(APP_SHELL_URLS)).catch(() => {})
+    caches.open(CACHE_NAME).then((cache) => cache.addAll(APP_SHELL_URLS)).catch(() => { })
   );
   self.skipWaiting();
 });
