@@ -425,6 +425,26 @@ const PRODUCTS = [
     ],
     description: "Rich chocolate ice cream packed with soft brownie pieces and chocolate fudge in a 700ml family tub."
   },
+  {
+    id: "tub-chocochip-700ml",
+    name: "Chocochip",
+    category: "family-tubs",
+    categoryLabel: "1L & Family Tubs",
+    size: "700ml Family Tub",
+    wholesalePrice: 220,
+    mrp: 270,
+    discountBadge: "19% OFF",
+    specialTag: "CHOCO CHIP",
+    noCrop: true,
+    image: "https://drive.google.com/thumbnail?id=1EcjBQR_pjEp40UPEQXcZMXfEbiqWkOAW&sz=w1000",
+    images: [
+      { url: "https://drive.google.com/thumbnail?id=1EcjBQR_pjEp40UPEQXcZMXfEbiqWkOAW&sz=w1000", label: "1. Chocochip Tub" },
+      { url: "https://drive.google.com/thumbnail?id=1Ajk1gX4zf0CENTbTlTlQCrKSNyPnIkHs&sz=w1000", label: "2. Family Pack View" },
+      { url: "https://drive.google.com/thumbnail?id=1-mlaVOiS2LzR5kC73BGqpubUczx8dBbE&sz=w1000", label: "3. Front Tub View" },
+      { url: "https://drive.google.com/thumbnail?id=1osCNvylOdN3Dk5JPnvgIsAaIJhPZ3LUY&sz=w1000", label: "4. Nutrition & Pack Info" }
+    ],
+    description: "Creamy chocolate ice cream loaded with rich dark chocolate chips in a 700ml family tub."
+  },
 
   // --- Cones ---
   {
