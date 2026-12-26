@@ -682,7 +682,12 @@ const PRODUCTS = [
     discountBadge: "21% OFF",
     specialTag: "PARTY FAVORITE",
     noCrop: true,
-    image: "https://images.unsplash.com/photo-1560008581-09826d1de69e?auto=format&fit=crop&w=600&q=80",
+    image: "https://drive.google.com/thumbnail?id=1qgvqvDHGn54TfK8pKqf64xlQ1_G3rtSK&sz=w1000",
+    images: [
+      { url: "https://drive.google.com/thumbnail?id=1qgvqvDHGn54TfK8pKqf64xlQ1_G3rtSK&sz=w1000", label: "1. Cassatta Wonder Wheel" },
+      { url: "https://drive.google.com/thumbnail?id=10nJMu0bLewKxCBIlkvWpsPKTW-5vsync&sz=w1000", label: "2. Cassatta Pack View" },
+      { url: "https://drive.google.com/thumbnail?id=15EGQkZeW7Sn4FKNw41yWhmYfeeDzgDl9&sz=w1000", label: "3. Cassatta Slice View" }
+    ],
     description: "Classic tri-layer Cassatta wheel with sponge cake base, tutti fruity, and roasted cashews."
   },
   {
