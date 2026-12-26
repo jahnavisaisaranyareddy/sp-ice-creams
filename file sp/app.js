@@ -368,7 +368,14 @@ const PRODUCTS = [
     mrp: 270,
     discountBadge: "19% OFF",
     specialTag: "FAMILY FAVORITE",
-    image: "https://images.unsplash.com/photo-1567206563064-6f60f40a2b57?auto=format&fit=crop&w=600&q=80",
+    noCrop: true,
+    image: "https://drive.google.com/thumbnail?id=13rQYyp8MnB_rADekcwjbco6us6zLJ664&sz=w1000",
+    images: [
+      { url: "https://drive.google.com/thumbnail?id=13rQYyp8MnB_rADekcwjbco6us6zLJ664&sz=w1000", label: "1. Butterscotch Family Tub" },
+      { url: "https://drive.google.com/thumbnail?id=1f48yV7QhF4qDYWnG_y0eKHT18vzjyCR7&sz=w1000", label: "2. Family Pack View" },
+      { url: "https://drive.google.com/thumbnail?id=1Hc82XZoLAmradlK7JCdJPRskNqzd4md_&sz=w1000", label: "3. Serving Presentation" },
+      { url: "https://drive.google.com/thumbnail?id=1kAUjvgwtqimRx0BcMPD3OfPXB9ijiQ6A&sz=w1000", label: "4. Nutrition & Pack Info" }
+    ],
     description: "Creamy golden butterscotch ice cream speckled with crunchy caramelized praline cashew bits in a 1L family tub."
   },
   {
