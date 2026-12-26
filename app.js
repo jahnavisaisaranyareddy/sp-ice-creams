@@ -445,6 +445,26 @@ const PRODUCTS = [
     ],
     description: "Creamy chocolate ice cream loaded with rich dark chocolate chips in a 700ml family tub."
   },
+  {
+    id: "tub-hawaiian-nuts-sundae-700ml",
+    name: "Hawaiian Nuts Sundae",
+    category: "family-tubs",
+    categoryLabel: "1L & Family Tubs",
+    size: "700ml Family Tub",
+    wholesalePrice: 275,
+    mrp: 345,
+    discountBadge: "20% OFF",
+    specialTag: "NUTS & FRUITS",
+    noCrop: true,
+    image: "https://drive.google.com/thumbnail?id=1L23pRmdbqhoQ1IcYcue1gm23A1yUr6e0&sz=w1000",
+    images: [
+      { url: "https://drive.google.com/thumbnail?id=1L23pRmdbqhoQ1IcYcue1gm23A1yUr6e0&sz=w1000", label: "1. Hawaiian Nuts Sundae" },
+      { url: "https://drive.google.com/thumbnail?id=1AXk-V8IqIPejbVSsm62QN4tT8xPA-uV3&sz=w1000", label: "2. Family Pack View" },
+      { url: "https://drive.google.com/thumbnail?id=1gCLnUr6hDaqNQvIBDIRTGTKvow1gswdn&sz=w1000", label: "3. Front Tub View" },
+      { url: "https://drive.google.com/thumbnail?id=1xFdXCKzXDKlfgjH33ehnxGAEZwp9_bQ_&sz=w1000", label: "4. Nutrition & Pack Info" }
+    ],
+    description: "Creamy vanilla ice cream topped with crunchy cashews, almonds, raisins, tutti fruity cubes, and golden syrup in a 700ml family tub."
+  },
 
   // --- Cones ---
   {
