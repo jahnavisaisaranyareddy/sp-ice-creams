@@ -342,7 +342,14 @@ const PRODUCTS = [
     mrp: 305,
     discountBadge: "20% OFF",
     specialTag: "KIDS FAVORITE",
-    image: "https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?auto=format&fit=crop&w=600&q=80",
+    noCrop: true,
+    image: "https://drive.google.com/thumbnail?id=1oPtoRmQHZDKa1A0GluvnhISurrZE_T1B&sz=w1000",
+    images: [
+      { url: "https://drive.google.com/thumbnail?id=1oPtoRmQHZDKa1A0GluvnhISurrZE_T1B&sz=w1000", label: "1. Oreo and Cream Tub" },
+      { url: "https://drive.google.com/thumbnail?id=1-s87LuFA7WxCLck-gJgC4KX1LCpwGa7-&sz=w1000", label: "2. Oreo Swirl Presentation" },
+      { url: "https://drive.google.com/thumbnail?id=18-0vGxTkWV68_BSvzpVXwo08xiYA-BWo&sz=w1000", label: "3. Nutrition & Ingredients" },
+      { url: "https://drive.google.com/thumbnail?id=19bODY9tqoYGFoPI_nUiYAgDUwFHeA-7e&sz=w1000", label: "4. Pack Details & Info" }
+    ],
     description: "Velvety vanilla cream packed with crunchy crushed Oreo cookie pieces in a convenient 700ml pack."
   },
   {
