@@ -355,7 +355,14 @@ const PRODUCTS = [
     mrp: 450,
     discountBadge: "16% OFF",
     specialTag: "PREMIUM",
-    image: "https://images.unsplash.com/photo-1576506295286-5cda18df43e7?auto=format&fit=crop&w=600&q=80",
+    noCrop: true,
+    image: "https://drive.google.com/thumbnail?id=1uGY9nACGa_Diyg3yp5sqUuOeWp1Qvne2&sz=w1000",
+    images: [
+      { url: "https://drive.google.com/thumbnail?id=1uGY9nACGa_Diyg3yp5sqUuOeWp1Qvne2&sz=w1000", label: "1. Arun Dark Chocolate Tub" },
+      { url: "https://drive.google.com/thumbnail?id=1snjkSbgb_M31EUByqppMKhKPV11iRMDM&sz=w1000", label: "2. Family Pack View" },
+      { url: "https://drive.google.com/thumbnail?id=1M13FZaYcvA_oEOmWym4RQHjYcqtY_OBu&sz=w1000", label: "3. Serving Presentation" },
+      { url: "https://drive.google.com/thumbnail?id=1qmKLVeC6ZM-uN2LQoks5LeOqWpg4OGHf&sz=w1000", label: "4. Nutrition & Pack Info" }
+    ],
     description: "Intense velvety dark chocolate Arun 1L family tub crafted for true cocoa lovers and dessert counters."
   },
   {
