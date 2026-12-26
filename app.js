@@ -465,6 +465,26 @@ const PRODUCTS = [
     ],
     description: "Creamy vanilla ice cream topped with crunchy cashews, almonds, raisins, tutti fruity cubes, and golden syrup in a 700ml family tub."
   },
+  {
+    id: "tub-hazelnut-chocolate-500ml",
+    name: "Hazelnut Chocolate",
+    category: "family-tubs",
+    categoryLabel: "1L & Family Tubs",
+    size: "500ml Family Tub",
+    wholesalePrice: 300,
+    mrp: 350,
+    discountBadge: "14% OFF",
+    specialTag: "PREMIUM",
+    noCrop: true,
+    image: "https://drive.google.com/thumbnail?id=16CkkbL-IGUSrEpkSmvHudA0aEY6PmnnR&sz=w1000",
+    images: [
+      { url: "https://drive.google.com/thumbnail?id=16CkkbL-IGUSrEpkSmvHudA0aEY6PmnnR&sz=w1000", label: "1. Hazelnut Chocolate" },
+      { url: "https://drive.google.com/thumbnail?id=1aNTb5YAnvnjsd_df0HE4sKzl1cEq1Knj&sz=w1000", label: "2. Family Pack View" },
+      { url: "https://drive.google.com/thumbnail?id=1yBgHOWyK4Z3ApXvLlpFBtq1mJ7edfZKw&sz=w1000", label: "3. Front Tub View" },
+      { url: "https://drive.google.com/thumbnail?id=181OePIGeH9CcLp1Et9yC6pp7wc3DaKVI&sz=w1000", label: "4. Nutrition & Pack Info" }
+    ],
+    description: "Velvety hazelnut chocolate ice cream studded with roasted crunchy hazelnut bits in a 500ml family tub."
+  },
 
   // --- Cones ---
   {
