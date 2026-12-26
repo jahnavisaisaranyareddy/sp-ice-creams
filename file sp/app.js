@@ -398,6 +398,26 @@ const PRODUCTS = [
     image: "https://images.unsplash.com/photo-1587314168485-3236d6710814?auto=format&fit=crop&w=600&q=80",
     description: "Fresh, fruity strawberry cream ice cream with berry sweetness in a smooth 1L family pack."
   },
+  {
+    id: "tub-choco-brownie-fudge-700ml",
+    name: "Choco Brownie Fudge",
+    category: "family-tubs",
+    categoryLabel: "1L & Family Tubs",
+    size: "700ml Family Tub",
+    wholesalePrice: 300,
+    mrp: 325,
+    discountBadge: "8% OFF",
+    specialTag: "CHOCO LOVER",
+    noCrop: true,
+    image: "https://drive.google.com/thumbnail?id=1-vIu6Cs0ffzW7KCv-9jVXCGBCcd1azCo&sz=w1000",
+    images: [
+      { url: "https://drive.google.com/thumbnail?id=1-vIu6Cs0ffzW7KCv-9jVXCGBCcd1azCo&sz=w1000", label: "1. Choco Brownie Fudge" },
+      { url: "https://drive.google.com/thumbnail?id=15p6XWFn7hHpYIWsGVynJmb1h_5AnPrOd&sz=w1000", label: "2. Family Pack View" },
+      { url: "https://drive.google.com/thumbnail?id=1tF-jMGvdn4X7i03TqNlbJglwnVN7YkvD&sz=w1000", label: "3. Front Tub View" },
+      { url: "https://drive.google.com/thumbnail?id=1ktbQhWvIBuXbjIZUvpn3tWIBwhB2Qhbz&sz=w1000", label: "4. Nutrition & Pack Info" }
+    ],
+    description: "Rich chocolate ice cream packed with soft brownie pieces and chocolate fudge in a 700ml family tub."
+  },
 
   // --- Cones ---
   {
