@@ -357,7 +357,7 @@ const PRODUCTS = [
     name: "Vanilla",
     category: "family-tubs",
     categoryLabel: "Family Packs",
-    size: "1L Family Tub",
+    size: "700ml Family Tub",
     wholesalePrice: 380,
     mrp: 450,
     discountBadge: "16% OFF",
@@ -370,14 +370,14 @@ const PRODUCTS = [
       { url: "https://drive.google.com/thumbnail?id=1M13FZaYcvA_oEOmWym4RQHjYcqtY_OBu&sz=w1000", label: "3. Serving Presentation" },
       { url: "https://drive.google.com/thumbnail?id=1qmKLVeC6ZM-uN2LQoks5LeOqWpg4OGHf&sz=w1000", label: "4. Nutrition & Pack Info" }
     ],
-    description: "Smooth, creamy classic Vanilla 1L family tub made with milk."
+    description: "Smooth, creamy classic Vanilla 700ml family tub made with milk."
   },
   {
     id: "tub-butterscotch-family-1l",
-    name: "Butterscotch Family Tub",
+    name: "Butterscotch",
     category: "family-tubs",
     categoryLabel: "Family Packs",
-    size: "1L Family Tub",
+    size: "700ml Family Tub",
     wholesalePrice: 220,
     mrp: 270,
     discountBadge: "19% OFF",
@@ -385,12 +385,12 @@ const PRODUCTS = [
     noCrop: true,
     image: "https://drive.google.com/thumbnail?id=13rQYyp8MnB_rADekcwjbco6us6zLJ664&sz=w1000",
     images: [
-      { url: "https://drive.google.com/thumbnail?id=13rQYyp8MnB_rADekcwjbco6us6zLJ664&sz=w1000", label: "1. Butterscotch Family Tub" },
+      { url: "https://drive.google.com/thumbnail?id=13rQYyp8MnB_rADekcwjbco6us6zLJ664&sz=w1000", label: "1. Butterscotch" },
       { url: "https://drive.google.com/thumbnail?id=1f48yV7QhF4qDYWnG_y0eKHT18vzjyCR7&sz=w1000", label: "2. Family Pack View" },
       { url: "https://drive.google.com/thumbnail?id=1Hc82XZoLAmradlK7JCdJPRskNqzd4md_&sz=w1000", label: "3. Serving Presentation" },
       { url: "https://drive.google.com/thumbnail?id=1kAUjvgwtqimRx0BcMPD3OfPXB9ijiQ6A&sz=w1000", label: "4. Nutrition & Pack Info" }
     ],
-    description: "Creamy golden butterscotch ice cream speckled with crunchy caramelized praline cashew bits in a 1L family tub."
+    description: "Creamy golden butterscotch ice cream speckled with crunchy caramelized praline cashew bits in a 700ml family tub."
   },
   {
     id: "tub-choco-brownie-fudge-700ml",
