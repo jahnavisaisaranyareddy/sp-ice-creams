@@ -457,7 +457,7 @@ const PRODUCTS = [
     name: "Hazelnut Chocolate",
     category: "family-tubs",
     categoryLabel: "Family Packs",
-    size: "500ml Family Tub",
+    size: "700ml Family Tub",
     wholesalePrice: 300,
     mrp: 350,
     discountBadge: "14% OFF",
@@ -470,7 +470,7 @@ const PRODUCTS = [
       { url: "https://drive.google.com/thumbnail?id=1yBgHOWyK4Z3ApXvLlpFBtq1mJ7edfZKw&sz=w1000", label: "3. Front Tub View" },
       { url: "https://drive.google.com/thumbnail?id=181OePIGeH9CcLp1Et9yC6pp7wc3DaKVI&sz=w1000", label: "4. Nutrition & Pack Info" }
     ],
-    description: "Velvety hazelnut chocolate ice cream studded with roasted crunchy hazelnut bits in a 500ml family tub."
+    description: "Velvety hazelnut chocolate ice cream studded with roasted crunchy hazelnut bits in a 700ml family tub."
   },
   {
     id: "tub-cadbury-crackle-700ml",
