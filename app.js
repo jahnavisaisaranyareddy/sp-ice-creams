@@ -347,7 +347,7 @@ const PRODUCTS = [
   },
   {
     id: "tub-arun-dark-chocolate-1l",
-    name: "Arun Dark Chocolate Tub",
+    name: "Vanilla",
     category: "family-tubs",
     categoryLabel: "1L & Family Tubs",
     size: "1L Family Tub",
@@ -358,12 +358,12 @@ const PRODUCTS = [
     noCrop: true,
     image: "https://drive.google.com/thumbnail?id=1uGY9nACGa_Diyg3yp5sqUuOeWp1Qvne2&sz=w1000",
     images: [
-      { url: "https://drive.google.com/thumbnail?id=1uGY9nACGa_Diyg3yp5sqUuOeWp1Qvne2&sz=w1000", label: "1. Arun Dark Chocolate Tub" },
+      { url: "https://drive.google.com/thumbnail?id=1uGY9nACGa_Diyg3yp5sqUuOeWp1Qvne2&sz=w1000", label: "1. Vanilla" },
       { url: "https://drive.google.com/thumbnail?id=1snjkSbgb_M31EUByqppMKhKPV11iRMDM&sz=w1000", label: "2. Family Pack View" },
       { url: "https://drive.google.com/thumbnail?id=1M13FZaYcvA_oEOmWym4RQHjYcqtY_OBu&sz=w1000", label: "3. Serving Presentation" },
       { url: "https://drive.google.com/thumbnail?id=1qmKLVeC6ZM-uN2LQoks5LeOqWpg4OGHf&sz=w1000", label: "4. Nutrition & Pack Info" }
     ],
-    description: "Intense velvety dark chocolate Arun 1L family tub crafted for true cocoa lovers and dessert counters."
+    description: "Smooth, creamy classic Vanilla 1L family tub made with milk."
   },
   {
     id: "tub-butterscotch-family-1l",
