@@ -1462,7 +1462,7 @@ const CATEGORY_ROW_META = [
   { key: "family-tubs", emoji: "🍨", title: "Family Packs" },
   { key: "cones", emoji: "🍦", title: "Crispy Cones" },
   { key: "bars", emoji: "🍫", title: "Ice Cream Bars" },
-  { key: "kulfi", emoji: "🍢", title: "Sticks, Bars & Kulfi" },
+  { key: "kulfi", emoji: "🍢", title: "Sandwich & Kulfis" },
   { key: "cups", emoji: "🥤", title: "Cups" },
   { key: "mocktails", emoji: "🍹", title: "Mocktails (Event & Party Supply)" },
   { key: "party", emoji: "🎉", title: "Gourmet & Party Packs" }
