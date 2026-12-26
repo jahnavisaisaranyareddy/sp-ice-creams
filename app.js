@@ -276,7 +276,7 @@ const PRODUCTS = [
   // --- 1L & Family Tub Packs ---
   {
     id: "tub-black-forest-1l",
-    name: "Black Forest 1L",
+    name: "Black Forest",
     category: "family-tubs",
     categoryLabel: "Family Packs",
     size: "1L Family Tub",
