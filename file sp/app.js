@@ -295,7 +295,7 @@ const PRODUCTS = [
   },
   {
     id: "tub-butterscotch-1l",
-    name: "Butterscotch Ice Cream 1L",
+    name: "Berry Berry",
     category: "family-tubs",
     categoryLabel: "Family Packs",
     size: "1L Family Tub",
@@ -310,7 +310,7 @@ const PRODUCTS = [
       { url: "images/butterscotch-1l/3-butterscotch.jpg", label: "3. Front Tub View" },
       { url: "images/butterscotch-1l/4-butterscotch.jpg", label: "4. Sealed 1L Tub" }
     ],
-    description: "CreamyDay Butterscotch frozen dessert swirled with golden butterscotch richness and crunchy praline bits in a 1L family tub."
+    description: "CreamyDay Berry Berry frozen dessert bursting with rich mixed berry swirls in a 1L family tub."
   },
   {
     id: "tub-alphonso-mango-700ml",
