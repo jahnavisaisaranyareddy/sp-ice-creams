@@ -323,11 +323,11 @@ const PRODUCTS = [
     discountBadge: "20% OFF",
     specialTag: "SUMMER HIT",
     noCrop: true,
-    image: "images/alphonso-mango-700ml/1-alphonso-mango.jpg",
+    image: "images/alphonso-mango-700ml/3-alphonso-mango.jpg",
     images: [
-      { url: "images/alphonso-mango-700ml/1-alphonso-mango.jpg", label: "1. Front Pack View" },
+      { url: "images/alphonso-mango-700ml/3-alphonso-mango.jpg", label: "1. Mango Scoop Presentation" },
       { url: "images/alphonso-mango-700ml/2-alphonso-mango.jpg", label: "2. Rich & Creamy Highlights" },
-      { url: "images/alphonso-mango-700ml/3-alphonso-mango.jpg", label: "3. Mango Scoop Presentation" },
+      { url: "images/alphonso-mango-700ml/1-alphonso-mango.jpg", label: "3. Front Pack View" },
       { url: "images/alphonso-mango-700ml/4-alphonso-mango.jpg", label: "4. Nutrition & Pack Info" }
     ],
     description: "Real Alphonso mango richness churned into a velvety 700ml tub for effortless retail & party serving."
