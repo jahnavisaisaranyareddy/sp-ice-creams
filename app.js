@@ -485,6 +485,26 @@ const PRODUCTS = [
     ],
     description: "Velvety hazelnut chocolate ice cream studded with roasted crunchy hazelnut bits in a 500ml family tub."
   },
+  {
+    id: "tub-cadbury-crackle-700ml",
+    name: "Cadbury Crackle",
+    category: "family-tubs",
+    categoryLabel: "1L & Family Tubs",
+    size: "700ml Family Tub",
+    wholesalePrice: 350,
+    mrp: 420,
+    discountBadge: "17% OFF",
+    specialTag: "CRUNCHY HIT",
+    noCrop: true,
+    image: "https://drive.google.com/thumbnail?id=112Sg4-6KUl-3PahbBJBE-ocUOZTUarZb&sz=w1000",
+    images: [
+      { url: "https://drive.google.com/thumbnail?id=112Sg4-6KUl-3PahbBJBE-ocUOZTUarZb&sz=w1000", label: "1. Cadbury Crackle" },
+      { url: "https://drive.google.com/thumbnail?id=1g_zJDvICLG9JnMAUH-L7TNFwM2Mt-rqn&sz=w1000", label: "2. Family Pack View" },
+      { url: "https://drive.google.com/thumbnail?id=1EZQF7bj71BxkLds2l0a1cA_CRHFb6ydK&sz=w1000", label: "3. Pack Details" },
+      { url: "https://drive.google.com/thumbnail?id=1gH8lZM9JGcGmDR_4641EjZ_bOxVc02og&sz=w1000", label: "4. Nutrition & Ingredients" }
+    ],
+    description: "Rich chocolate ice cream packed with crunchy Cadbury Crackle crispies and butterscotch bites in a 700ml family tub."
+  },
 
   // --- Cones ---
   {
