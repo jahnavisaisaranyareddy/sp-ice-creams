@@ -505,6 +505,25 @@ const PRODUCTS = [
     ],
     description: "Rich chocolate ice cream packed with crunchy Cadbury Crackle crispies and butterscotch bites in a 700ml family tub."
   },
+  {
+    id: "tub-kesar-bhog-700ml",
+    name: "Kesar Bhog",
+    category: "family-tubs",
+    categoryLabel: "1L & Family Tubs",
+    size: "700ml Family Tub",
+    wholesalePrice: 250,
+    mrp: 300,
+    discountBadge: "17% OFF",
+    specialTag: "FESTIVE SPECIAL",
+    noCrop: true,
+    image: "https://drive.google.com/thumbnail?id=1DBPF6yCRPZ9f09rDlKhL3wXvMFECs5np&sz=w1000",
+    images: [
+      { url: "https://drive.google.com/thumbnail?id=1DBPF6yCRPZ9f09rDlKhL3wXvMFECs5np&sz=w1000", label: "1. Kesar Bhog" },
+      { url: "https://drive.google.com/thumbnail?id=1o0WGKk1keST_oZvZ5MjNWjsmmb-6bJ1l&sz=w1000", label: "2. Family Pack View" },
+      { url: "https://drive.google.com/thumbnail?id=1n5S1Z2E3weYMKSUGiq4SGjQyfThgVZPt&sz=w1000", label: "3. Front Tub View" }
+    ],
+    description: "Royal saffron-infused creamy ice cream loaded with roasted almonds, pistachios, and cashews in a 700ml family tub."
+  },
 
   // --- Cones ---
   {
