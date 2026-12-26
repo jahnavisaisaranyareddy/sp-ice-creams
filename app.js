@@ -696,7 +696,12 @@ const PRODUCTS = [
     discountBadge: "22% OFF",
     specialTag: "VALUE PICK",
     noCrop: true,
-    image: "https://images.unsplash.com/photo-1580915411954-282cb1b0d780?auto=format&fit=crop&w=600&q=80",
+    image: "https://drive.google.com/thumbnail?id=1YqX4rLZojYxTP6W3YiVDGCaxi1GveoCR&sz=w1000",
+    images: [
+      { url: "https://drive.google.com/thumbnail?id=1YqX4rLZojYxTP6W3YiVDGCaxi1GveoCR&sz=w1000", label: "1. Chocolate & Vanilla Sandwich" },
+      { url: "https://drive.google.com/thumbnail?id=1B0Ywn8THWre7n8YuFxEKv9ZxpAI42BGY&sz=w1000", label: "2. Sandwich Pack View" },
+      { url: "https://drive.google.com/thumbnail?id=1wZB0AkRkuFAHH7HouLC626ocROaUJ4Ol&sz=w1000", label: "3. Sandwich Serving View" }
+    ],
     description: "Soft dark cocoa biscuits sandwiching a thick slab of creamy vanilla ice cream."
   },
   {
