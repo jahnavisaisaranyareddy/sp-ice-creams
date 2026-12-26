@@ -393,19 +393,6 @@ const PRODUCTS = [
     description: "Creamy golden butterscotch ice cream speckled with crunchy caramelized praline cashew bits in a 1L family tub."
   },
   {
-    id: "tub-strawberry-family-1l",
-    name: "Strawberry Family Tub",
-    category: "family-tubs",
-    categoryLabel: "1L & Family Tubs",
-    size: "1L Family Tub",
-    wholesalePrice: 210,
-    mrp: 260,
-    discountBadge: "19% OFF",
-    specialTag: "FRUIT CLASSIC",
-    image: "https://images.unsplash.com/photo-1587314168485-3236d6710814?auto=format&fit=crop&w=600&q=80",
-    description: "Fresh, fruity strawberry cream ice cream with berry sweetness in a smooth 1L family pack."
-  },
-  {
     id: "tub-choco-brownie-fudge-700ml",
     name: "Choco Brownie Fudge",
     category: "family-tubs",
