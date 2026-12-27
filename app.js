@@ -512,13 +512,13 @@ const PRODUCTS = [
     description: "Royal saffron-infused creamy ice cream loaded with roasted almonds, pistachios, and cashews in a 700ml family tub."
   },
 
-  // --- Special Packs (Placed directly after Family Packs) ---
+  // --- Party Packs (Placed directly after Family Packs) ---
   {
     id: "special-pack-1",
-    name: "Special Pack 1",
+    name: "Party Pack 1",
     category: "special-packs",
-    categoryLabel: "Special Packs",
-    size: "700ml Special Pack",
+    categoryLabel: "Party Packs",
+    size: "700ml Party Pack",
     wholesalePrice: 300,
     mrp: 325,
     discountBadge: "8% OFF",
@@ -527,18 +527,18 @@ const PRODUCTS = [
     image: "https://drive.google.com/thumbnail?id=1-vIu6Cs0ffzW7KCv-9jVXCGBCcd1azCo&sz=w1000",
     images: [
       { url: "https://drive.google.com/thumbnail?id=1-vIu6Cs0ffzW7KCv-9jVXCGBCcd1azCo&sz=w1000", label: "1. Front Scoop View" },
-      { url: "https://drive.google.com/thumbnail?id=15p6XWFn7hHpYIWsGVynJmb1h_5AnPrOd&sz=w1000", label: "2. Special Pack View" },
+      { url: "https://drive.google.com/thumbnail?id=15p6XWFn7hHpYIWsGVynJmb1h_5AnPrOd&sz=w1000", label: "2. Party Pack View" },
       { url: "https://drive.google.com/thumbnail?id=1tF-jMGvdn4X7i03TqNlbJglwnVN7YkvD&sz=w1000", label: "3. Front Tub View" },
       { url: "https://drive.google.com/thumbnail?id=1ktbQhWvIBuXbjIZUvpn3tWIBwhB2Qhbz&sz=w1000", label: "4. Nutrition & Pack Info" }
     ],
-    description: "Special pack slot 1 — ready to rename or adjust pricing anytime."
+    description: "Party pack slot 1 — ready to rename or adjust pricing anytime."
   },
   {
     id: "special-pack-2",
-    name: "Special Pack 2",
+    name: "Party Pack 2",
     category: "special-packs",
-    categoryLabel: "Special Packs",
-    size: "700ml Special Pack",
+    categoryLabel: "Party Packs",
+    size: "700ml Party Pack",
     wholesalePrice: 220,
     mrp: 270,
     discountBadge: "19% OFF",
@@ -547,18 +547,18 @@ const PRODUCTS = [
     image: "https://drive.google.com/thumbnail?id=1EcjBQR_pjEp40UPEQXcZMXfEbiqWkOAW&sz=w1000",
     images: [
       { url: "https://drive.google.com/thumbnail?id=1EcjBQR_pjEp40UPEQXcZMXfEbiqWkOAW&sz=w1000", label: "1. Front Scoop View" },
-      { url: "https://drive.google.com/thumbnail?id=1Ajk1gX4zf0CENTbTlTlQCrKSNyPnIkHs&sz=w1000", label: "2. Special Pack View" },
+      { url: "https://drive.google.com/thumbnail?id=1Ajk1gX4zf0CENTbTlTlQCrKSNyPnIkHs&sz=w1000", label: "2. Party Pack View" },
       { url: "https://drive.google.com/thumbnail?id=1-mlaVOiS2LzR5kC73BGqpubUczx8dBbE&sz=w1000", label: "3. Front Tub View" },
       { url: "https://drive.google.com/thumbnail?id=1osCNvylOdN3Dk5JPnvgIsAaIJhPZ3LUY&sz=w1000", label: "4. Nutrition & Pack Info" }
     ],
-    description: "Special pack slot 2 — ready to rename or adjust pricing anytime."
+    description: "Party pack slot 2 — ready to rename or adjust pricing anytime."
   },
   {
     id: "special-pack-3",
-    name: "Special Pack 3",
+    name: "Party Pack 3",
     category: "special-packs",
-    categoryLabel: "Special Packs",
-    size: "700ml Special Pack",
+    categoryLabel: "Party Packs",
+    size: "700ml Party Pack",
     wholesalePrice: 275,
     mrp: 345,
     discountBadge: "20% OFF",
@@ -567,18 +567,18 @@ const PRODUCTS = [
     image: "https://drive.google.com/thumbnail?id=1L23pRmdbqhoQ1IcYcue1gm23A1yUr6e0&sz=w1000",
     images: [
       { url: "https://drive.google.com/thumbnail?id=1L23pRmdbqhoQ1IcYcue1gm23A1yUr6e0&sz=w1000", label: "1. Front Scoop View" },
-      { url: "https://drive.google.com/thumbnail?id=1AXk-V8IqIPejbVSsm62QN4tT8xPA-uV3&sz=w1000", label: "2. Special Pack View" },
+      { url: "https://drive.google.com/thumbnail?id=1AXk-V8IqIPejbVSsm62QN4tT8xPA-uV3&sz=w1000", label: "2. Party Pack View" },
       { url: "https://drive.google.com/thumbnail?id=1gCLnUr6hDaqNQvIBDIRTGTKvow1gswdn&sz=w1000", label: "3. Front Tub View" },
       { url: "https://drive.google.com/thumbnail?id=1xFdXCKzXDKlfgjH33ehnxGAEZwp9_bQ_&sz=w1000", label: "4. Nutrition & Pack Info" }
     ],
-    description: "Special pack slot 3 — ready to rename or adjust pricing anytime."
+    description: "Party pack slot 3 — ready to rename or adjust pricing anytime."
   },
   {
     id: "special-pack-4",
-    name: "Special Pack 4",
+    name: "Party Pack 4",
     category: "special-packs",
-    categoryLabel: "Special Packs",
-    size: "700ml Special Pack",
+    categoryLabel: "Party Packs",
+    size: "700ml Party Pack",
     wholesalePrice: 350,
     mrp: 420,
     discountBadge: "17% OFF",
@@ -587,11 +587,11 @@ const PRODUCTS = [
     image: "https://drive.google.com/thumbnail?id=112Sg4-6KUl-3PahbBJBE-ocUOZTUarZb&sz=w1000",
     images: [
       { url: "https://drive.google.com/thumbnail?id=112Sg4-6KUl-3PahbBJBE-ocUOZTUarZb&sz=w1000", label: "1. Front Scoop View" },
-      { url: "https://drive.google.com/thumbnail?id=1g_zJDvICLG9JnMAUH-L7TNFwM2Mt-rqn&sz=w1000", label: "2. Special Pack View" },
+      { url: "https://drive.google.com/thumbnail?id=1g_zJDvICLG9JnMAUH-L7TNFwM2Mt-rqn&sz=w1000", label: "2. Party Pack View" },
       { url: "https://drive.google.com/thumbnail?id=1EZQF7bj71BxkLds2l0a1cA_CRHFb6ydK&sz=w1000", label: "3. Pack Details" },
       { url: "https://drive.google.com/thumbnail?id=1gH8lZM9JGcGmDR_4641EjZ_bOxVc02og&sz=w1000", label: "4. Nutrition & Ingredients" }
     ],
-    description: "Special pack slot 4 — ready to rename or adjust pricing anytime."
+    description: "Party pack slot 4 — ready to rename or adjust pricing anytime."
   },
 
   // --- Cones ---
@@ -1536,7 +1536,7 @@ const GALLERY_EXTRAS_BY_CATEGORY = {
 const FIRST_SLIDE_LABEL_BY_CATEGORY = {
   tubs: "1. Outer Tub",
   "family-tubs": "1. Family Tub",
-  "special-packs": "1. Special Pack",
+  "special-packs": "1. Party Pack",
   cones: "1. Cone View",
   bars: "1. Ice Cream Bar",
   kulfi: "1. Bar / Stick",
@@ -1548,7 +1548,7 @@ const FIRST_SLIDE_LABEL_BY_CATEGORY = {
 const CATEGORY_ROW_META = [
   { key: "tubs", emoji: "📦", title: "4L Bulk Packs" },
   { key: "family-tubs", emoji: "🍨", title: "Family Packs" },
-  { key: "special-packs", emoji: "✨", title: "Special Packs" },
+  { key: "special-packs", emoji: "✨", title: "Party Packs" },
   { key: "cones", emoji: "🍦", title: "Crispy Cones" },
   { key: "bars", emoji: "🍫", title: "Ice Cream Bars" },
   { key: "kulfi", emoji: "🍢", title: "Sandwich & Kulfis" },
