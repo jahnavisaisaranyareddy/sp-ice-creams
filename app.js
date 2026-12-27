@@ -593,6 +593,26 @@ const PRODUCTS = [
     ],
     description: "Real Alphonso mango pulp churned into smooth, creamy Kwality Wall's ice cream in a 700ml party pack."
   },
+  {
+    id: "special-pack-5",
+    name: "Chocolate Party Pack",
+    category: "special-packs",
+    categoryLabel: "Party Packs",
+    size: "700ml Party Pack",
+    wholesalePrice: 170,
+    mrp: 210,
+    discountBadge: "19% OFF",
+    specialTag: "CHOCO CLASSIC",
+    noCrop: true,
+    image: "https://drive.google.com/thumbnail?id=1jlmd5D6OIykjvrWZ5uq3PHaqT7J3gnC4&sz=w1000",
+    images: [
+      { url: "https://drive.google.com/thumbnail?id=1jlmd5D6OIykjvrWZ5uq3PHaqT7J3gnC4&sz=w1000", label: "1. Front Party Pack" },
+      { url: "https://drive.google.com/thumbnail?id=1pin0LqxIDStWILNpAJtcbQ0q60j-sGsV&sz=w1000", label: "2. Rich & Creamy Highlights" },
+      { url: "https://drive.google.com/thumbnail?id=1gk-MP3LRJB0YMkt-WBaEI-dUY9uC9oBp&sz=w1000", label: "3. Ingredients & Details" },
+      { url: "https://drive.google.com/thumbnail?id=1g3DNKryfLWczYZUWk5nK-sIflV1WBu5H&sz=w1000", label: "4. Nutrition & Pack Info" }
+    ],
+    description: "Rich, velvety Kwality Wall's Chocolate ice cream made with milk and cocoa in a 700ml party pack."
+  },
 
   // --- Cones ---
   {
