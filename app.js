@@ -672,6 +672,25 @@ const PRODUCTS = [
     ],
     description: "Creamy Kwality Wall's American Nuts loaded with roasted cashews, almonds, raisins, and tutti frutti in a 700ml party pack."
   },
+  {
+    id: "special-pack-9",
+    name: "Choco Brownie Fudge Party Pack",
+    category: "special-packs",
+    categoryLabel: "Party Packs",
+    size: "700ml Party Pack",
+    wholesalePrice: 180,
+    mrp: 225,
+    discountBadge: "20% OFF",
+    specialTag: "CHOCO LOVER",
+    noCrop: true,
+    image: "https://drive.google.com/thumbnail?id=1pjIt8PUztfdRV2TonNHBQgOHhXE-qcxM&sz=w1000",
+    images: [
+      { url: "https://drive.google.com/thumbnail?id=1pjIt8PUztfdRV2TonNHBQgOHhXE-qcxM&sz=w1000", label: "1. Front Party Pack" },
+      { url: "https://drive.google.com/thumbnail?id=1ckM-9S2oOxANDggDfdqA68Rt-HDqMTG2&sz=w1000", label: "2. Pack & Mfg Info" },
+      { url: "https://drive.google.com/thumbnail?id=1qHL6nztDWK25PFmHyaD8FUIkyjoWSOjd&sz=w1000", label: "3. Nutrition Information" }
+    ],
+    description: "Rich Kwality Wall's Choco Brownie Fudge packed with soft brownie chunks and chocolate fudge in a 700ml party pack."
+  },
 
   // --- Cones ---
   {
