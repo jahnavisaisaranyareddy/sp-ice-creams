@@ -575,23 +575,23 @@ const PRODUCTS = [
   },
   {
     id: "special-pack-4",
-    name: "Party Pack 4",
+    name: "Alphonso Mango Party Pack",
     category: "special-packs",
     categoryLabel: "Party Packs",
     size: "700ml Party Pack",
-    wholesalePrice: 350,
-    mrp: 420,
+    wholesalePrice: 150,
+    mrp: 180,
     discountBadge: "17% OFF",
-    specialTag: "NEW ARRIVAL",
+    specialTag: "SUMMER HIT",
     noCrop: true,
-    image: "https://drive.google.com/thumbnail?id=112Sg4-6KUl-3PahbBJBE-ocUOZTUarZb&sz=w1000",
+    image: "https://drive.google.com/thumbnail?id=10lOj3LSZ2I_SGSOAdMCEh3SvSnbvQuTH&sz=w1000",
     images: [
-      { url: "https://drive.google.com/thumbnail?id=112Sg4-6KUl-3PahbBJBE-ocUOZTUarZb&sz=w1000", label: "1. Front Scoop View" },
-      { url: "https://drive.google.com/thumbnail?id=1g_zJDvICLG9JnMAUH-L7TNFwM2Mt-rqn&sz=w1000", label: "2. Party Pack View" },
-      { url: "https://drive.google.com/thumbnail?id=1EZQF7bj71BxkLds2l0a1cA_CRHFb6ydK&sz=w1000", label: "3. Pack Details" },
-      { url: "https://drive.google.com/thumbnail?id=1gH8lZM9JGcGmDR_4641EjZ_bOxVc02og&sz=w1000", label: "4. Nutrition & Ingredients" }
+      { url: "https://drive.google.com/thumbnail?id=10lOj3LSZ2I_SGSOAdMCEh3SvSnbvQuTH&sz=w1000", label: "1. Front Party Pack" },
+      { url: "https://drive.google.com/thumbnail?id=10dk9K1t4zSzwqCBYz3C9COcO0iQBK6uR&sz=w1000", label: "2. Rich & Creamy Highlights" },
+      { url: "https://drive.google.com/thumbnail?id=1Wepjfml71F_FPuVSfW-UEMXQsqb9249V&sz=w1000", label: "3. Ingredients & Details" },
+      { url: "https://drive.google.com/thumbnail?id=1XLxPTbclh8cU48Uv4Vxmw9rnxkoG82rd&sz=w1000", label: "4. Nutrition & Pack Info" }
     ],
-    description: "Party pack slot 4 — ready to rename or adjust pricing anytime."
+    description: "Real Alphonso mango pulp churned into smooth, creamy Kwality Wall's ice cream in a 700ml party pack."
   },
 
   // --- Cones ---
