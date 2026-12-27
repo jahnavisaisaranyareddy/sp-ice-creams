@@ -515,10 +515,10 @@ const PRODUCTS = [
   // --- Party Packs (Placed directly after Family Packs) ---
   {
     id: "special-pack-1",
-    name: "Vanilla Party Pack",
+    name: "Vanilla",
     category: "special-packs",
     categoryLabel: "Party Packs",
-    size: "700ml Party Pack",
+    size: "100ml Party Pack",
     wholesalePrice: 120,
     mrp: 150,
     discountBadge: "20% OFF",
@@ -531,14 +531,14 @@ const PRODUCTS = [
       { url: "https://drive.google.com/thumbnail?id=19YT95SKlaNKnifSTTPjZTskqgI3Gk31g&sz=w1000", label: "3. Ingredients & Details" },
       { url: "https://drive.google.com/thumbnail?id=1-FDg04HSB_sztB-OcH8FA0HiRnCIqZBh&sz=w1000", label: "4. Nutrition & Pack Info" }
     ],
-    description: "Smooth, creamy Kwality Wall's Vanilla ice cream made with milk in a 700ml party pack."
+    description: "Smooth, creamy Kwality Wall's Vanilla ice cream made with milk in a 100ml party pack."
   },
   {
     id: "special-pack-2",
-    name: "Tutti Frutti Party Pack",
+    name: "Tutti Frutti",
     category: "special-packs",
     categoryLabel: "Party Packs",
-    size: "700ml Party Pack",
+    size: "100ml Party Pack",
     wholesalePrice: 170,
     mrp: 210,
     discountBadge: "19% OFF",
@@ -551,14 +551,14 @@ const PRODUCTS = [
       { url: "https://drive.google.com/thumbnail?id=1Rr5VhhBJ5jxZelV43ye_vjOp7nkrCfIV&sz=w1000", label: "3. Ingredients & Details" },
       { url: "https://drive.google.com/thumbnail?id=1Gdp62AHoBQXFBJkrSxc-YjWA-ahDg3Ya&sz=w1000", label: "4. Nutrition & Pack Info" }
     ],
-    description: "Creamy Kwality Wall's Tutti Frutti ice cream speckled with colorful glazed fruit cubes in a 700ml party pack."
+    description: "Creamy Kwality Wall's Tutti Frutti ice cream speckled with colorful glazed fruit cubes in a 100ml party pack."
   },
   {
     id: "special-pack-3",
-    name: "Strawberry Party Pack",
+    name: "Strawberry",
     category: "special-packs",
     categoryLabel: "Party Packs",
-    size: "700ml Party Pack",
+    size: "100ml Party Pack",
     wholesalePrice: 125,
     mrp: 150,
     discountBadge: "17% OFF",
@@ -571,14 +571,14 @@ const PRODUCTS = [
       { url: "https://drive.google.com/thumbnail?id=1z3IBdJ8tgZ5W6DhCWOl4ZeQVZ1kkJvo9&sz=w1000", label: "3. Ingredients & Details" },
       { url: "https://drive.google.com/thumbnail?id=1wxIQ-yxEU4xTEGMfw08WEcNr5IIEsz01&sz=w1000", label: "4. Nutrition & Pack Info" }
     ],
-    description: "Fresh, fruity Kwality Wall's Strawberry ice cream made with strawberry pulp and milk in a 700ml party pack."
+    description: "Fresh, fruity Kwality Wall's Strawberry ice cream made with strawberry pulp and milk in a 100ml party pack."
   },
   {
     id: "special-pack-4",
-    name: "Alphonso Mango Party Pack",
+    name: "Alphonso Mango",
     category: "special-packs",
     categoryLabel: "Party Packs",
-    size: "700ml Party Pack",
+    size: "100ml Party Pack",
     wholesalePrice: 150,
     mrp: 180,
     discountBadge: "17% OFF",
@@ -591,14 +591,14 @@ const PRODUCTS = [
       { url: "https://drive.google.com/thumbnail?id=1Wepjfml71F_FPuVSfW-UEMXQsqb9249V&sz=w1000", label: "3. Ingredients & Details" },
       { url: "https://drive.google.com/thumbnail?id=1XLxPTbclh8cU48Uv4Vxmw9rnxkoG82rd&sz=w1000", label: "4. Nutrition & Pack Info" }
     ],
-    description: "Real Alphonso mango pulp churned into smooth, creamy Kwality Wall's ice cream in a 700ml party pack."
+    description: "Real Alphonso mango pulp churned into smooth, creamy Kwality Wall's ice cream in a 100ml party pack."
   },
   {
     id: "special-pack-5",
-    name: "Chocolate Party Pack",
+    name: "Chocolate",
     category: "special-packs",
     categoryLabel: "Party Packs",
-    size: "700ml Party Pack",
+    size: "100ml Party Pack",
     wholesalePrice: 170,
     mrp: 210,
     discountBadge: "19% OFF",
@@ -611,14 +611,14 @@ const PRODUCTS = [
       { url: "https://drive.google.com/thumbnail?id=1gk-MP3LRJB0YMkt-WBaEI-dUY9uC9oBp&sz=w1000", label: "3. Ingredients & Details" },
       { url: "https://drive.google.com/thumbnail?id=1g3DNKryfLWczYZUWk5nK-sIflV1WBu5H&sz=w1000", label: "4. Nutrition & Pack Info" }
     ],
-    description: "Rich, velvety Kwality Wall's Chocolate ice cream made with milk and cocoa in a 700ml party pack."
+    description: "Rich, velvety Kwality Wall's Chocolate ice cream made with milk and cocoa in a 100ml party pack."
   },
   {
     id: "special-pack-6",
-    name: "Blackcurrant & Raisins Party Pack",
+    name: "Blackcurrant & Raisins",
     category: "special-packs",
     categoryLabel: "Party Packs",
-    size: "700ml Party Pack",
+    size: "100ml Party Pack",
     wholesalePrice: 185,
     mrp: 230,
     discountBadge: "20% OFF",
@@ -631,14 +631,14 @@ const PRODUCTS = [
       { url: "https://drive.google.com/thumbnail?id=1zsBLJRPgOQJ9k0x9bkMw307KP38_Qs9f&sz=w1000", label: "3. Ingredients & Details" },
       { url: "https://drive.google.com/thumbnail?id=1B-T2lagVoDBNthz11iID7yevrbSHGyV-&sz=w1000", label: "4. Nutrition & Pack Info" }
     ],
-    description: "Tangy Kwality Wall's Blackcurrant ice cream studded with sweet plump raisins in a 700ml party pack."
+    description: "Tangy Kwality Wall's Blackcurrant ice cream studded with sweet plump raisins in a 100ml party pack."
   },
   {
     id: "special-pack-7",
-    name: "Butterscotch Party Pack",
+    name: "Butterscotch",
     category: "special-packs",
     categoryLabel: "Party Packs",
-    size: "700ml Party Pack",
+    size: "100ml Party Pack",
     wholesalePrice: 140,
     mrp: 170,
     discountBadge: "18% OFF",
@@ -651,14 +651,14 @@ const PRODUCTS = [
       { url: "https://drive.google.com/thumbnail?id=1EbJnfDS9HqHNJQ5NhFXl6vQdM6gMvR38&sz=w1000", label: "3. Ingredients & Details" },
       { url: "https://drive.google.com/thumbnail?id=10zsAC8YdIxh1BP3pPxJfvGf36Cqd9OfO&sz=w1000", label: "4. Nutrition & Pack Info" }
     ],
-    description: "Golden Kwality Wall's Butterscotch ice cream loaded with crunchy caramel praline bits in a 700ml party pack."
+    description: "Golden Kwality Wall's Butterscotch ice cream loaded with crunchy caramel praline bits in a 100ml party pack."
   },
   {
     id: "special-pack-8",
-    name: "American Nuts Party Pack",
+    name: "American Nuts",
     category: "special-packs",
     categoryLabel: "Party Packs",
-    size: "700ml Party Pack",
+    size: "100ml Party Pack",
     wholesalePrice: 180,
     mrp: 225,
     discountBadge: "20% OFF",
@@ -670,14 +670,14 @@ const PRODUCTS = [
       { url: "https://drive.google.com/thumbnail?id=1RIgX-g85o9JcojS1rVYOUpWL7GJeOwEG&sz=w1000", label: "2. Pack & Mfg Info" },
       { url: "https://drive.google.com/thumbnail?id=1_pHt77DxMferUgjp5uZwGSKF0s8LS_3B&sz=w1000", label: "3. Nutrition Information" }
     ],
-    description: "Creamy Kwality Wall's American Nuts loaded with roasted cashews, almonds, raisins, and tutti frutti in a 700ml party pack."
+    description: "Creamy Kwality Wall's American Nuts loaded with roasted cashews, almonds, raisins, and tutti frutti in a 100ml party pack."
   },
   {
     id: "special-pack-9",
-    name: "Choco Brownie Fudge Party Pack",
+    name: "Choco Brownie Fudge",
     category: "special-packs",
     categoryLabel: "Party Packs",
-    size: "700ml Party Pack",
+    size: "100ml Party Pack",
     wholesalePrice: 180,
     mrp: 225,
     discountBadge: "20% OFF",
@@ -689,7 +689,7 @@ const PRODUCTS = [
       { url: "https://drive.google.com/thumbnail?id=1ckM-9S2oOxANDggDfdqA68Rt-HDqMTG2&sz=w1000", label: "2. Pack & Mfg Info" },
       { url: "https://drive.google.com/thumbnail?id=1qHL6nztDWK25PFmHyaD8FUIkyjoWSOjd&sz=w1000", label: "3. Nutrition Information" }
     ],
-    description: "Rich Kwality Wall's Choco Brownie Fudge packed with soft brownie chunks and chocolate fudge in a 700ml party pack."
+    description: "Rich Kwality Wall's Choco Brownie Fudge packed with soft brownie chunks and chocolate fudge in a 100ml party pack."
   },
 
   // --- Cones ---
