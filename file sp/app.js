@@ -535,23 +535,23 @@ const PRODUCTS = [
   },
   {
     id: "special-pack-2",
-    name: "Party Pack 2",
+    name: "Tutti Frutti Party Pack",
     category: "special-packs",
     categoryLabel: "Party Packs",
     size: "700ml Party Pack",
-    wholesalePrice: 220,
-    mrp: 270,
+    wholesalePrice: 170,
+    mrp: 210,
     discountBadge: "19% OFF",
-    specialTag: "NEW ARRIVAL",
+    specialTag: "PARTY FAVORITE",
     noCrop: true,
-    image: "https://drive.google.com/thumbnail?id=1EcjBQR_pjEp40UPEQXcZMXfEbiqWkOAW&sz=w1000",
+    image: "https://drive.google.com/thumbnail?id=1m8Gh-OK7azO2rfJs64S7K-QnRZuSxksy&sz=w1000",
     images: [
-      { url: "https://drive.google.com/thumbnail?id=1EcjBQR_pjEp40UPEQXcZMXfEbiqWkOAW&sz=w1000", label: "1. Front Scoop View" },
-      { url: "https://drive.google.com/thumbnail?id=1Ajk1gX4zf0CENTbTlTlQCrKSNyPnIkHs&sz=w1000", label: "2. Party Pack View" },
-      { url: "https://drive.google.com/thumbnail?id=1-mlaVOiS2LzR5kC73BGqpubUczx8dBbE&sz=w1000", label: "3. Front Tub View" },
-      { url: "https://drive.google.com/thumbnail?id=1osCNvylOdN3Dk5JPnvgIsAaIJhPZ3LUY&sz=w1000", label: "4. Nutrition & Pack Info" }
+      { url: "https://drive.google.com/thumbnail?id=1m8Gh-OK7azO2rfJs64S7K-QnRZuSxksy&sz=w1000", label: "1. Front Party Pack" },
+      { url: "https://drive.google.com/thumbnail?id=14qfZuc0WzVhygf5IM85RbeqziW0ivLxa&sz=w1000", label: "2. Rich & Creamy Highlights" },
+      { url: "https://drive.google.com/thumbnail?id=1Rr5VhhBJ5jxZelV43ye_vjOp7nkrCfIV&sz=w1000", label: "3. Ingredients & Details" },
+      { url: "https://drive.google.com/thumbnail?id=1Gdp62AHoBQXFBJkrSxc-YjWA-ahDg3Ya&sz=w1000", label: "4. Nutrition & Pack Info" }
     ],
-    description: "Party pack slot 2 — ready to rename or adjust pricing anytime."
+    description: "Creamy Kwality Wall's Tutti Frutti ice cream speckled with colorful glazed fruit cubes in a 700ml party pack."
   },
   {
     id: "special-pack-3",
