@@ -613,6 +613,26 @@ const PRODUCTS = [
     ],
     description: "Rich, velvety Kwality Wall's Chocolate ice cream made with milk and cocoa in a 700ml party pack."
   },
+  {
+    id: "special-pack-6",
+    name: "Blackcurrant & Raisins Party Pack",
+    category: "special-packs",
+    categoryLabel: "Party Packs",
+    size: "700ml Party Pack",
+    wholesalePrice: 185,
+    mrp: 230,
+    discountBadge: "20% OFF",
+    specialTag: "BERRY NUTTY",
+    noCrop: true,
+    image: "https://drive.google.com/thumbnail?id=1p5r4KGfLzYGvTWj2oiVTCdQPsRjT21y4&sz=w1000",
+    images: [
+      { url: "https://drive.google.com/thumbnail?id=1p5r4KGfLzYGvTWj2oiVTCdQPsRjT21y4&sz=w1000", label: "1. Front Party Pack" },
+      { url: "https://drive.google.com/thumbnail?id=170MiicR5lMwzwYzl4rixMewnQY3E1Uyv&sz=w1000", label: "2. Rich & Creamy Highlights" },
+      { url: "https://drive.google.com/thumbnail?id=1zsBLJRPgOQJ9k0x9bkMw307KP38_Qs9f&sz=w1000", label: "3. Ingredients & Details" },
+      { url: "https://drive.google.com/thumbnail?id=1B-T2lagVoDBNthz11iID7yevrbSHGyV-&sz=w1000", label: "4. Nutrition & Pack Info" }
+    ],
+    description: "Tangy Kwality Wall's Blackcurrant ice cream studded with sweet plump raisins in a 700ml party pack."
+  },
 
   // --- Cones ---
   {
