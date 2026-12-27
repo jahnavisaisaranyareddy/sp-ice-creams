@@ -555,23 +555,23 @@ const PRODUCTS = [
   },
   {
     id: "special-pack-3",
-    name: "Party Pack 3",
+    name: "Strawberry Party Pack",
     category: "special-packs",
     categoryLabel: "Party Packs",
     size: "700ml Party Pack",
-    wholesalePrice: 275,
-    mrp: 345,
-    discountBadge: "20% OFF",
-    specialTag: "NEW ARRIVAL",
+    wholesalePrice: 125,
+    mrp: 150,
+    discountBadge: "17% OFF",
+    specialTag: "FRUIT CLASSIC",
     noCrop: true,
-    image: "https://drive.google.com/thumbnail?id=1L23pRmdbqhoQ1IcYcue1gm23A1yUr6e0&sz=w1000",
+    image: "https://drive.google.com/thumbnail?id=1okoq3QQnGFEKQS7Vxmz_vRDL8hK3q2_O&sz=w1000",
     images: [
-      { url: "https://drive.google.com/thumbnail?id=1L23pRmdbqhoQ1IcYcue1gm23A1yUr6e0&sz=w1000", label: "1. Front Scoop View" },
-      { url: "https://drive.google.com/thumbnail?id=1AXk-V8IqIPejbVSsm62QN4tT8xPA-uV3&sz=w1000", label: "2. Party Pack View" },
-      { url: "https://drive.google.com/thumbnail?id=1gCLnUr6hDaqNQvIBDIRTGTKvow1gswdn&sz=w1000", label: "3. Front Tub View" },
-      { url: "https://drive.google.com/thumbnail?id=1xFdXCKzXDKlfgjH33ehnxGAEZwp9_bQ_&sz=w1000", label: "4. Nutrition & Pack Info" }
+      { url: "https://drive.google.com/thumbnail?id=1okoq3QQnGFEKQS7Vxmz_vRDL8hK3q2_O&sz=w1000", label: "1. Front Party Pack" },
+      { url: "https://drive.google.com/thumbnail?id=1h2PwXt6vsN8uLLZmeVtCN-IOraEKkKuD&sz=w1000", label: "2. Rich & Creamy Highlights" },
+      { url: "https://drive.google.com/thumbnail?id=1z3IBdJ8tgZ5W6DhCWOl4ZeQVZ1kkJvo9&sz=w1000", label: "3. Ingredients & Details" },
+      { url: "https://drive.google.com/thumbnail?id=1wxIQ-yxEU4xTEGMfw08WEcNr5IIEsz01&sz=w1000", label: "4. Nutrition & Pack Info" }
     ],
-    description: "Party pack slot 3 — ready to rename or adjust pricing anytime."
+    description: "Fresh, fruity Kwality Wall's Strawberry ice cream made with strawberry pulp and milk in a 700ml party pack."
   },
   {
     id: "special-pack-4",
