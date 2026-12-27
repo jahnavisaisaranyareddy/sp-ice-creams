@@ -653,6 +653,25 @@ const PRODUCTS = [
     ],
     description: "Golden Kwality Wall's Butterscotch ice cream loaded with crunchy caramel praline bits in a 700ml party pack."
   },
+  {
+    id: "special-pack-8",
+    name: "American Nuts Party Pack",
+    category: "special-packs",
+    categoryLabel: "Party Packs",
+    size: "700ml Party Pack",
+    wholesalePrice: 180,
+    mrp: 225,
+    discountBadge: "20% OFF",
+    specialTag: "NUTS & FRUITS",
+    noCrop: true,
+    image: "https://drive.google.com/thumbnail?id=1tkG88hftSf4Po0zu7pDIIU0JEwP9CjEJ&sz=w1000",
+    images: [
+      { url: "https://drive.google.com/thumbnail?id=1tkG88hftSf4Po0zu7pDIIU0JEwP9CjEJ&sz=w1000", label: "1. Front Party Pack" },
+      { url: "https://drive.google.com/thumbnail?id=1RIgX-g85o9JcojS1rVYOUpWL7GJeOwEG&sz=w1000", label: "2. Pack & Mfg Info" },
+      { url: "https://drive.google.com/thumbnail?id=1_pHt77DxMferUgjp5uZwGSKF0s8LS_3B&sz=w1000", label: "3. Nutrition Information" }
+    ],
+    description: "Creamy Kwality Wall's American Nuts loaded with roasted cashews, almonds, raisins, and tutti frutti in a 700ml party pack."
+  },
 
   // --- Cones ---
   {
