@@ -515,23 +515,23 @@ const PRODUCTS = [
   // --- Party Packs (Placed directly after Family Packs) ---
   {
     id: "special-pack-1",
-    name: "Party Pack 1",
+    name: "Vanilla Party Pack",
     category: "special-packs",
     categoryLabel: "Party Packs",
     size: "700ml Party Pack",
-    wholesalePrice: 300,
-    mrp: 325,
-    discountBadge: "8% OFF",
-    specialTag: "NEW ARRIVAL",
+    wholesalePrice: 120,
+    mrp: 150,
+    discountBadge: "20% OFF",
+    specialTag: "CLASSIC BRICK",
     noCrop: true,
-    image: "https://drive.google.com/thumbnail?id=1-vIu6Cs0ffzW7KCv-9jVXCGBCcd1azCo&sz=w1000",
+    image: "https://drive.google.com/thumbnail?id=1imrqwj3KiDui1GnD9OubQnc_B6MWRmbo&sz=w1000",
     images: [
-      { url: "https://drive.google.com/thumbnail?id=1-vIu6Cs0ffzW7KCv-9jVXCGBCcd1azCo&sz=w1000", label: "1. Front Scoop View" },
-      { url: "https://drive.google.com/thumbnail?id=15p6XWFn7hHpYIWsGVynJmb1h_5AnPrOd&sz=w1000", label: "2. Party Pack View" },
-      { url: "https://drive.google.com/thumbnail?id=1tF-jMGvdn4X7i03TqNlbJglwnVN7YkvD&sz=w1000", label: "3. Front Tub View" },
-      { url: "https://drive.google.com/thumbnail?id=1ktbQhWvIBuXbjIZUvpn3tWIBwhB2Qhbz&sz=w1000", label: "4. Nutrition & Pack Info" }
+      { url: "https://drive.google.com/thumbnail?id=1imrqwj3KiDui1GnD9OubQnc_B6MWRmbo&sz=w1000", label: "1. Front Party Pack" },
+      { url: "https://drive.google.com/thumbnail?id=1D7jst_eYbl51ldz0Q55jHw0AXD3dk8yY&sz=w1000", label: "2. Rich & Creamy Highlights" },
+      { url: "https://drive.google.com/thumbnail?id=19YT95SKlaNKnifSTTPjZTskqgI3Gk31g&sz=w1000", label: "3. Ingredients & Details" },
+      { url: "https://drive.google.com/thumbnail?id=1-FDg04HSB_sztB-OcH8FA0HiRnCIqZBh&sz=w1000", label: "4. Nutrition & Pack Info" }
     ],
-    description: "Party pack slot 1 — ready to rename or adjust pricing anytime."
+    description: "Smooth, creamy Kwality Wall's Vanilla ice cream made with milk in a 700ml party pack."
   },
   {
     id: "special-pack-2",
