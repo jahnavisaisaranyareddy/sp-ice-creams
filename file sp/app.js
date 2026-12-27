@@ -633,6 +633,26 @@ const PRODUCTS = [
     ],
     description: "Tangy Kwality Wall's Blackcurrant ice cream studded with sweet plump raisins in a 700ml party pack."
   },
+  {
+    id: "special-pack-7",
+    name: "Butterscotch Party Pack",
+    category: "special-packs",
+    categoryLabel: "Party Packs",
+    size: "700ml Party Pack",
+    wholesalePrice: 140,
+    mrp: 170,
+    discountBadge: "18% OFF",
+    specialTag: "CRUNCHY CLASSIC",
+    noCrop: true,
+    image: "https://drive.google.com/thumbnail?id=1BT8aLk3i77-1o0sg58MsTN3eyKN52LDc&sz=w1000",
+    images: [
+      { url: "https://drive.google.com/thumbnail?id=1BT8aLk3i77-1o0sg58MsTN3eyKN52LDc&sz=w1000", label: "1. Front Party Pack" },
+      { url: "https://drive.google.com/thumbnail?id=1b0rei6s1kWoDPgQPXugaztmbPhxGfEF-&sz=w1000", label: "2. Rich & Creamy Highlights" },
+      { url: "https://drive.google.com/thumbnail?id=1EbJnfDS9HqHNJQ5NhFXl6vQdM6gMvR38&sz=w1000", label: "3. Ingredients & Details" },
+      { url: "https://drive.google.com/thumbnail?id=10zsAC8YdIxh1BP3pPxJfvGf36Cqd9OfO&sz=w1000", label: "4. Nutrition & Pack Info" }
+    ],
+    description: "Golden Kwality Wall's Butterscotch ice cream loaded with crunchy caramel praline bits in a 700ml party pack."
+  },
 
   // --- Cones ---
   {
