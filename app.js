@@ -1136,7 +1136,7 @@ const PRODUCTS = [
   },
   {
     id: "cup-strawberry",
-    name: "Strawberry Cup",
+    name: "Strawberry Supreme Cup",
     category: "cups",
     categoryLabel: "Cups",
     size: "Single Cup (100ml)",
