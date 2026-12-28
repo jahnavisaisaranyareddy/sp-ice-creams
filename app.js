@@ -1147,7 +1147,12 @@ const PRODUCTS = [
     mrp: 30,
     discountBadge: "17% OFF",
     specialTag: "KIDS FAVORITE",
-    image: "https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=600&q=80",
+    noCrop: true,
+    image: "https://drive.google.com/thumbnail?id=1SgZTB41muVbTjqXUZZCQrniWF_i0k2fV&sz=w1000",
+    images: [
+      { url: "https://drive.google.com/thumbnail?id=1SgZTB41muVbTjqXUZZCQrniWF_i0k2fV&sz=w1000", label: "1. Front Cup View" },
+      { url: "https://drive.google.com/thumbnail?id=1yNkvFryEgXIaNJqnkPdh-4L5t1ZGMtzg&sz=w1000", label: "2. Open Scoop View" }
+    ],
     description: "Rich cocoa chocolate ice cream in a convenient 100ml cup for parlours and party distributions."
   },
   {
