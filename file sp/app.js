@@ -1109,10 +1109,10 @@ const PRODUCTS = [
     discountBadge: "20% OFF",
     specialTag: "CLASSIC",
     noCrop: true,
-    image: "https://drive.google.com/thumbnail?id=1PH07D0So3RreMR7Wtcz31Rtn8V4VTlTC&sz=w1000",
+    image: "https://drive.google.com/thumbnail?id=1GubntrH7xrOH0SK4ukypAsV_XmJL8kA3&sz=w1000",
     images: [
-      { url: "https://drive.google.com/thumbnail?id=1PH07D0So3RreMR7Wtcz31Rtn8V4VTlTC&sz=w1000", label: "1. Front Cup View" },
-      { url: "https://drive.google.com/thumbnail?id=1WBS4BOQv82UUm0oLUVJopNO4UcmLHskH&sz=w1000", label: "2. Open Scoop View" }
+      { url: "https://drive.google.com/thumbnail?id=1GubntrH7xrOH0SK4ukypAsV_XmJL8kA3&sz=w1000", label: "1. Front Cup View" },
+      { url: "https://drive.google.com/thumbnail?id=1vKeB5jZYPCYd_dfPtM9tY5-kx_DPXo9y&sz=w1000", label: "2. Open Scoop View" }
     ],
     description: "Smooth, creamy classic vanilla cup packed cleanly for events, retail freezers, and quick desserts."
   },
