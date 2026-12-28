@@ -1234,7 +1234,12 @@ const PRODUCTS = [
     mrp: 45,
     discountBadge: "22% OFF",
     specialTag: "BERRY SWIRL",
-    image: "https://images.unsplash.com/photo-1501443762994-82bd5dace89a?auto=format&fit=crop&w=600&q=80",
+    noCrop: true,
+    image: "https://drive.google.com/thumbnail?id=15XmRUQCVh-HaPkQl7WuwoMg5D6oOENUh&sz=w1000",
+    images: [
+      { url: "https://drive.google.com/thumbnail?id=15XmRUQCVh-HaPkQl7WuwoMg5D6oOENUh&sz=w1000", label: "1. Front Cup View" },
+      { url: "https://drive.google.com/thumbnail?id=1eD0Y8G-1sZDvUpw4FwNBjnLgfxZbQIkc&sz=w1000", label: "2. Top Lid View" }
+    ],
     description: "Creamy vanilla and strawberry sundae cup swirled with sweet ruby berry sauce."
   },
   {
