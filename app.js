@@ -1134,7 +1134,12 @@ const PRODUCTS = [
     mrp: 30,
     discountBadge: "17% OFF",
     specialTag: "CRUNCHY",
-    image: "https://images.unsplash.com/photo-1567206563064-6f60f40a2b57?auto=format&fit=crop&w=600&q=80",
+    noCrop: true,
+    image: "https://drive.google.com/thumbnail?id=1BY1KBAeaBGgCSqCYfA8QfKVO650xU_qq&sz=w1000",
+    images: [
+      { url: "https://drive.google.com/thumbnail?id=1BY1KBAeaBGgCSqCYfA8QfKVO650xU_qq&sz=w1000", label: "1. Front Cup View" },
+      { url: "https://drive.google.com/thumbnail?id=1fsPmbMELWEJ5_naKpAOqL6Litt2urJET&sz=w1000", label: "2. Open Scoop View" }
+    ],
     description: "Golden caramel butterscotch ice cream speckled with crunchy praline bits in a single-serve cup."
   },
   {
