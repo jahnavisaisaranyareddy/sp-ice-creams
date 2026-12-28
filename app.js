@@ -1237,7 +1237,12 @@ const PRODUCTS = [
     mrp: 55,
     discountBadge: "18% OFF",
     specialTag: "TRENDING",
-    image: "https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?auto=format&fit=crop&w=600&q=80",
+    noCrop: true,
+    image: "https://drive.google.com/thumbnail?id=1ElOclNQfOh7V3KMqAVhWrv_qz-sZO9zW&sz=w1000",
+    images: [
+      { url: "https://drive.google.com/thumbnail?id=1ElOclNQfOh7V3KMqAVhWrv_qz-sZO9zW&sz=w1000", label: "1. Front Cup View" },
+      { url: "https://drive.google.com/thumbnail?id=1XMKMP8aDPls94v2Rk39vqXhCyIJCc2SL&sz=w1000", label: "2. Top Lid View" }
+    ],
     description: "Smooth vanilla cream packed with crushed crunchy Oreo chocolate cookies in a 120ml cup."
   }
 ];
