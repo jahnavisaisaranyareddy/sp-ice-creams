@@ -1216,7 +1216,12 @@ const PRODUCTS = [
     mrp: 45,
     discountBadge: "22% OFF",
     specialTag: "SUNDAE",
-    image: "https://images.unsplash.com/photo-1570197788417-0e82375c9371?auto=format&fit=crop&w=600&q=80",
+    noCrop: true,
+    image: "https://drive.google.com/thumbnail?id=1juGn5XD93lD_-xE4KXmHDS7eUEh2tuNp&sz=w1000",
+    images: [
+      { url: "https://drive.google.com/thumbnail?id=1juGn5XD93lD_-xE4KXmHDS7eUEh2tuNp&sz=w1000", label: "1. Front Cup View" },
+      { url: "https://drive.google.com/thumbnail?id=1hcHPyoOXcteu7A3DWYzoj437YBThTumc&sz=w1000", label: "2. Top Lid View" }
+    ],
     description: "Layered vanilla sundae cup topped with rich chocolate fudge ripple and crisp nuts."
   },
   {
