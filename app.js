@@ -1160,7 +1160,12 @@ const PRODUCTS = [
     mrp: 45,
     discountBadge: "22% OFF",
     specialTag: "NUTTY MIX",
-    image: "https://images.unsplash.com/photo-1576506295286-5cda18df43e7?auto=format&fit=crop&w=600&q=80",
+    noCrop: true,
+    image: "https://drive.google.com/thumbnail?id=1rnlkTbYOstaY37Sl6mkDSHkeEkf7RlDr&sz=w1000",
+    images: [
+      { url: "https://drive.google.com/thumbnail?id=1rnlkTbYOstaY37Sl6mkDSHkeEkf7RlDr&sz=w1000", label: "1. Front Cup View" },
+      { url: "https://drive.google.com/thumbnail?id=1pbxRuGrqlGnf0DEfYEMZB-KsblWlKjcc&sz=w1000", label: "2. Nutrition & Pack Info" }
+    ],
     description: "Creamy ice cream loaded with roasted cashews, almonds, chocolate chips, and jelly bites in a 120ml cup."
   },
   {
