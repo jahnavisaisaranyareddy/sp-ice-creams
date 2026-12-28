@@ -1226,7 +1226,7 @@ const PRODUCTS = [
   },
   {
     id: "cup-sundae-vanilla",
-    name: "Sundae Vanilla Cup",
+    name: "Choco-Tastic Sundae Cup",
     category: "cups",
     categoryLabel: "Cups",
     size: "Sundae Cup (125ml)",
