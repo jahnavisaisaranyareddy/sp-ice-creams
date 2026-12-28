@@ -1121,7 +1121,12 @@ const PRODUCTS = [
     mrp: 25,
     discountBadge: "20% OFF",
     specialTag: "FRUIT CUP",
-    image: "https://images.unsplash.com/photo-1587314168485-3236d6710814?auto=format&fit=crop&w=600&q=80",
+    noCrop: true,
+    image: "https://drive.google.com/thumbnail?id=1kEHKSa6CbVNQonazM107ANLM31Y7EuUp&sz=w1000",
+    images: [
+      { url: "https://drive.google.com/thumbnail?id=1kEHKSa6CbVNQonazM107ANLM31Y7EuUp&sz=w1000", label: "1. Front Cup View" },
+      { url: "https://drive.google.com/thumbnail?id=1qs61ksIwFIQFfjK43ob1_pPetrNCwG5e&sz=w1000", label: "2. Open Scoop View" }
+    ],
     description: "Sweet, refreshing pink strawberry ice cream cup ideal for kids, birthday parties, and retail counters."
   },
   {
