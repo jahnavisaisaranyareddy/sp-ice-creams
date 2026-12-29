@@ -771,16 +771,22 @@ const PRODUCTS = [
   },
   {
     id: "cone-magnum-almond",
-    name: "Magnum Almond Cone",
+    name: "Choco Vanilla Cone",
     category: "cones",
     categoryLabel: "Cones",
     size: "Luxury Cone (120ml)",
-    wholesalePrice: 90,
-    mrp: 110,
-    discountBadge: "18% OFF",
-    specialTag: "LUXURY",
-    image: "https://images.unsplash.com/photo-1501443762994-82bd5dace89a?auto=format&fit=crop&w=600&q=80",
-    description: "Indulgent Magnum Belgian chocolate crackle shell and roasted Californian almonds atop a crunchy cone."
+    wholesalePrice: 30,
+    mrp: 36,
+    discountBadge: "17% OFF",
+    specialTag: "CLASSIC CONE",
+    noCrop: true,
+    image: "https://drive.google.com/thumbnail?id=11q_uMlmODEerTxb174m079GiWqdPw_NE&sz=w1000",
+    images: [
+      { url: "https://drive.google.com/thumbnail?id=11q_uMlmODEerTxb174m079GiWqdPw_NE&sz=w1000", label: "1. Front Cone View" },
+      { url: "https://drive.google.com/thumbnail?id=1ksCzcptF97UIoVnJPFcW9iuA7ryVCOqP&sz=w1000", label: "2. Wrapped Cone View" },
+      { url: "https://drive.google.com/thumbnail?id=1uHaclkGDPmvxSI3vShUSVTq1gbzSq57E&sz=w1000", label: "3. Pack & Nutrition Info" }
+    ],
+    description: "Classic Kwality Wall's Cornetto Choco Vanilla cone with creamy vanilla, chocolate curls, and a crispy wafer cone."
   },
   {
     id: "cone-cornetto-disc-oreo",
