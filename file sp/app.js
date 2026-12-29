@@ -809,22 +809,22 @@ const PRODUCTS = [
   },
   {
     id: "cone-cornetto-almond-crunch",
-    name: "Cornetto Almond Crunch",
+    name: "Choco Cone",
     category: "cones",
     categoryLabel: "Cones",
-    size: "Single Cone (105ml)",
-    wholesalePrice: 45,
-    mrp: 55,
-    discountBadge: "18% OFF",
-    specialTag: "CRUNCHY",
+    size: "Mini Cone (50ml)",
+    wholesalePrice: 10,
+    mrp: 12,
+    discountBadge: "17% OFF",
+    specialTag: "CHOCO MINI",
     noCrop: true,
-    image: "images/cornetto-almond-crunch/3-almond-crunch.jpg",
+    image: "https://drive.google.com/thumbnail?id=1EQAVOphmMprJK5Y3riyQUjIxyLoQ-BQ7&sz=w1000",
     images: [
-      { url: "images/cornetto-almond-crunch/3-almond-crunch.jpg", label: "1. Flavour Highlights" },
-      { url: "images/cornetto-almond-crunch/1-almond-crunch.jpg", label: "2. Almond Crunch Cone" },
-      { url: "images/cornetto-almond-crunch/2-almond-crunch.jpg", label: "3. Caramel Core & Almonds" }
+      { url: "https://drive.google.com/thumbnail?id=1EQAVOphmMprJK5Y3riyQUjIxyLoQ-BQ7&sz=w1000", label: "1. Wrapped Cone View" },
+      { url: "https://drive.google.com/thumbnail?id=1ChIn88Fpa6pmv069ZnOuo2cEIoQHD2eK&sz=w1000", label: "2. Pack & Nutrition Info" },
+      { url: "https://drive.google.com/thumbnail?id=1IzjLC5pM7Mg6rDI6vxB_JydteeRUwJL1&sz=w1000", label: "3. Open Scoop & Crunch View" }
     ],
-    description: "Toasted almond crunch and caramel swirl inside a crisp chocolate-tipped cone."
+    description: "Crispy mini wafer cone filled with rich chocolate ice cream, chocolate sauce, and crunchy nut toppings."
   },
 
   // --- Ice Cream Bars ---
