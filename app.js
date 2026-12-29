@@ -259,19 +259,6 @@ const PRODUCTS = [
     ],
     description: "Creamy pink Berry Berry ice cream loaded with luscious berry chunks and crunchy nuts in a 4L commercial pack."
   },
-  {
-    id: "combo-birthday-party-pack",
-    name: "Birthday Bash Tub & Toppings Combo",
-    category: "party",
-    categoryLabel: "Gourmet & Party Packs",
-    size: "2 x 4L Tubs + Chocolate Sauce + Nuts",
-    wholesalePrice: 980,
-    mrp: 1250,
-    discountBadge: "22% OFF",
-    specialTag: "COMPLETE SET",
-    image: "https://images.unsplash.com/photo-1580915411954-282cb1b0d780?auto=format&fit=crop&w=600&q=80",
-    description: "1x Chocolate 4L tub, 1x Butterscotch 4L tub, Hershey's chocolate drizzle bottle and rainbow sprinkles."
-  },
 
   // --- 1L & Family Tub Packs ---
   {
@@ -1668,7 +1655,7 @@ function setupEventListeners() {
  * Update category filter pill counts dynamically from PRODUCTS
  */
 function updateCategoryCounts() {
-  const counts = { all: PRODUCTS.length, tubs: 0, "family-tubs": 0, "special-packs": 0, cones: 0, bars: 0, kulfi: 0, cups: 0, mocktails: 0, party: 0 };
+  const counts = { all: PRODUCTS.length, tubs: 0, "family-tubs": 0, "special-packs": 0, cones: 0, bars: 0, kulfi: 0, cups: 0, mocktails: 0 };
   PRODUCTS.forEach((p) => {
     if (Object.prototype.hasOwnProperty.call(counts, p.category)) {
       counts[p.category] += 1;
@@ -1727,11 +1714,6 @@ const GALLERY_EXTRAS_BY_CATEGORY = {
     { url: "https://images.unsplash.com/photo-1551538827-9c037cb4f32a?auto=format&fit=crop&w=600&q=80", label: "2. Chilled Glass" },
     { url: "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=600&q=80", label: "3. Party Counter" },
     { url: "https://images.unsplash.com/photo-1536935338788-846bb9981813?auto=format&fit=crop&w=600&q=80", label: "4. Citrus Garnish" }
-  ],
-  party: [
-    { url: "https://images.unsplash.com/photo-1570197788417-0e82375c9371?auto=format&fit=crop&w=600&q=80", label: "2. Assorted Tubs" },
-    { url: "https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=600&q=80", label: "3. Party Serving Bowl" },
-    { url: "https://images.unsplash.com/photo-1549395156-e0c1fe6fc7a5?auto=format&fit=crop&w=600&q=80", label: "4. Toppings & Cones" }
   ]
 };
 
@@ -1743,8 +1725,7 @@ const FIRST_SLIDE_LABEL_BY_CATEGORY = {
   bars: "1. Ice Cream Bar",
   kulfi: "1. Bar / Stick",
   cups: "1. Cup Pack",
-  mocktails: "1. Chilled Serve",
-  party: "1. Combo Pack"
+  mocktails: "1. Chilled Serve"
 };
 
 const CATEGORY_ROW_META = [
@@ -1755,8 +1736,7 @@ const CATEGORY_ROW_META = [
   { key: "bars", emoji: "🍫", title: "Ice Cream Bars" },
   { key: "kulfi", emoji: "🍢", title: "Sandwich & Kulfis" },
   { key: "cups", emoji: "🥤", title: "Cups" },
-  { key: "mocktails", emoji: "🍹", title: "Mocktails (Event & Party Supply)" },
-  { key: "party", emoji: "🎉", title: "Gourmet & Party Packs" }
+  { key: "mocktails", emoji: "🍹", title: "Mocktails (Event & Party Supply)" }
 ];
 
 /**
