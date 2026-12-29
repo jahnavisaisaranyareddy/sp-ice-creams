@@ -923,13 +923,18 @@ const PRODUCTS = [
     name: "Feast Cadbury Crackle",
     category: "bars",
     categoryLabel: "Ice Cream Bars",
-    size: "Single Bar (75ml)",
-    wholesalePrice: 40,
-    mrp: 50,
-    discountBadge: "20% OFF",
+    size: "Single Bar (65ml)",
+    wholesalePrice: 70,
+    mrp: 85,
+    discountBadge: "18% OFF",
     specialTag: "CRUNCHY CORE",
     noCrop: true,
-    image: "https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=600&q=80",
+    image: "https://drive.google.com/thumbnail?id=1x7_X4pC3OIw3r76iXZ8BhaUmOQWJN34D&sz=w1000",
+    images: [
+      { url: "https://drive.google.com/thumbnail?id=1x7_X4pC3OIw3r76iXZ8BhaUmOQWJN34D&sz=w1000", label: "1. Chocolate & Crackle Bar" },
+      { url: "https://drive.google.com/thumbnail?id=1gbe_-2DhPm9jPWnL8mGQdZjQvzVVMmfL&sz=w1000", label: "2. Wrapped Pack & Bar" },
+      { url: "https://drive.google.com/thumbnail?id=1LBoDC6lUnpdxIvHrH39tx9smTlZjmoug&sz=w1000", label: "3. Pack & Ingredients Info" }
+    ],
     description: "Iconic Feast chocolate bar with Cadbury Crackle crispies and a solid chocolate core."
   },
   {
