@@ -938,6 +938,25 @@ const PRODUCTS = [
     description: "Iconic Feast chocolate bar with Cadbury Crackle crispies and a solid chocolate core."
   },
   {
+    id: "bar-chocolate-feast",
+    name: "Chocolate Feast",
+    category: "bars",
+    categoryLabel: "Ice Cream Bars",
+    size: "Single Bar (70ml)",
+    wholesalePrice: 35,
+    mrp: 45,
+    discountBadge: "22% OFF",
+    specialTag: "CHOCO CORE",
+    noCrop: true,
+    image: "https://drive.google.com/thumbnail?id=1l576C-6WCMbSr7XJSRs4Z9lLD6QFjH2L&sz=w1000",
+    images: [
+      { url: "https://drive.google.com/thumbnail?id=1l576C-6WCMbSr7XJSRs4Z9lLD6QFjH2L&sz=w1000", label: "1. Wrapped Pack View" },
+      { url: "https://drive.google.com/thumbnail?id=1KIF4g98JhqXY-tCd4TGDMzX6-i9zVbGu&sz=w1000", label: "2. Crunchy Choco Core Bar" },
+      { url: "https://drive.google.com/thumbnail?id=1v5W-YJaZ3tu0i8wSVkduGPTLKU_zmWFP&sz=w1000", label: "3. Pack & Nutrition Info" }
+    ],
+    description: "Rich chocolate ice cream coated in crunchy hazelnut-flavored chocolate shell with a solid chocolate core."
+  },
+  {
     id: "bar-feast-chocobar",
     name: "Feast Chocobar",
     category: "bars",
