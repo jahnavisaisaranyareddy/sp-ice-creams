@@ -1055,7 +1055,12 @@ const PRODUCTS = [
     discountBadge: "20% OFF",
     specialTag: "FRUITY SWIRL",
     noCrop: true,
-    image: "https://images.unsplash.com/photo-1505394033641-40c6ad1178d7?auto=format&fit=crop&w=600&q=80",
+    image: "https://drive.google.com/thumbnail?id=17gNf-b9nJaT7hW_Ncx33D7YI-BXEPjaN&sz=w1000",
+    images: [
+      { url: "https://drive.google.com/thumbnail?id=17gNf-b9nJaT7hW_Ncx33D7YI-BXEPjaN&sz=w1000", label: "1. Twister Mango Stick" },
+      { url: "https://drive.google.com/thumbnail?id=1KdbnqtWfhwlDwxKqfdNdB1quvpBuQuTG&sz=w1000", label: "2. Stick Pack View" },
+      { url: "https://drive.google.com/thumbnail?id=1Ue5lbnm4aEmDwUggZc-OoM54MHvj0upa&sz=w1000", label: "3. Stick Serving View" }
+    ],
     description: "Refreshing spiraled mango sorbet and creamy vanilla ice lolly stick for summer retail counters."
   },
 
