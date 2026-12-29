@@ -967,7 +967,12 @@ const PRODUCTS = [
     discountBadge: "20% OFF",
     specialTag: "MASS SELLER",
     noCrop: true,
-    image: "https://images.unsplash.com/photo-1576506295286-5cda18df43e7?auto=format&fit=crop&w=600&q=80",
+    image: "https://drive.google.com/thumbnail?id=1ryBwLRBlcrMIIWLY_Ovlxv5ThWQnACmJ&sz=w1000",
+    images: [
+      { url: "https://drive.google.com/thumbnail?id=1ryBwLRBlcrMIIWLY_Ovlxv5ThWQnACmJ&sz=w1000", label: "1. Wrapped Choco Bar" },
+      { url: "https://drive.google.com/thumbnail?id=1HrUxRAqCfNGmJzW_YkTPyXw5y0ksREAN&sz=w1000", label: "2. Open Chocolate Dip View" },
+      { url: "https://drive.google.com/thumbnail?id=10NFimHsnPGe3VHj5rFdb1VwjO3Fz2cah&sz=w1000", label: "3. Pack & Nutrition Info" }
+    ],
     description: "Classic creamy vanilla ice cream dipped in crisp milk chocolate coating (available in ₹10 & ₹20 packs)."
   },
   {
