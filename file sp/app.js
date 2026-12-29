@@ -790,16 +790,22 @@ const PRODUCTS = [
   },
   {
     id: "cone-cornetto-disc-oreo",
-    name: "Cornetto Disc Oreo",
+    name: "Butterscotch Cone",
     category: "cones",
     categoryLabel: "Cones",
-    size: "Disc Cone (115ml)",
-    wholesalePrice: 55,
-    mrp: 70,
-    discountBadge: "21% OFF",
-    specialTag: "TRENDING",
-    image: "https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?auto=format&fit=crop&w=600&q=80",
-    description: "Crunchy Oreo cookie disc layered over creamy cookies-and-cream in a dark chocolate wafer cone."
+    size: "Classic Cone (85ml)",
+    wholesalePrice: 10,
+    mrp: 12,
+    discountBadge: "17% OFF",
+    specialTag: "CRUNCHY CONE",
+    noCrop: true,
+    image: "https://drive.google.com/thumbnail?id=1mJenRaIYUC2_Q4i2TyMgBlWJUnYYsE_j&sz=w1000",
+    images: [
+      { url: "https://drive.google.com/thumbnail?id=1mJenRaIYUC2_Q4i2TyMgBlWJUnYYsE_j&sz=w1000", label: "1. Front Cone View" },
+      { url: "https://drive.google.com/thumbnail?id=1ONpdyk4IkveyO_fO0zQlpQINh5amvYi0&sz=w1000", label: "2. Open Scoop View" },
+      { url: "https://drive.google.com/thumbnail?id=18O59oBfilhdxKmJbQeZ1keOJBRNgWuUr&sz=w1000", label: "3. Pack & Nutrition Info" }
+    ],
+    description: "Golden butterscotch ice cream drizzled with caramel sauce and crunchy praline bits in a crispy 85ml cone."
   },
   {
     id: "cone-cornetto-almond-crunch",
